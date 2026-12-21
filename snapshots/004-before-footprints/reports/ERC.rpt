@@ -1,0 +1,28 @@
+ERC report (2026-12-18T16:34:47, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[footprint_link_issues]: Footprint '178.6165.0001' not found in library 'Review'
+    ; warning
+    @(68.58 mm, 86.36 mm): Symbol F1 [F1]
+[footprint_link_issues]: Footprint 'PJ102BH' not found in library 'Review'
+    ; warning
+    @(271.78 mm, 86.36 mm): Symbol J2 [J2]
+
+***** Sheet /01_Input_Protection/
+
+***** Sheet /02_19V_Jetson/
+
+***** Sheet /03_18V_Motors/
+
+***** Sheet /04_9V_And_5V_Logic/
+
+***** Sheet /05_5V_NeoPixel_And_Battery_Monitor/
+
+ ** ERC messages: 2  Errors 0  Warnings 2
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

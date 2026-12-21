@@ -1,0 +1,1 @@
+2F. 463 board references, 1212 pin entries, 227 multi-pin nets and 37 NC. All 39 connector pins match. Exactly one component changed. Q2 G1 HS_GATE, D2/tab PASS_D, S3 VBUS_PROT. No board import.

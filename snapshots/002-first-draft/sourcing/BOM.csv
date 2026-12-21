@@ -1,0 +1,338 @@
+Ref,Qty,Value,Manufacturer,MPN,Footprint,Source_or_lookup,India_search,Status
+J1,1,BAT  18-25.2V 22A  1+ 2RET,Amass,XT90PW-M30.G.Y,Review:XT90,https://www.digikey.in/en/products/result?keywords=XT90PW-M30.G.Y,https://www.mouser.in/c/?q=XT90PW-M30.G.Y,HOLD
+TP1,1,BAT,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+F1,1,25A ATO,Littelfuse,0ATO025.V,Review:178.6165.0001,https://www.digikey.in/en/products/result?keywords=0ATO025.V,https://www.mouser.in/c/?q=0ATO025.V,HOLD
+F1 holder,1,ATO,Littelfuse,178.6165.0001,Review:178.6165.0001,,,HOLD
+U1,1,LM74700QDBVTQ1,TI,LM74700QDBVTQ1,Package_TO_SOT_SMD:SOT-23-6,https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf,https://www.mouser.in/c/?q=LM74700QDBVTQ1,HOLD
+C1,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+Q1,1,BSC016N06NS,Infineon,BSC016N06NS,Package_SO:Infineon_PG-TDSON-8-1,https://www.infineon.com/part/BSC016N06NS,https://www.mouser.in/c/?q=BSC016N06NS,HOLD
+D1,1,SMCJ30A,Littelfuse,SMCJ30A,Diode_SMD:D_SMC,https://www.digikey.in/en/products/result?keywords=SMCJ30A,https://www.mouser.in/c/?q=SMCJ30A,HOLD
+U2,1,TPS2491DGSR,TI,TPS2491DGSR,Package_SO:VSSOP-10_3x3mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps2491.pdf,https://www.mouser.in/c/?q=TPS2491DGSR,HOLD
+R1,1,2.27m,Vishay,HOLD - Kelvin selection,Resistor_SMD:R_2512_6332Metric,https://www.digikey.in/en/products/result?keywords=HOLD - Kelvin selection,https://www.mouser.in/c/?q=HOLD - Kelvin selection,HOLD
+Q2,1,BSC016N06NS,Infineon,BSC016N06NS,Package_SO:Infineon_PG-TDSON-8-1,https://www.infineon.com/part/BSC016N06NS,https://www.mouser.in/c/?q=BSC016N06NS,HOLD
+R2,1,115k,Yageo,RT0603BRD07115KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07115KL,HOLD
+R3,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R4,1,88.7k,Yageo,RT0603BRD0788K7L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0788K7L,HOLD
+R5,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+C2,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+TP2,1,PG,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+R6,1,100k,Yageo,RT0603BRD07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07100KL,HOLD
+TP3,1,BUS,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+TP4,1,GND,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+TP5,1,MGND,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+C3,1,470u 35V,Panasonic,EEU-FR1V471,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,https://www.digikey.in/en/products/result?keywords=EEU-FR1V471,https://www.mouser.in/c/?q=EEU-FR1V471,HOLD
+C4,1,470u 35V,Panasonic,EEU-FR1V471,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,https://www.digikey.in/en/products/result?keywords=EEU-FR1V471,https://www.mouser.in/c/?q=EEU-FR1V471,HOLD
+C5,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C6,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+NT1,1,STAR at input bulk,PCB,Net tie,NetTie:NetTie-2_SMD_Pad2.0mm,https://www.digikey.in/en/products/result?keywords=Net tie,https://www.mouser.in/c/?q=Net tie,HOLD
+U3,1,LM5175PWP,TI,LM5175PWP,Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x5mm,https://www.ti.com/lit/ds/symlink/lm5175.pdf,https://www.mouser.in/c/?q=LM5175PWP,HOLD
+Q3,1,BSC028N06NS,Infineon,BSC028N06NS,Package_SO:Infineon_PG-TDSON-8-1,https://www.infineon.com/part/BSC028N06NS,https://www.mouser.in/c/?q=BSC028N06NS,HOLD
+Q4,1,BSC028N06NS,Infineon,BSC028N06NS,Package_SO:Infineon_PG-TDSON-8-1,https://www.infineon.com/part/BSC028N06NS,https://www.mouser.in/c/?q=BSC028N06NS,HOLD
+Q5,1,BSC028N06NS,Infineon,BSC028N06NS,Package_SO:Infineon_PG-TDSON-8-1,https://www.infineon.com/part/BSC028N06NS,https://www.mouser.in/c/?q=BSC028N06NS,HOLD
+Q6,1,BSC028N06NS,Infineon,BSC028N06NS,Package_SO:Infineon_PG-TDSON-8-1,https://www.infineon.com/part/BSC028N06NS,https://www.mouser.in/c/?q=BSC028N06NS,HOLD
+L1,1,XAL1010-682MED,Coilcraft,XAL1010-682MED,Review:1010-68,https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-682/,https://www.mouser.in/c/?q=XAL1010-682MED,HOLD
+R7,1,10m,Vishay,HOLD - Kelvin selection,Resistor_SMD:R_2512_6332Metric,https://www.digikey.in/en/products/result?keywords=HOLD - Kelvin selection,https://www.mouser.in/c/?q=HOLD - Kelvin selection,HOLD
+R8,1,13m,Vishay,HOLD - Kelvin selection,Resistor_SMD:R_2512_6332Metric,https://www.digikey.in/en/products/result?keywords=HOLD - Kelvin selection,https://www.mouser.in/c/?q=HOLD - Kelvin selection,HOLD
+R9,1,127k,Yageo,RT0603BRD07127KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07127KL,HOLD
+R10,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R11,1,93.1k,Yageo,RT0603BRD0793K1L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0793K1L,HOLD
+R12,1,47k,Yageo,RT0603BRD0747KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0747KL,HOLD
+C7,1,220p,Murata,GRM1885C1H221JA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM1885C1H221JA01D,HOLD
+C8,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+C9,1,2.2u,Murata,GRM21BR71E225KA73L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71E225KA73L,HOLD
+C10,1,100p,Murata,GRM1885C1H101JA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM1885C1H101JA01D,HOLD
+R13,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+C11,1,10n,Murata,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H103KA01D,HOLD
+R14,1,226k,Yageo,RT0603BRD07226KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07226KL,HOLD
+R15,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+C12,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+C13,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+C14,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C15,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C16,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C17,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C18,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C19,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C20,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C21,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+TP6,1,J_REG,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U4,1,TPS259470LRPWR,TI,TPS259470LRPWR,Package_DFN_QFN:VQFN-HR-10_2x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps25947.pdf,https://www.mouser.in/c/?q=TPS259470LRPWR,HOLD
+R16,1,100k,Yageo,RT0603BRD07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07100KL,HOLD
+R17,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R18,1,158k,Yageo,RT0603BRD07158KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07158KL,HOLD
+R19,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R20,1,1.05k,Yageo,RT0603BRD071K05L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD071K05L,HOLD
+C22,1,3.3n,Murata,GRM188R71H332KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H332KA01D,HOLD
+C23,1,2.2n,Murata,GRM188R71H222KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H222KA01D,HOLD
+C24,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C25,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+TP7,1,JETSON_FLT,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+J2,1,JETSON  19V 3A  1+ 2RET,Same Sky,PJ-102BH,Review:PJ102BH,https://www.digikey.in/en/products/result?keywords=PJ-102BH,https://www.mouser.in/c/?q=PJ-102BH,HOLD
+TP8,1,JETSON,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U5,1,LM5175PWP,TI,LM5175PWP,Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x5mm,https://www.ti.com/lit/ds/symlink/lm5175.pdf,https://www.mouser.in/c/?q=LM5175PWP,HOLD
+Q7,1,BSC016N06NS,Infineon,BSC016N06NS,Package_SO:Infineon_PG-TDSON-8-1,https://www.infineon.com/part/BSC016N06NS,https://www.mouser.in/c/?q=BSC016N06NS,HOLD
+Q8,1,BSC016N06NS,Infineon,BSC016N06NS,Package_SO:Infineon_PG-TDSON-8-1,https://www.infineon.com/part/BSC016N06NS,https://www.mouser.in/c/?q=BSC016N06NS,HOLD
+Q9,1,BSC016N06NS,Infineon,BSC016N06NS,Package_SO:Infineon_PG-TDSON-8-1,https://www.infineon.com/part/BSC016N06NS,https://www.mouser.in/c/?q=BSC016N06NS,HOLD
+Q10,1,BSC016N06NS,Infineon,BSC016N06NS,Package_SO:Infineon_PG-TDSON-8-1,https://www.infineon.com/part/BSC016N06NS,https://www.mouser.in/c/?q=BSC016N06NS,HOLD
+L2,1,XAL1510-472MED,Coilcraft,XAL1510-472MED,Review:1510-47,https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1510/xal1510-472/,https://www.mouser.in/c/?q=XAL1510-472MED,HOLD
+R21,1,3m,Vishay,HOLD - Kelvin selection,Resistor_SMD:R_2512_6332Metric,https://www.digikey.in/en/products/result?keywords=HOLD - Kelvin selection,https://www.mouser.in/c/?q=HOLD - Kelvin selection,HOLD
+R22,1,3.5m,Vishay,HOLD - Kelvin selection,Resistor_SMD:R_2512_6332Metric,https://www.digikey.in/en/products/result?keywords=HOLD - Kelvin selection,https://www.mouser.in/c/?q=HOLD - Kelvin selection,HOLD
+R23,1,127k,Yageo,RT0603BRD07127KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07127KL,HOLD
+R24,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R25,1,93.1k,Yageo,RT0603BRD0793K1L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0793K1L,HOLD
+R26,1,47k,Yageo,RT0603BRD0747KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0747KL,HOLD
+C26,1,470p,Murata,GRM1885C1H471JA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM1885C1H471JA01D,HOLD
+C27,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+C28,1,2.2u,Murata,GRM21BR71E225KA73L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71E225KA73L,HOLD
+C29,1,100p,Murata,GRM1885C1H101JA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM1885C1H101JA01D,HOLD
+R27,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+C30,1,10n,Murata,GRM188R71H103KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H103KA01D,HOLD
+R28,1,215k,Yageo,RT0603BRD07215KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07215KL,HOLD
+R29,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+C31,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+C32,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+C33,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C34,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C35,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C36,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C37,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C38,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C39,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C40,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C41,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C42,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C43,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C44,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C45,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C46,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C47,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C48,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+TP9,1,M_REG,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U6,1,TPS259470LRPWR,TI,TPS259470LRPWR,Package_DFN_QFN:VQFN-HR-10_2x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps25947.pdf,https://www.mouser.in/c/?q=TPS259470LRPWR,HOLD
+R30,1,100k,Yageo,RT0603BRD07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07100KL,HOLD
+R31,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R32,1,150k,Yageo,RT0603BRD07150KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07150KL,HOLD
+R33,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R34,1,953,Yageo,RT0603BRD07953L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07953L,HOLD
+C49,1,3.3n,Murata,GRM188R71H332KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H332KA01D,HOLD
+C50,1,2.2n,Murata,GRM188R71H222KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H222KA01D,HOLD
+C51,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C52,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+TP10,1,MOTOR_1_FLT,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+J3,1,MOTOR_1  18V 3A  1+ 2RET,Amass,XT30PW-M,Connector_AMASS:AMASS_XT30PW-M_1x02_P5.0mm_Horizontal,https://www.digikey.in/en/products/result?keywords=XT30PW-M,https://www.mouser.in/c/?q=XT30PW-M,HOLD
+TP11,1,MOTOR_1,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U7,1,TPS259470LRPWR,TI,TPS259470LRPWR,Package_DFN_QFN:VQFN-HR-10_2x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps25947.pdf,https://www.mouser.in/c/?q=TPS259470LRPWR,HOLD
+R35,1,100k,Yageo,RT0603BRD07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07100KL,HOLD
+R36,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R37,1,150k,Yageo,RT0603BRD07150KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07150KL,HOLD
+R38,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R39,1,953,Yageo,RT0603BRD07953L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07953L,HOLD
+C53,1,3.3n,Murata,GRM188R71H332KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H332KA01D,HOLD
+C54,1,2.2n,Murata,GRM188R71H222KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H222KA01D,HOLD
+C55,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C56,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+TP12,1,MOTOR_2_FLT,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+J4,1,MOTOR_2  18V 3A  1+ 2RET,Amass,XT30PW-M,Connector_AMASS:AMASS_XT30PW-M_1x02_P5.0mm_Horizontal,https://www.digikey.in/en/products/result?keywords=XT30PW-M,https://www.mouser.in/c/?q=XT30PW-M,HOLD
+TP13,1,MOTOR_2,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U8,1,TPS259470LRPWR,TI,TPS259470LRPWR,Package_DFN_QFN:VQFN-HR-10_2x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps25947.pdf,https://www.mouser.in/c/?q=TPS259470LRPWR,HOLD
+R40,1,100k,Yageo,RT0603BRD07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07100KL,HOLD
+R41,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R42,1,150k,Yageo,RT0603BRD07150KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07150KL,HOLD
+R43,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R44,1,953,Yageo,RT0603BRD07953L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07953L,HOLD
+C57,1,3.3n,Murata,GRM188R71H332KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H332KA01D,HOLD
+C58,1,2.2n,Murata,GRM188R71H222KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H222KA01D,HOLD
+C59,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C60,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+TP14,1,MOTOR_3_FLT,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+J5,1,MOTOR_3  18V 3A  1+ 2RET,Amass,XT30PW-M,Connector_AMASS:AMASS_XT30PW-M_1x02_P5.0mm_Horizontal,https://www.digikey.in/en/products/result?keywords=XT30PW-M,https://www.mouser.in/c/?q=XT30PW-M,HOLD
+TP15,1,MOTOR_3,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U9,1,TPS259470LRPWR,TI,TPS259470LRPWR,Package_DFN_QFN:VQFN-HR-10_2x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps25947.pdf,https://www.mouser.in/c/?q=TPS259470LRPWR,HOLD
+R45,1,100k,Yageo,RT0603BRD07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07100KL,HOLD
+R46,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R47,1,150k,Yageo,RT0603BRD07150KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07150KL,HOLD
+R48,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R49,1,953,Yageo,RT0603BRD07953L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07953L,HOLD
+C61,1,3.3n,Murata,GRM188R71H332KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H332KA01D,HOLD
+C62,1,2.2n,Murata,GRM188R71H222KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H222KA01D,HOLD
+C63,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C64,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+TP16,1,MOTOR_4_FLT,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+J6,1,MOTOR_4  18V 3A  1+ 2RET,Amass,XT30PW-M,Connector_AMASS:AMASS_XT30PW-M_1x02_P5.0mm_Horizontal,https://www.digikey.in/en/products/result?keywords=XT30PW-M,https://www.mouser.in/c/?q=XT30PW-M,HOLD
+TP17,1,MOTOR_4,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U10,1,LM76005RNPR,TI,LM76005RNPR,Package_DFN_QFN:WQFN-30-1EP_4x6mm_P0.5mm_EP2.6x4.6mm,https://www.ti.com/lit/ds/symlink/lm76005.pdf,https://www.mouser.in/c/?q=LM76005RNPR,HOLD
+C65,1,470n,Murata,GRM188R71C474KA88D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71C474KA88D,HOLD
+C66,1,2.2u,Murata,GRM21BR71E225KA73L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71E225KA73L,HOLD
+C67,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C68,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C69,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C70,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C71,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+L3,1,XAL1010-153MED,Coilcraft,XAL1010-153MED,Review:1010-15,https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-153/,https://www.mouser.in/c/?q=XAL1010-153MED,HOLD
+C72,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C73,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C74,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C75,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C76,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+R50,1,80.6k,Yageo,RT0603BRD0780K6L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0780K6L,HOLD
+R51,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R52,1,130k,Yageo,RT0603BRD07130KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07130KL,HOLD
+R53,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+TP18,1,S_REG,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U11,1,TPS259470LRPWR,TI,TPS259470LRPWR,Package_DFN_QFN:VQFN-HR-10_2x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps25947.pdf,https://www.mouser.in/c/?q=TPS259470LRPWR,HOLD
+R54,1,49.9k,Yageo,RT0603BRD0749K9L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0749K9L,HOLD
+R55,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R56,1,71.5k,Yageo,RT0603BRD0771K5L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0771K5L,HOLD
+R57,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R58,1,2.8k,Yageo,RT0603BRD072K8L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD072K8L,HOLD
+C77,1,3.3n,Murata,GRM188R71H332KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H332KA01D,HOLD
+C78,1,2.2n,Murata,GRM188R71H222KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H222KA01D,HOLD
+C79,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C80,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+TP19,1,STM32_FLT,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+J7,1,STM32  9V 1A  1+ 2RET,JST,B2B-XH-A,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,https://www.digikey.in/en/products/result?keywords=B2B-XH-A,https://www.mouser.in/c/?q=B2B-XH-A,HOLD
+TP20,1,STM32,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U12,1,LM76005RNPR,TI,LM76005RNPR,Package_DFN_QFN:WQFN-30-1EP_4x6mm_P0.5mm_EP2.6x4.6mm,https://www.ti.com/lit/ds/symlink/lm76005.pdf,https://www.mouser.in/c/?q=LM76005RNPR,HOLD
+C81,1,470n,Murata,GRM188R71C474KA88D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71C474KA88D,HOLD
+C82,1,2.2u,Murata,GRM21BR71E225KA73L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71E225KA73L,HOLD
+C83,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C84,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C85,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C86,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C87,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+L4,1,XAL1010-103MED,Coilcraft,XAL1010-103MED,Review:1010-10,https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-103/,https://www.mouser.in/c/?q=XAL1010-103MED,HOLD
+C88,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C89,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C90,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C91,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C92,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C93,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C94,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C95,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+R59,1,40.2k,Yageo,RT0603BRD0740K2L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0740K2L,HOLD
+R60,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R61,1,130k,Yageo,RT0603BRD07130KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07130KL,HOLD
+R62,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+TP21,1,L_REG,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U13,1,TPS259470LRPWR,TI,TPS259470LRPWR,Package_DFN_QFN:VQFN-HR-10_2x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps25947.pdf,https://www.mouser.in/c/?q=TPS259470LRPWR,HOLD
+R63,1,20k,Yageo,RT0603BRD0720KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0720KL,HOLD
+R64,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R65,1,36.5k,Yageo,RT0603BRD0736K5L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0736K5L,HOLD
+R66,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R67,1,6.65k,Yageo,RT0603BRD076K65L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD076K65L,HOLD
+C96,1,3.3n,Murata,GRM188R71H332KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H332KA01D,HOLD
+C97,1,2.2n,Murata,GRM188R71H222KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H222KA01D,HOLD
+C98,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C99,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+TP22,1,BTS_LOGIC_1_FLT,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+J8,1,BTS_LOGIC_1  5V 0.5A  1+ 2RET,JST,B2B-XH-A,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,https://www.digikey.in/en/products/result?keywords=B2B-XH-A,https://www.mouser.in/c/?q=B2B-XH-A,HOLD
+TP23,1,BTS_LOGIC_1,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U14,1,TPS259470LRPWR,TI,TPS259470LRPWR,Package_DFN_QFN:VQFN-HR-10_2x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps25947.pdf,https://www.mouser.in/c/?q=TPS259470LRPWR,HOLD
+R68,1,20k,Yageo,RT0603BRD0720KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0720KL,HOLD
+R69,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R70,1,36.5k,Yageo,RT0603BRD0736K5L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0736K5L,HOLD
+R71,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R72,1,6.65k,Yageo,RT0603BRD076K65L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD076K65L,HOLD
+C100,1,3.3n,Murata,GRM188R71H332KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H332KA01D,HOLD
+C101,1,2.2n,Murata,GRM188R71H222KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H222KA01D,HOLD
+C102,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C103,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+TP24,1,BTS_LOGIC_2_FLT,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+J9,1,BTS_LOGIC_2  5V 0.5A  1+ 2RET,JST,B2B-XH-A,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,https://www.digikey.in/en/products/result?keywords=B2B-XH-A,https://www.mouser.in/c/?q=B2B-XH-A,HOLD
+TP25,1,BTS_LOGIC_2,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U15,1,TPS259470LRPWR,TI,TPS259470LRPWR,Package_DFN_QFN:VQFN-HR-10_2x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps25947.pdf,https://www.mouser.in/c/?q=TPS259470LRPWR,HOLD
+R73,1,20k,Yageo,RT0603BRD0720KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0720KL,HOLD
+R74,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R75,1,36.5k,Yageo,RT0603BRD0736K5L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0736K5L,HOLD
+R76,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R77,1,6.65k,Yageo,RT0603BRD076K65L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD076K65L,HOLD
+C104,1,3.3n,Murata,GRM188R71H332KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H332KA01D,HOLD
+C105,1,2.2n,Murata,GRM188R71H222KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H222KA01D,HOLD
+C106,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C107,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+TP26,1,BTS_LOGIC_3_FLT,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+J10,1,BTS_LOGIC_3  5V 0.5A  1+ 2RET,JST,B2B-XH-A,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,https://www.digikey.in/en/products/result?keywords=B2B-XH-A,https://www.mouser.in/c/?q=B2B-XH-A,HOLD
+TP27,1,BTS_LOGIC_3,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U16,1,TPS259470LRPWR,TI,TPS259470LRPWR,Package_DFN_QFN:VQFN-HR-10_2x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps25947.pdf,https://www.mouser.in/c/?q=TPS259470LRPWR,HOLD
+R78,1,20k,Yageo,RT0603BRD0720KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0720KL,HOLD
+R79,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R80,1,36.5k,Yageo,RT0603BRD0736K5L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0736K5L,HOLD
+R81,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R82,1,6.65k,Yageo,RT0603BRD076K65L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD076K65L,HOLD
+C108,1,3.3n,Murata,GRM188R71H332KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H332KA01D,HOLD
+C109,1,2.2n,Murata,GRM188R71H222KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H222KA01D,HOLD
+C110,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C111,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+TP28,1,BTS_LOGIC_4_FLT,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+J11,1,BTS_LOGIC_4  5V 0.5A  1+ 2RET,JST,B2B-XH-A,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,https://www.digikey.in/en/products/result?keywords=B2B-XH-A,https://www.mouser.in/c/?q=B2B-XH-A,HOLD
+TP29,1,BTS_LOGIC_4,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U17,1,TPS259470LRPWR,TI,TPS259470LRPWR,Package_DFN_QFN:VQFN-HR-10_2x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps25947.pdf,https://www.mouser.in/c/?q=TPS259470LRPWR,HOLD
+R83,1,20k,Yageo,RT0603BRD0720KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0720KL,HOLD
+R84,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R85,1,36.5k,Yageo,RT0603BRD0736K5L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0736K5L,HOLD
+R86,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R87,1,6.65k,Yageo,RT0603BRD076K65L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD076K65L,HOLD
+C112,1,3.3n,Murata,GRM188R71H332KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H332KA01D,HOLD
+C113,1,2.2n,Murata,GRM188R71H222KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H222KA01D,HOLD
+C114,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C115,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+TP30,1,BTS_LOGIC_5_FLT,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+J12,1,BTS_LOGIC_5  5V 0.5A  1+ 2RET,JST,B2B-XH-A,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,https://www.digikey.in/en/products/result?keywords=B2B-XH-A,https://www.mouser.in/c/?q=B2B-XH-A,HOLD
+TP31,1,BTS_LOGIC_5,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U18,1,TPS259470LRPWR,TI,TPS259470LRPWR,Package_DFN_QFN:VQFN-HR-10_2x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps25947.pdf,https://www.mouser.in/c/?q=TPS259470LRPWR,HOLD
+R88,1,20k,Yageo,RT0603BRD0720KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0720KL,HOLD
+R89,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R90,1,36.5k,Yageo,RT0603BRD0736K5L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0736K5L,HOLD
+R91,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R92,1,6.65k,Yageo,RT0603BRD076K65L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD076K65L,HOLD
+C116,1,3.3n,Murata,GRM188R71H332KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H332KA01D,HOLD
+C117,1,2.2n,Murata,GRM188R71H222KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H222KA01D,HOLD
+C118,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C119,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+TP32,1,ULTRASONIC_FLT,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+J13,1,ULTRASONIC  5V 0.5A  1+ 2RET,JST,B2B-XH-A,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,https://www.digikey.in/en/products/result?keywords=B2B-XH-A,https://www.mouser.in/c/?q=B2B-XH-A,HOLD
+TP33,1,ULTRASONIC,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U19,1,LM76005RNPR,TI,LM76005RNPR,Package_DFN_QFN:WQFN-30-1EP_4x6mm_P0.5mm_EP2.6x4.6mm,https://www.ti.com/lit/ds/symlink/lm76005.pdf,https://www.mouser.in/c/?q=LM76005RNPR,HOLD
+C120,1,470n,Murata,GRM188R71C474KA88D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71C474KA88D,HOLD
+C121,1,2.2u,Murata,GRM21BR71E225KA73L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71E225KA73L,HOLD
+C122,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C123,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C124,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C125,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C126,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+L5,1,XAL1010-682MED,Coilcraft,XAL1010-682MED,Review:1010-68,https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-682/,https://www.mouser.in/c/?q=XAL1010-682MED,HOLD
+C127,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C128,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C129,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C130,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C131,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C132,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C133,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C134,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C135,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+C136,1,10u,Murata,GRM32ER71H106KA12L,Capacitor_SMD:C_1210_3225Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM32ER71H106KA12L,HOLD
+R93,1,40.2k,Yageo,RT0603BRD0740K2L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0740K2L,HOLD
+R94,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R95,1,130k,Yageo,RT0603BRD07130KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07130KL,HOLD
+R96,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+TP34,1,N_REG,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+U20,1,TPS259470LRPWR,TI,TPS259470LRPWR,Package_DFN_QFN:VQFN-HR-10_2x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps25947.pdf,https://www.mouser.in/c/?q=TPS259470LRPWR,HOLD
+R97,1,20k,Yageo,RT0603BRD0720KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0720KL,HOLD
+R98,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R99,1,36.5k,Yageo,RT0603BRD0736K5L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0736K5L,HOLD
+R100,1,10k,Yageo,RT0603BRD0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD0710KL,HOLD
+R101,1,665,Yageo,RT0603BRD07665L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip,https://www.mouser.in/c/?q=RT0603BRD07665L,HOLD
+C137,1,3.3n,Murata,GRM188R71H332KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H332KA01D,HOLD
+C138,1,2.2n,Murata,GRM188R71H222KA01D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H222KA01D,HOLD
+C139,1,1u,Murata,GRM21BR71H105KA12L,Capacitor_SMD:C_0805_2012Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM21BR71H105KA12L,HOLD
+C140,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+TP35,1,NEOPIXEL_FLT,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+J14,1,NEOPIXEL  5V 5A  1+ 2RET,Amass,XT30PW-M,Connector_AMASS:AMASS_XT30PW-M_1x02_P5.0mm_Horizontal,https://www.digikey.in/en/products/result?keywords=XT30PW-M,https://www.mouser.in/c/?q=XT30PW-M,HOLD
+TP36,1,NEOPIXEL,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD
+R102,1,100k,Vishay,CRCW1206100KFKTA,Resistor_SMD:R_1206_3216Metric,https://www.digikey.in/en/products/result?keywords=CRCW1206100KFKTA,https://www.mouser.in/c/?q=CRCW1206100KFKTA,HOLD
+R103,1,10k,Vishay,CRCW120610K0FKTA,Resistor_SMD:R_1206_3216Metric,https://www.digikey.in/en/products/result?keywords=CRCW120610K0FKTA,https://www.mouser.in/c/?q=CRCW120610K0FKTA,HOLD
+R104,1,1k,Vishay,CRCW06031K00FKTA,Resistor_SMD:R_0603_1608Metric,https://www.digikey.in/en/products/result?keywords=CRCW06031K00FKTA,https://www.mouser.in/c/?q=CRCW06031K00FKTA,HOLD
+C141,1,100n,Murata,GRM188R71H104KA93D,Capacitor_SMD:C_0603_1608Metric,https://www.murata.com/en-global/products/capacitor/ceramiccapacitor,https://www.mouser.in/c/?q=GRM188R71H104KA93D,HOLD
+D2,1,BAT54S,Diodes Incorporated,BAT54S,Package_TO_SOT_SMD:SOT-23,https://www.diodes.com/assets/Datasheets/BAT54.pdf,https://www.mouser.in/c/?q=BAT54S,HOLD
+J15,1,1 ADC  2 GND  3 REF,JST,B3B-XH-A,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,https://www.digikey.in/en/products/result?keywords=B3B-XH-A,https://www.mouser.in/c/?q=B3B-XH-A,HOLD
+TP37,1,BAT_ADC,PCB,Bare pad,TestPoint:TestPoint_Pad_D1.5mm,https://www.digikey.in/en/products/result?keywords=Bare pad,https://www.mouser.in/c/?q=Bare pad,HOLD

@@ -1,0 +1,33 @@
+Ref,MPN,Function,Pin,Signal,V,A,Mate,Status
+J1,XT90PW-M30.G.Y,BAT,1,GND,0,22,XT90-F,Proposed - verify drawing
+J1,XT90PW-M30.G.Y,BAT,2,BAT,18-25.2,22,XT90-F,Proposed - verify drawing
+J2,PJ-102BH,JETSON,1,JETSON,19,3,5.5x2.5 centre +,Proposed - verify drawing
+J2,PJ-102BH,JETSON,2,GND,0,3,5.5x2.5 centre +,Proposed - verify drawing
+J2,PJ-102BH,JETSON,3,-,NC,3,5.5x2.5 centre +,Proposed - verify drawing
+J3,XT30PW-M,MOTOR_1,1,MGND,0,3,XT30-F,Proposed - verify drawing
+J3,XT30PW-M,MOTOR_1,2,MOTOR_1,18,3,XT30-F,Proposed - verify drawing
+J4,XT30PW-M,MOTOR_2,1,MGND,0,3,XT30-F,Proposed - verify drawing
+J4,XT30PW-M,MOTOR_2,2,MOTOR_2,18,3,XT30-F,Proposed - verify drawing
+J5,XT30PW-M,MOTOR_3,1,MGND,0,3,XT30-F,Proposed - verify drawing
+J5,XT30PW-M,MOTOR_3,2,MOTOR_3,18,3,XT30-F,Proposed - verify drawing
+J6,XT30PW-M,MOTOR_4,1,MGND,0,3,XT30-F,Proposed - verify drawing
+J6,XT30PW-M,MOTOR_4,2,MOTOR_4,18,3,XT30-F,Proposed - verify drawing
+J7,B2B-XH-A,STM32,1,STM32,9,1,XHP-2,Proposed - verify drawing
+J7,B2B-XH-A,STM32,2,GND,0,1,XHP-2,Proposed - verify drawing
+J8,B2B-XH-A,BTS_LOGIC_1,1,BTS_LOGIC_1,5,0.5,XHP-2,Proposed - verify drawing
+J8,B2B-XH-A,BTS_LOGIC_1,2,GND,0,0.5,XHP-2,Proposed - verify drawing
+J9,B2B-XH-A,BTS_LOGIC_2,1,BTS_LOGIC_2,5,0.5,XHP-2,Proposed - verify drawing
+J9,B2B-XH-A,BTS_LOGIC_2,2,GND,0,0.5,XHP-2,Proposed - verify drawing
+J10,B2B-XH-A,BTS_LOGIC_3,1,BTS_LOGIC_3,5,0.5,XHP-2,Proposed - verify drawing
+J10,B2B-XH-A,BTS_LOGIC_3,2,GND,0,0.5,XHP-2,Proposed - verify drawing
+J11,B2B-XH-A,BTS_LOGIC_4,1,BTS_LOGIC_4,5,0.5,XHP-2,Proposed - verify drawing
+J11,B2B-XH-A,BTS_LOGIC_4,2,GND,0,0.5,XHP-2,Proposed - verify drawing
+J12,B2B-XH-A,BTS_LOGIC_5,1,BTS_LOGIC_5,5,0.5,XHP-2,Proposed - verify drawing
+J12,B2B-XH-A,BTS_LOGIC_5,2,GND,0,0.5,XHP-2,Proposed - verify drawing
+J13,B2B-XH-A,ULTRASONIC,1,ULTRASONIC,5,0.5,XHP-2,Proposed - verify drawing
+J13,B2B-XH-A,ULTRASONIC,2,GND,0,0.5,XHP-2,Proposed - verify drawing
+J14,XT30PW-M,NEOPIXEL,1,GND,0,5,XT30-F,Proposed - verify drawing
+J14,XT30PW-M,NEOPIXEL,2,NEOPIXEL,5,5,XT30-F,Proposed - verify drawing
+J15,B3B-XH-A,BAT_ADC,1,BAT_ADC,0-2.29,signal,XHP-3,Proposed - verify drawing
+J15,B3B-XH-A,BAT_ADC,2,GND,0,signal,XHP-3,Proposed - verify drawing
+J15,B3B-XH-A,BAT_ADC,3,REF3V3,3.3,signal,XHP-3,Proposed - verify drawing

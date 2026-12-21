@@ -1,0 +1,1 @@
+2E review only. 463 references, 1214 pin mappings, 227 connected groups and 37 NC. All 39 connector signals match the schedule. Q2 pin mapping and removal of J3.3 accounted for. Q2 DNP. Do not import or build.

@@ -1,0 +1,4 @@
+1008 original pins, 233 groups preserved after normalizing Q2 replacement, ADC series switch and removing new pins.
+1213 pins, 265 groups, 463 symbols, 40 scheduled pins checked.
+MPNs and footprint fields match XML. Fitted symbol MPNs found on all plotted sheets. No unintended singleton nets.
+No proof of physical fit or electrical, transient or thermal performance.

@@ -1,0 +1,1141 @@
+ERC report (2026-12-18T16:34:10, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 35.56 mm): Symbol J1 [J1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 58.42 mm): Symbol TP1 [TP1]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(68.58 mm, 78.74 mm): Symbol F1 [F1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 78.74 mm): Symbol F1 [F1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 101.60 mm): Symbol U1 [U1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 134.62 mm): Symbol C1 [C1]
+[footprint_link_issues]: Footprint 'Infineon_PG-TDSON-8_6.15x5.15mm' not found in library 'Package_SO'
+    ; warning
+    @(68.58 mm, 157.48 mm): Symbol Q1 [Q1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 157.48 mm): Symbol Q1 [Q1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 187.96 mm): Symbol D1 [D1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 210.82 mm): Symbol U2 [U2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 254.00 mm): Symbol R1 [R1]
+[footprint_link_issues]: Footprint 'Infineon_PG-TDSON-8_6.15x5.15mm' not found in library 'Package_SO'
+    ; warning
+    @(68.58 mm, 276.86 mm): Symbol Q2 [Q2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 276.86 mm): Symbol Q2 [Q2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 307.34 mm): Symbol R2 [R2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 330.20 mm): Symbol R3 [R3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 353.06 mm): Symbol R4 [R4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 375.92 mm): Symbol R5 [R5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 398.78 mm): Symbol C2 [C2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 421.64 mm): Symbol TP2 [TP2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 441.96 mm): Symbol R6 [R6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 464.82 mm): Symbol TP3 [TP3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 485.14 mm): Symbol TP4 [TP4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 505.46 mm): Symbol TP5 [TP5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 525.78 mm): Symbol C3 [C3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 35.56 mm): Symbol C4 [C4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 58.42 mm): Symbol C5 [C5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 81.28 mm): Symbol C6 [C6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 104.14 mm): Symbol NT1 [NT1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 35.56 mm): Symbol U3 [U3]
+[footprint_link_issues]: Footprint 'Infineon_PG-TDSON-8_6.15x5.15mm' not found in library 'Package_SO'
+    ; warning
+    @(68.58 mm, 127.00 mm): Symbol Q3 [Q3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 127.00 mm): Symbol Q3 [Q3]
+[footprint_link_issues]: Footprint 'Infineon_PG-TDSON-8_6.15x5.15mm' not found in library 'Package_SO'
+    ; warning
+    @(68.58 mm, 157.48 mm): Symbol Q4 [Q4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 157.48 mm): Symbol Q4 [Q4]
+[footprint_link_issues]: Footprint 'Infineon_PG-TDSON-8_6.15x5.15mm' not found in library 'Package_SO'
+    ; warning
+    @(68.58 mm, 187.96 mm): Symbol Q5 [Q5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 187.96 mm): Symbol Q5 [Q5]
+[footprint_link_issues]: Footprint 'Infineon_PG-TDSON-8_6.15x5.15mm' not found in library 'Package_SO'
+    ; warning
+    @(68.58 mm, 218.44 mm): Symbol Q6 [Q6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 218.44 mm): Symbol Q6 [Q6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 248.92 mm): Symbol L1 [L1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 271.78 mm): Symbol R7 [R7]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 294.64 mm): Symbol R8 [R8]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 317.50 mm): Symbol R9 [R9]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 340.36 mm): Symbol R10 [R10]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 363.22 mm): Symbol R11 [R11]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 386.08 mm): Symbol R12 [R12]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 408.94 mm): Symbol C7 [C7]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 431.80 mm): Symbol C8 [C8]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 454.66 mm): Symbol C9 [C9]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 477.52 mm): Symbol C10 [C10]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 500.38 mm): Symbol R13 [R13]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 523.24 mm): Symbol C11 [C11]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 35.56 mm): Symbol R14 [R14]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 58.42 mm): Symbol R15 [R15]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 81.28 mm): Symbol C12 [C12]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 104.14 mm): Symbol D2 [D2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 127.00 mm): Symbol C13 [C13]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 149.86 mm): Symbol D3 [D3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 172.72 mm): Symbol C14 [C14]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 195.58 mm): Symbol C15 [C15]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 218.44 mm): Symbol C16 [C16]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 241.30 mm): Symbol C17 [C17]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 264.16 mm): Symbol C18 [C18]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 287.02 mm): Symbol C19 [C19]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 309.88 mm): Symbol C20 [C20]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 332.74 mm): Symbol C21 [C21]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 355.60 mm): Symbol C22 [C22]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 378.46 mm): Symbol C23 [C23]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 401.32 mm): Symbol TP6 [TP6]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(185.42 mm, 421.64 mm): Symbol U4 [U4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 421.64 mm): Symbol U4 [U4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 464.82 mm): Symbol R16 [R16]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 487.68 mm): Symbol R17 [R17]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 510.54 mm): Symbol R18 [R18]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 533.40 mm): Symbol R19 [R19]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 35.56 mm): Symbol R20 [R20]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 58.42 mm): Symbol C24 [C24]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 81.28 mm): Symbol C25 [C25]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 104.14 mm): Symbol C26 [C26]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 127.00 mm): Symbol C27 [C27]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 149.86 mm): Symbol TP7 [TP7]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(302.26 mm, 170.18 mm): Symbol J2 [J2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 170.18 mm): Symbol J2 [J2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 195.58 mm): Symbol TP8 [TP8]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 35.56 mm): Symbol U5 [U5]
+[footprint_link_issues]: Footprint 'Infineon_PG-TDSON-8_6.15x5.15mm' not found in library 'Package_SO'
+    ; warning
+    @(68.58 mm, 127.00 mm): Symbol Q7 [Q7]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 127.00 mm): Symbol Q7 [Q7]
+[footprint_link_issues]: Footprint 'Infineon_PG-TDSON-8_6.15x5.15mm' not found in library 'Package_SO'
+    ; warning
+    @(68.58 mm, 157.48 mm): Symbol Q8 [Q8]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 157.48 mm): Symbol Q8 [Q8]
+[footprint_link_issues]: Footprint 'Infineon_PG-TDSON-8_6.15x5.15mm' not found in library 'Package_SO'
+    ; warning
+    @(68.58 mm, 187.96 mm): Symbol Q9 [Q9]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 187.96 mm): Symbol Q9 [Q9]
+[footprint_link_issues]: Footprint 'Infineon_PG-TDSON-8_6.15x5.15mm' not found in library 'Package_SO'
+    ; warning
+    @(68.58 mm, 218.44 mm): Symbol Q10 [Q10]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 218.44 mm): Symbol Q10 [Q10]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 248.92 mm): Symbol L2 [L2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 271.78 mm): Symbol R21 [R21]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 294.64 mm): Symbol R22 [R22]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 317.50 mm): Symbol R23 [R23]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 340.36 mm): Symbol R24 [R24]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 363.22 mm): Symbol R25 [R25]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 386.08 mm): Symbol R26 [R26]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 408.94 mm): Symbol C28 [C28]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 431.80 mm): Symbol C29 [C29]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 454.66 mm): Symbol C30 [C30]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 477.52 mm): Symbol C31 [C31]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 500.38 mm): Symbol R27 [R27]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 523.24 mm): Symbol C32 [C32]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 35.56 mm): Symbol R28 [R28]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 58.42 mm): Symbol R29 [R29]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 81.28 mm): Symbol C33 [C33]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 104.14 mm): Symbol D4 [D4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 127.00 mm): Symbol C34 [C34]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 149.86 mm): Symbol D5 [D5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 172.72 mm): Symbol C35 [C35]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 195.58 mm): Symbol C36 [C36]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 218.44 mm): Symbol C37 [C37]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 241.30 mm): Symbol C38 [C38]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 264.16 mm): Symbol C39 [C39]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 287.02 mm): Symbol C40 [C40]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 309.88 mm): Symbol C41 [C41]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 332.74 mm): Symbol C42 [C42]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 355.60 mm): Symbol C43 [C43]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 378.46 mm): Symbol C44 [C44]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 401.32 mm): Symbol C45 [C45]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 424.18 mm): Symbol C46 [C46]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 447.04 mm): Symbol C47 [C47]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 469.90 mm): Symbol C48 [C48]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 492.76 mm): Symbol C49 [C49]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 515.62 mm): Symbol C50 [C50]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 538.48 mm): Symbol C51 [C51]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 35.56 mm): Symbol C52 [C52]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 58.42 mm): Symbol TP9 [TP9]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(302.26 mm, 78.74 mm): Symbol U6 [U6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 78.74 mm): Symbol U6 [U6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 121.92 mm): Symbol R30 [R30]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 144.78 mm): Symbol R31 [R31]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 167.64 mm): Symbol R32 [R32]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 190.50 mm): Symbol R33 [R33]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 213.36 mm): Symbol R34 [R34]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 236.22 mm): Symbol C53 [C53]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 259.08 mm): Symbol C54 [C54]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 281.94 mm): Symbol C55 [C55]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 304.80 mm): Symbol C56 [C56]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 327.66 mm): Symbol D6 [D6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 350.52 mm): Symbol TP10 [TP10]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 370.84 mm): Symbol J3 [J3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 393.70 mm): Symbol TP11 [TP11]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(302.26 mm, 414.02 mm): Symbol U7 [U7]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 414.02 mm): Symbol U7 [U7]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 457.20 mm): Symbol R35 [R35]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 480.06 mm): Symbol R36 [R36]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 502.92 mm): Symbol R37 [R37]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 525.78 mm): Symbol R38 [R38]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 35.56 mm): Symbol R39 [R39]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 58.42 mm): Symbol C57 [C57]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 81.28 mm): Symbol C58 [C58]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 104.14 mm): Symbol C59 [C59]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 127.00 mm): Symbol C60 [C60]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 149.86 mm): Symbol D7 [D7]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 172.72 mm): Symbol TP12 [TP12]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 193.04 mm): Symbol J4 [J4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 215.90 mm): Symbol TP13 [TP13]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(419.10 mm, 236.22 mm): Symbol U8 [U8]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 236.22 mm): Symbol U8 [U8]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 279.40 mm): Symbol R40 [R40]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 302.26 mm): Symbol R41 [R41]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 325.12 mm): Symbol R42 [R42]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 347.98 mm): Symbol R43 [R43]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 370.84 mm): Symbol R44 [R44]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 393.70 mm): Symbol C61 [C61]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 416.56 mm): Symbol C62 [C62]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 439.42 mm): Symbol C63 [C63]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 462.28 mm): Symbol C64 [C64]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 485.14 mm): Symbol D8 [D8]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 508.00 mm): Symbol TP14 [TP14]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 528.32 mm): Symbol J5 [J5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 35.56 mm): Symbol TP15 [TP15]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(535.94 mm, 55.88 mm): Symbol U9 [U9]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 55.88 mm): Symbol U9 [U9]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 99.06 mm): Symbol R45 [R45]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 121.92 mm): Symbol R46 [R46]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 144.78 mm): Symbol R47 [R47]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 167.64 mm): Symbol R48 [R48]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 190.50 mm): Symbol R49 [R49]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 213.36 mm): Symbol C65 [C65]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 236.22 mm): Symbol C66 [C66]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 259.08 mm): Symbol C67 [C67]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 281.94 mm): Symbol C68 [C68]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 304.80 mm): Symbol D9 [D9]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 327.66 mm): Symbol TP16 [TP16]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 347.98 mm): Symbol J6 [J6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 370.84 mm): Symbol TP17 [TP17]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 35.56 mm): Symbol U10 [U10]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 132.08 mm): Symbol C69 [C69]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 154.94 mm): Symbol C70 [C70]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 177.80 mm): Symbol C71 [C71]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 200.66 mm): Symbol C72 [C72]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 223.52 mm): Symbol C73 [C73]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 246.38 mm): Symbol C74 [C74]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 269.24 mm): Symbol C75 [C75]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 292.10 mm): Symbol L3 [L3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 314.96 mm): Symbol C76 [C76]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 337.82 mm): Symbol C77 [C77]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 360.68 mm): Symbol C78 [C78]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 383.54 mm): Symbol C79 [C79]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 406.40 mm): Symbol C80 [C80]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 429.26 mm): Symbol R50 [R50]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 452.12 mm): Symbol R51 [R51]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 474.98 mm): Symbol R52 [R52]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 497.84 mm): Symbol R53 [R53]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 520.70 mm): Symbol TP18 [TP18]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(185.42 mm, 35.56 mm): Symbol U11 [U11]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 35.56 mm): Symbol U11 [U11]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 78.74 mm): Symbol R54 [R54]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 101.60 mm): Symbol R55 [R55]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 124.46 mm): Symbol R56 [R56]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 147.32 mm): Symbol R57 [R57]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 170.18 mm): Symbol R58 [R58]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 193.04 mm): Symbol C81 [C81]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 215.90 mm): Symbol C82 [C82]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 238.76 mm): Symbol C83 [C83]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 261.62 mm): Symbol C84 [C84]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 284.48 mm): Symbol TP19 [TP19]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 304.80 mm): Symbol J7 [J7]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 327.66 mm): Symbol TP20 [TP20]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 347.98 mm): Symbol U12 [U12]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 444.50 mm): Symbol C85 [C85]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 467.36 mm): Symbol C86 [C86]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 490.22 mm): Symbol C87 [C87]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 513.08 mm): Symbol C88 [C88]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 535.94 mm): Symbol C89 [C89]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 35.56 mm): Symbol C90 [C90]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 58.42 mm): Symbol C91 [C91]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 81.28 mm): Symbol L4 [L4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 104.14 mm): Symbol C92 [C92]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 127.00 mm): Symbol C93 [C93]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 149.86 mm): Symbol C94 [C94]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 172.72 mm): Symbol C95 [C95]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 195.58 mm): Symbol C96 [C96]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 218.44 mm): Symbol C97 [C97]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 241.30 mm): Symbol C98 [C98]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 264.16 mm): Symbol C99 [C99]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 287.02 mm): Symbol R59 [R59]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 309.88 mm): Symbol R60 [R60]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 332.74 mm): Symbol R61 [R61]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 355.60 mm): Symbol R62 [R62]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 378.46 mm): Symbol TP21 [TP21]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(302.26 mm, 398.78 mm): Symbol U13 [U13]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 398.78 mm): Symbol U13 [U13]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 441.96 mm): Symbol R63 [R63]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 464.82 mm): Symbol R64 [R64]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 487.68 mm): Symbol R65 [R65]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 510.54 mm): Symbol R66 [R66]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 533.40 mm): Symbol R67 [R67]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 35.56 mm): Symbol C100 [C100]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 58.42 mm): Symbol C101 [C101]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 81.28 mm): Symbol C102 [C102]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 104.14 mm): Symbol C103 [C103]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 127.00 mm): Symbol TP22 [TP22]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 147.32 mm): Symbol J8 [J8]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 170.18 mm): Symbol TP23 [TP23]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(419.10 mm, 190.50 mm): Symbol U14 [U14]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 190.50 mm): Symbol U14 [U14]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 233.68 mm): Symbol R68 [R68]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 256.54 mm): Symbol R69 [R69]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 279.40 mm): Symbol R70 [R70]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 302.26 mm): Symbol R71 [R71]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 325.12 mm): Symbol R72 [R72]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 347.98 mm): Symbol C104 [C104]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 370.84 mm): Symbol C105 [C105]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 393.70 mm): Symbol C106 [C106]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 416.56 mm): Symbol C107 [C107]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 439.42 mm): Symbol TP24 [TP24]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 459.74 mm): Symbol J9 [J9]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 482.60 mm): Symbol TP25 [TP25]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(419.10 mm, 502.92 mm): Symbol U15 [U15]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(419.10 mm, 502.92 mm): Symbol U15 [U15]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 35.56 mm): Symbol R73 [R73]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 58.42 mm): Symbol R74 [R74]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 81.28 mm): Symbol R75 [R75]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 104.14 mm): Symbol R76 [R76]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 127.00 mm): Symbol R77 [R77]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 149.86 mm): Symbol C108 [C108]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 172.72 mm): Symbol C109 [C109]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 195.58 mm): Symbol C110 [C110]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 218.44 mm): Symbol C111 [C111]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 241.30 mm): Symbol TP26 [TP26]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 261.62 mm): Symbol J10 [J10]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 284.48 mm): Symbol TP27 [TP27]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(535.94 mm, 304.80 mm): Symbol U16 [U16]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 304.80 mm): Symbol U16 [U16]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 347.98 mm): Symbol R78 [R78]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 370.84 mm): Symbol R79 [R79]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 393.70 mm): Symbol R80 [R80]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 416.56 mm): Symbol R81 [R81]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 439.42 mm): Symbol R82 [R82]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 462.28 mm): Symbol C112 [C112]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 485.14 mm): Symbol C113 [C113]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 508.00 mm): Symbol C114 [C114]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(535.94 mm, 530.86 mm): Symbol C115 [C115]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 35.56 mm): Symbol TP28 [TP28]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 55.88 mm): Symbol J11 [J11]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 78.74 mm): Symbol TP29 [TP29]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(652.78 mm, 99.06 mm): Symbol U17 [U17]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 99.06 mm): Symbol U17 [U17]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 142.24 mm): Symbol R83 [R83]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 165.10 mm): Symbol R84 [R84]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 187.96 mm): Symbol R85 [R85]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 210.82 mm): Symbol R86 [R86]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 233.68 mm): Symbol R87 [R87]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 256.54 mm): Symbol C116 [C116]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 279.40 mm): Symbol C117 [C117]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 302.26 mm): Symbol C118 [C118]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 325.12 mm): Symbol C119 [C119]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 347.98 mm): Symbol TP30 [TP30]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 368.30 mm): Symbol J12 [J12]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 391.16 mm): Symbol TP31 [TP31]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(652.78 mm, 411.48 mm): Symbol U18 [U18]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 411.48 mm): Symbol U18 [U18]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 454.66 mm): Symbol R88 [R88]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 477.52 mm): Symbol R89 [R89]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 500.38 mm): Symbol R90 [R90]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(652.78 mm, 523.24 mm): Symbol R91 [R91]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(769.62 mm, 35.56 mm): Symbol R92 [R92]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(769.62 mm, 58.42 mm): Symbol C120 [C120]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(769.62 mm, 81.28 mm): Symbol C121 [C121]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(769.62 mm, 104.14 mm): Symbol C122 [C122]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(769.62 mm, 127.00 mm): Symbol C123 [C123]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(769.62 mm, 149.86 mm): Symbol TP32 [TP32]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(769.62 mm, 170.18 mm): Symbol J13 [J13]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(769.62 mm, 193.04 mm): Symbol TP33 [TP33]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 35.56 mm): Symbol U19 [U19]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 132.08 mm): Symbol C124 [C124]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 154.94 mm): Symbol C125 [C125]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 177.80 mm): Symbol C126 [C126]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 200.66 mm): Symbol C127 [C127]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 223.52 mm): Symbol C128 [C128]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 246.38 mm): Symbol C129 [C129]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 269.24 mm): Symbol C130 [C130]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 292.10 mm): Symbol L5 [L5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 314.96 mm): Symbol C131 [C131]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 337.82 mm): Symbol C132 [C132]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 360.68 mm): Symbol C133 [C133]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 383.54 mm): Symbol C134 [C134]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 406.40 mm): Symbol C135 [C135]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 429.26 mm): Symbol C136 [C136]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 452.12 mm): Symbol C137 [C137]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 474.98 mm): Symbol C138 [C138]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 497.84 mm): Symbol C139 [C139]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(68.58 mm, 520.70 mm): Symbol C140 [C140]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 35.56 mm): Symbol R93 [R93]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 58.42 mm): Symbol R94 [R94]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 81.28 mm): Symbol R95 [R95]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 104.14 mm): Symbol R96 [R96]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 127.00 mm): Symbol TP34 [TP34]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Review'
+    ; warning
+    @(185.42 mm, 147.32 mm): Symbol U20 [U20]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 147.32 mm): Symbol U20 [U20]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 190.50 mm): Symbol R97 [R97]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 213.36 mm): Symbol R98 [R98]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 236.22 mm): Symbol R99 [R99]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 259.08 mm): Symbol R100 [R100]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 281.94 mm): Symbol R101 [R101]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 304.80 mm): Symbol C141 [C141]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 327.66 mm): Symbol C142 [C142]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 350.52 mm): Symbol C143 [C143]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 373.38 mm): Symbol C144 [C144]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 396.24 mm): Symbol TP35 [TP35]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 416.56 mm): Symbol J14 [J14]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 439.42 mm): Symbol TP36 [TP36]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 459.74 mm): Symbol R102 [R102]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 482.60 mm): Symbol R103 [R103]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 505.46 mm): Symbol R104 [R104]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(185.42 mm, 528.32 mm): Symbol C145 [C145]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 35.56 mm): Symbol D10 [D10]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 60.96 mm): Symbol J15 [J15]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Review'
+    ; warning
+    @(302.26 mm, 86.36 mm): Symbol TP37 [TP37]
+
+***** Sheet /01_Input_Protection/
+
+***** Sheet /02_19V_Jetson/
+
+***** Sheet /03_18V_Motors/
+
+***** Sheet /04_9V_And_5V_Logic/
+
+***** Sheet /05_5V_NeoPixel_And_Battery_Monitor/
+
+ ** ERC messages: 373  Errors 0  Warnings 373
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

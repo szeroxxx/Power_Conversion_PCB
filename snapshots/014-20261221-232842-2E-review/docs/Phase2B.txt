@@ -1,0 +1,142 @@
+Phase 2B — Correct and redraw the schematic before PCB layout
+
+Continue in the same project:
+C:\Users\Sagar\Documents\KiCad\Power_Conversion_PCB
+
+Do not start PCB layout. Do not generate Gerbers or drill files. Create a new snapshot before editing, for example snapshots/006-before-phase2b-corrections.
+
+I reviewed reports/Schematic.pdf. ERC is clean, but the schematic is not yet electrically frozen or human-reviewable. Apply every correction below, update the calculations/BOM/connector schedule/matrix, rerun ERC, and stop for schematic approval before layout.
+
+1. REDRAW FOR HUMAN REVIEW
+- The present A0 sheets place tiny symbols in one corner and connect almost everything only with net labels. This is not an acceptable review schematic.
+- Redraw each sheet at readable A3 or A2 size.
+- Use real wires for local circuits: controller to MOSFETs, inductor, feedback, compensation, bootstrap, current sense, eFuse setting components and connector branches.
+- Use net labels mainly for global power nets and signals crossing sheets.
+- Arrange each converter in normal signal/power flow: input on the left, power stage in the middle, output connector on the right.
+- Use correct KiCad electrical pin types. Do not set custom IC pins to passive merely to obtain zero ERC warnings.
+- Add title, revision, date, sheet names and clear design notes.
+- Export a readable schematic PDF and visually check every page before reporting completion.
+
+2. INPUT SURGE AND OVERVOLTAGE PROTECTION
+Approved changes:
+- Replace TPS2491DGSR with TI LM5069MM-2/NOPB.
+- LM5069-2 is the auto-restart variant. Use it for inrush control, current limit, power limit, UVLO and independent OVLO disconnection.
+- Set OVLO to disconnect the protected bus at approximately 27.0 V. Show threshold tolerance and hysteresis.
+- Replace SMCJ30A with Littelfuse SMCJ28A.
+- Replace the 470 uF / 35 V bulk capacitors with Panasonic EEU-FR1H471, 470 uF / 50 V.
+- Input and protected-bus ceramic capacitors that can see the TVS clamp voltage must be rated at least 63 V, preferably 100 V. Give exact MPNs and check DC-bias derating.
+- Recalculate TVS clamp exposure for every downstream part using absolute-maximum ratings, not only recommended operating voltage.
+- Verify LM5069 MOSFET safe operating area during startup into the total downstream capacitance, output short circuit, current limit and OVLO turn-off.
+- Keep LM74700QDBVTQ1 + BSC016N06NS reverse-polarity stage and verify MOSFET orientation, gate voltage and thermal rise.
+
+3. INPUT CURRENT LIMIT
+- The original 22 A value was a nominal design target, not an absolute ceiling that must never be exceeded under component tolerance.
+- Set LM5069 nominal input current limit to 24 A.
+- Show minimum and maximum trip current using the LM5069 current-sense threshold tolerance and sense-resistor tolerance.
+- Confirm minimum trip current remains above the recalculated full-load input current at 18.0 V with margin.
+- Confirm maximum trip current, fuse behaviour, connector rating, fuse-holder heating, MOSFET heating and BMS 30 A limit are coordinated.
+- Keep the 25 A main fuse unless your coordination calculation proves it will nuisance-blow at full load and maximum ambient temperature. If you propose changing it, show the calculation and exact replacement MPN.
+- Give the exact sense-resistor MPN, resistance, tolerance, power rating, pulse rating and temperature rise. Do not use an unspecified parallel-resistor combination.
+
+4. BRANCH eFUSE CORRECTIONS
+Replace every TPS259470LRPWR latch-off eFuse with TI TPS259470ARPWR auto-retry eFuse.
+
+Set nominal current limits to:
+- 19 V Jetson, 3 A load: 3.6 A
+- 18 V motors, 3 A each: 3.6 A each
+- 9 V STM32, 1 A load: 1.3 A
+- 5 V BTS7960 logic, 0.5 A design load each: 0.65 A each
+- 5 V ultrasonic, 0.5 A design load: 0.65 A
+- 5 V NeoPixel: see section 5
+
+For every branch show:
+- ILIM resistor value and exact MPN
+- Nominal, minimum and maximum trip current
+- OVLO threshold and tolerance
+- dV/dt capacitor and output rise time
+- ITIMER capacitor, blanking time and fault behaviour
+- eFuse voltage drop and thermal rise at continuous load
+- AUXOFF and FLT pin connections exactly as required by the datasheet; do not leave control pins floating unless the datasheet explicitly permits it
+
+Motor branches must tolerate normal startup surge without permanent latch-off. Calculate ITIMER blanking and state the assumed surge current/duration used.
+
+5. NEOPIXEL RAIL DECISION
+- Keep TI LM76005RNPR.
+- Derate and label the NeoPixel output as 5 V / 4 A continuous, not 5 A.
+- Set its TPS259470ARPWR nominal current limit to 4.5 A.
+- Recalculate regulator, inductor, eFuse, connector and copper thermal margins at 4 A.
+- Update the schematic, connector label, BOM, power budget, architecture and matrix from 5 A to 4 A.
+- Recalculate total simultaneous output power and input current at 18.0 V, 22.2 V and 25.2 V after this change.
+
+6. BATTERY-MONITOR FAULT PROTECTION
+- Do not leave the present BAT54S arrangement unchanged.
+- The ADC must remain safe and must not back-power the STM32 when 3V3_REF is absent or the STM32 is unpowered.
+- Split the 100 kOhm upper divider resistor into two series resistors so one resistor short does not connect the battery almost directly to the clamp.
+- Add suitable series current limiting between the divider/clamp node and BAT_ADC.
+- Use a clamp arrangement referenced safely to GND, or prove with calculations that the selected clamp cannot back-power 3V3_REF.
+- Calculate normal ADC voltage, clamp leakage error, source impedance, filter cutoff, single-fault current and maximum BAT_ADC voltage for:
+  a) normal operation,
+  b) 3V3_REF absent,
+  c) one upper divider resistor shorted,
+  d) lower divider resistor open.
+- Give exact MPNs for the divider resistors, clamp device, series resistor and filter capacitor.
+
+7. CONVERTER DESIGN VALIDATION
+For both LM5175PWP converters, document and verify:
+- Switching frequency
+- Feedback divider and output-voltage tolerance
+- Inductor ripple and peak current at 18.0 V, 22.2 V and 25.2 V
+- Pulse-current sense resistor value, power and exact MPN
+- Average current-limit setting
+- Slope-compensation calculation
+- Compensation network, estimated crossover frequency and phase margin
+- Soft-start and UVLO thresholds
+- Bootstrap diode and capacitor exact MPNs
+- MOSFET conduction loss, switching loss, gate-drive loss and junction-temperature estimate
+- Input/output capacitor RMS ripple current, voltage rating and DC-bias derating
+- Behaviour during output short circuit and motor regenerative energy returning toward the 18 V rail
+
+For all three LM76005RNPR converters, document and verify:
+- Feedback divider and output tolerance
+- RT resistor and switching frequency
+- EN/UVLO divider
+- Soft-start capacitor
+- Inductor ripple, saturation current and RMS current
+- Input/output capacitor selection and derating
+- Thermal rise at the final continuous load
+
+Replace every generic part such as Bootstrap diode and Motor transient screen with an exact manufacturer part number, rating and calculation. If a motor-output TVS cannot clamp below the eFuse absolute-maximum voltage, do not pretend that it protects the eFuse; use a suitable capacitor/OVLO/active-clamp strategy and state its limits clearly.
+
+8. BOM, FOOTPRINTS AND SOURCING
+- Every component must have manufacturer, exact MPN, value, package, footprint and datasheet field.
+- Verify every footprint against the manufacturer land pattern, including pin 1, polarity, thermal pad, hole size and connector orientation.
+- Verify XT90 and XT30 polarity from the manufacturer drawing and label + and RET clearly.
+- Verify PJ-102BH centre-positive pinout.
+- Add India-available supplier links where available. Mark any part without a verified India source clearly instead of inventing a link.
+- Remove the provisional/engineering-hold status only for items actually verified.
+
+9. DELIVERABLES BEFORE LAYOUT
+Generate and save:
+- Corrected readable schematic PDF
+- ERC report with correct electrical pin types
+- Updated BOM.csv
+- Updated Connectors.csv
+- Updated calculations/Power.md
+- Updated docs/Architecture.md
+- Updated docs/Matrix.md
+- Updated reports/Review.md listing every remaining risk honestly
+- New snapshot after ERC passes, for example snapshots/007-phase2b-schematic-review
+
+Stop before PCB layout and report:
+1. What changed from the previous schematic
+2. Final input-protection design and OVLO threshold
+3. Input current-limit nominal/minimum/maximum values
+4. Every branch eFuse limit and minimum trip current
+5. NeoPixel final rating: 5 V / 4 A
+6. Battery-monitor fault-protection result
+7. ERC errors and warnings
+8. Exact paths to the corrected schematic PDF, BOM, connector schedule and calculations
+9. Every remaining electrical, thermal, footprint or sourcing risk
+10. Confirmation that PCB layout and manufacturing files have not started
+
+Do not ask the previous missing-specification questions. Use the decisions in this prompt and proceed.
