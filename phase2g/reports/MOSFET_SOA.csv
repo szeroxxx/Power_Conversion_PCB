@@ -1,0 +1,7 @@
+﻿Ref,Event,VDS,Id,Power_W,Duration_ms,Energy_J,Bound_A,Ratio,Case_C,Tj_C
+Q2,"Ramp start, worst instantaneous power",25.2,2.945,74.203,12.79,0.435,4.439813177910436,1.508,85,115
+Q2,Hard short in regulated foldback,25.2,2.945,74.203,89.83,6.67,4.439813177910436,1.508,85,115
+Q2,Reapply only after fault cleared and case cool,25.2,2.945,74.203,89.83,6.67,4.439813177910436,1.508,85,115
+Q2,"OVLO forced gate discharge, screening rectangle",45.4,20,908.0,0.1,0.0908,108,5.4,85,106.8
+Q2,"Breaker edge, assume 2 uH, 4.6 us response",25.2,116,2923.2,0.0046,0.0135,225,1.94,85,108.4
+Q2,Conduction 1 second reference,0.0816,20,1.632,1000,1.632,package,see thermal,73.66,74.32
