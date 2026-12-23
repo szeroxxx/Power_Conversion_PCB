@@ -1,0 +1,27 @@
+﻿Net,Source,To,Cross_x,Cross_y,F_mm,In1_mm,In2_mm,B_mm,Section_mm2,Note
+BAT_IN,J1,F1,29.125,9.781,5.443,0.0,0.0,5.443,0.76203,Gross parallel metal across whole section. See PathDrop for current sharing.
+BAT_FUSED,F1,Q1,70.092,10.343,13.509,0.0,0.0,10.246,1.6629,Gross parallel metal across whole section. See PathDrop for current sharing.
+BAT_REV,Q1,R1,78.314,10.03,8.565,0.0,0.0,0.0,0.59956,Gross parallel metal across whole section. See PathDrop for current sharing.
+PASS_D,R1,Q2,83.772,10.102,8.427,0.0,0.0,8.328,1.17287,Gross parallel metal across whole section. See PathDrop for current sharing.
+JET_CS,R16,Q4,79.865,78.399,4.101,0.0,34.977,0.0,1.33638,Gross parallel metal across whole section. See PathDrop for current sharing.
+MOT_CS,R25,Q10,174.326,94.907,0.0,0.0,11.779,0.364,0.37885,Gross parallel metal across whole section. See PathDrop for current sharing.
+MOT_ISNS_P,Q9,R26/R27,200.103,79.529,6.144,0.0,0.0,0.0,0.43006,Gross parallel metal across whole section. See PathDrop for current sharing.
+MOT_SW1,Q7,L2,174.958,81.785,8.566,0.0,0.0,0.0,0.59959,Gross parallel metal across whole section. See PathDrop for current sharing.
+MOT_SW2,L2,Q9,194.142,80.404,4.645,0.0,0.0,0.0,0.32514,Gross parallel metal across whole section. See PathDrop for current sharing.
+JET_SW2,L1,Q6,57.06,81.077,7.566,0.0,7.15,0.0,0.74414,Gross parallel metal across whole section. See PathDrop for current sharing.
+JET_19V,R17,U9,23.52,85.844,7.227,0.0,0.0,47.165,3.80749,Gross parallel metal across whole section. See PathDrop for current sharing.
+LED_5V,L5,U11,23.197,125.723,0.323,0.0,0.0,29.826,2.11042,Gross parallel metal across whole section. See PathDrop for current sharing.
+MCU_9V,L3,U10,113.437,53.818,0.0,0.0,0.0,30.453,2.13172,Gross parallel metal across whole section. See PathDrop for current sharing.
+JETSON,U9,J3,22.0,86.236,0.32,0.0,0.0,0.0,0.0224,Gross parallel metal across whole section. See PathDrop for current sharing.
+NEOPIXEL,U11,J5,22.0,126.233,0.32,0.0,0.0,0.0,0.0224,Gross parallel metal across whole section. See PathDrop for current sharing.
+STM32,U10,J4,126.399,49.809,0.318,0.0,0.0,0.0,0.02224,Gross parallel metal across whole section. See PathDrop for current sharing.
+MOTOR_1,U12,J6,148.114,7.167,5.066,2.756,2.756,2.756,0.71284,Gross parallel metal across whole section. See PathDrop for current sharing.
+MOTOR_2,U13,J7,196.114,7.167,5.066,2.756,2.756,2.756,0.71284,Gross parallel metal across whole section. See PathDrop for current sharing.
+MOTOR_3,U17,J11,182.886,172.833,5.066,2.756,2.756,2.756,0.71284,Gross parallel metal across whole section. See PathDrop for current sharing.
+MOTOR_4,U18,J12,227.886,172.833,5.066,2.756,2.756,2.756,0.71284,Gross parallel metal across whole section. See PathDrop for current sharing.
+MOT_18V,R26/R27,U12/U13/U17/U18,180.31,150.861,5.078,0.0,46.256,36.562,4.30248,Gross parallel metal across whole section. See PathDrop for current sharing.
+LOGIC_5V,L4,U14/U15/U16/U19/U20/U21,29.344,149.106,0.0,0.0,24.675,16.53,1.89737,Gross parallel metal across whole section. See PathDrop for current sharing.
+VBUS_PROT,Q2,Q3/Q7/U5/U6/U7,76.911,125.823,5.022,0.0,84.431,0.0,2.88446,Gross parallel metal across whole section. See PathDrop for current sharing.
+MGND,NT1,J6/J7/J11/J12,140.394,28.696,18.414,58.046,15.737,26.284,5.3424,Gross parallel metal across whole section. See PathDrop for current sharing.
+GND,J1,NT1/J3/J4/J5/J8/J9/J10/J13/J14/J15,21.976,11.264,20.011,30.068,30.068,20.011,4.60566,Gross parallel metal across whole section. See PathDrop for current sharing.
+GND,J1,NT1,85.338,18.498,76.818,176.644,23.399,38.15,14.04903,Gross parallel metal across whole section. See PathDrop for current sharing.

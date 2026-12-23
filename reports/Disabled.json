@@ -1,0 +1,11 @@
+{
+  "board": {},
+  "drc_exclusions": [],
+  "erc": {
+    "footprint_filter": "ignore",
+    "four_way_junction": "ignore",
+    "simulation_model_issue": "ignore",
+    "single_global_label": "ignore"
+  },
+  "erc_exclusions": []
+}

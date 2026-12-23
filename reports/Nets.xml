@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>C:\Users\Sagar\Documents\KiCad\Power_Conversion_PCB\phase2g\Power_Conversion_PCB.kicad_sch</source>
-    <date>2026-12-22T19:14:13</date>
+    <source>C:\Users\Sagar\Documents\KiCad\Power_Conversion_PCB\phase2i\Power_Conversion_PCB.kicad_sch</source>
+    <date>2026-12-23T12:22:15</date>
     <tool>Eeschema 10.0.9</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>Power distribution | Sheet directory</title>
         <company>Power Conversion PCB | Engineering review</company>
-        <rev>2G</rev>
-        <date>2026-12-22</date>
+        <rev>2I</rev>
+        <date>2026-12-23</date>
         <source>Power_Conversion_PCB.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -26,8 +26,8 @@
       <title_block>
         <title>01    Battery entry and disconnect</title>
         <company>Power Conversion PCB | Engineering review</company>
-        <rev>2G</rev>
-        <date>2026-12-22</date>
+        <rev>2I</rev>
+        <date>2026-12-23</date>
         <source>01_Input_Protection.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -44,8 +44,8 @@
       <title_block>
         <title>02    Jetson   /   19 V   3 A</title>
         <company>Power Conversion PCB | Engineering review</company>
-        <rev>2G</rev>
-        <date>2026-12-22</date>
+        <rev>2I</rev>
+        <date>2026-12-23</date>
         <source>02_19V_Jetson.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -62,8 +62,8 @@
       <title_block>
         <title>03    Motor power   /   18 V   12 A</title>
         <company>Power Conversion PCB | Engineering review</company>
-        <rev>2G</rev>
-        <date>2026-12-22</date>
+        <rev>2I</rev>
+        <date>2026-12-23</date>
         <source>03_18V_Motors.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -80,8 +80,8 @@
       <title_block>
         <title>04    Auxiliary conversion</title>
         <company>Power Conversion PCB | Engineering review</company>
-        <rev>2G</rev>
-        <date>2026-12-22</date>
+        <rev>2I</rev>
+        <date>2026-12-23</date>
         <source>04_9V_And_5V_Logic.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -98,8 +98,8 @@
       <title_block>
         <title>05    LEDs and battery measurement</title>
         <company>Power Conversion PCB | Engineering review</company>
-        <rev>2G</rev>
-        <date>2026-12-22</date>
+        <rev>2I</rev>
+        <date>2026-12-23</date>
         <source>05_5V_NeoPixel_And_Battery_Monitor.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -116,8 +116,8 @@
       <title_block>
         <title>06    Compute and LED protection</title>
         <company>Power Conversion PCB | Engineering review</company>
-        <rev>2G</rev>
-        <date>2026-12-22</date>
+        <rev>2I</rev>
+        <date>2026-12-23</date>
         <source>06_Sensitive.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -134,8 +134,8 @@
       <title_block>
         <title>07    Motor power   /   pair 1</title>
         <company>Power Conversion PCB | Engineering review</company>
-        <rev>2G</rev>
-        <date>2026-12-22</date>
+        <rev>2I</rev>
+        <date>2026-12-23</date>
         <source>07_Drives.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -152,8 +152,8 @@
       <title_block>
         <title>08    Motor power   /   pair 2</title>
         <company>Power Conversion PCB | Engineering review</company>
-        <rev>2G</rev>
-        <date>2026-12-22</date>
+        <rev>2I</rev>
+        <date>2026-12-23</date>
         <source>08_Drives.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -170,8 +170,8 @@
       <title_block>
         <title>Logic distribution   /   group 1</title>
         <company>Power Conversion PCB | Engineering review</company>
-        <rev>2G</rev>
-        <date>2026-12-22</date>
+        <rev>2I</rev>
+        <date>2026-12-23</date>
         <source>09_Logic.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -188,8 +188,8 @@
       <title_block>
         <title>Logic distribution   /   group 2</title>
         <company>Power Conversion PCB | Engineering review</company>
-        <rev>2G</rev>
-        <date>2026-12-22</date>
+        <rev>2I</rev>
+        <date>2026-12-23</date>
         <source>10_Logic.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -206,8 +206,8 @@
       <title_block>
         <title>11    Startup and ADC interlocks</title>
         <company>Power Conversion PCB | Engineering review</company>
-        <rev>2G</rev>
-        <date>2026-12-22</date>
+        <rev>2I</rev>
+        <date>2026-12-23</date>
         <source>11_Sequencing.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -224,8 +224,8 @@
       <title_block>
         <title>12    Motor braking   /   pair 1</title>
         <company>Power Conversion PCB | Engineering review</company>
-        <rev>2G</rev>
-        <date>2026-12-22</date>
+        <rev>2I</rev>
+        <date>2026-12-23</date>
         <source>12_Braking.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -242,8 +242,8 @@
       <title_block>
         <title>13    Motor braking   /   pair 2</title>
         <company>Power Conversion PCB | Engineering review</company>
-        <rev>2G</rev>
-        <date>2026-12-22</date>
+        <rev>2I</rev>
+        <date>2026-12-23</date>
         <source>13_Braking.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -438,6 +438,33 @@
       <property name="Sheetfile" value="01_Input_Protection.kicad_sch"/>
       <sheetpath names="/01_Input_Protection/" tstamps="/fd15575e-1382-4330-aa71-24076d1c30f0/"/>
       <tstamps>cb7809bf-5777-4012-b3c2-281c81785310</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C166">
+      <value>100n 100V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://www.yageogroup.com/component-documentation/download/specsheet/C1206C104J1RACTM</datasheet>
+      <fields>
+        <field name="Manufacturer">KEMET</field>
+        <field name="MPN">C1206C104J1RACTM</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/C1206C104J1RACTM</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Review" part="C166" description=""/>
+      <property name="Manufacturer" value="KEMET"/>
+      <property name="MPN" value="C1206C104J1RACTM"/>
+      <property name="Sheetname" value="01_Input_Protection"/>
+      <property name="Sheetfile" value="01_Input_Protection.kicad_sch"/>
+      <sheetpath names="/01_Input_Protection/" tstamps="/fd15575e-1382-4330-aa71-24076d1c30f0/"/>
+      <tstamps>f840fd0e-c858-53f7-9ab7-380f85e9017a</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -755,19 +782,19 @@
       </units>
     </comp>
     <comp ref="R6">
-      <value>13.7k</value>
+      <value>12.7k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <datasheet>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0713K7L</datasheet>
+      <datasheet>https://www.vishay.com/docs/28758/tnpw_e3.pdf</datasheet>
       <fields>
-        <field name="Manufacturer">Yageo</field>
-        <field name="MPN">RT0603BRD0713K7L</field>
+        <field name="Manufacturer">Vishay Dale</field>
+        <field name="MPN">TNPW060312K7BEEA</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
-        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0713K7L</field>
+        <field name="Datasheet">https://www.vishay.com/docs/28758/tnpw_e3.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="R6" description=""/>
-      <property name="Manufacturer" value="Yageo"/>
-      <property name="MPN" value="RT0603BRD0713K7L"/>
+      <property name="Manufacturer" value="Vishay Dale"/>
+      <property name="MPN" value="TNPW060312K7BEEA"/>
       <property name="Sheetname" value="01_Input_Protection"/>
       <property name="Sheetfile" value="01_Input_Protection.kicad_sch"/>
       <sheetpath names="/01_Input_Protection/" tstamps="/fd15575e-1382-4330-aa71-24076d1c30f0/"/>
@@ -799,6 +826,87 @@
       <property name="Sheetfile" value="01_Input_Protection.kicad_sch"/>
       <sheetpath names="/01_Input_Protection/" tstamps="/fd15575e-1382-4330-aa71-24076d1c30f0/"/>
       <tstamps>0c1ad8f8-409c-416b-bc74-49d91231d581</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R172">
+      <value>200</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.vishay.com/docs/28758/tnpw_e3.pdf</datasheet>
+      <fields>
+        <field name="Manufacturer">Vishay Dale</field>
+        <field name="MPN">TNPW0603200RBEEA</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.vishay.com/docs/28758/tnpw_e3.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Review" part="R172" description=""/>
+      <property name="Manufacturer" value="Vishay Dale"/>
+      <property name="MPN" value="TNPW0603200RBEEA"/>
+      <property name="Sheetname" value="01_Input_Protection"/>
+      <property name="Sheetfile" value="01_Input_Protection.kicad_sch"/>
+      <sheetpath names="/01_Input_Protection/" tstamps="/fd15575e-1382-4330-aa71-24076d1c30f0/"/>
+      <tstamps>07c15c1c-c7d0-5d26-9718-9a3c823c62e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R173">
+      <value>200</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.vishay.com/docs/28758/tnpw_e3.pdf</datasheet>
+      <fields>
+        <field name="Manufacturer">Vishay Dale</field>
+        <field name="MPN">TNPW0603200RBEEA</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.vishay.com/docs/28758/tnpw_e3.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Review" part="R173" description=""/>
+      <property name="Manufacturer" value="Vishay Dale"/>
+      <property name="MPN" value="TNPW0603200RBEEA"/>
+      <property name="Sheetname" value="01_Input_Protection"/>
+      <property name="Sheetfile" value="01_Input_Protection.kicad_sch"/>
+      <sheetpath names="/01_Input_Protection/" tstamps="/fd15575e-1382-4330-aa71-24076d1c30f0/"/>
+      <tstamps>a63f1239-306c-5184-93b1-30d76543c67b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R174">
+      <value>1.58k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.vishay.com/docs/28758/tnpw_e3.pdf</datasheet>
+      <fields>
+        <field name="Manufacturer">Vishay Dale</field>
+        <field name="MPN">TNPW06031K58BEEA</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.vishay.com/docs/28758/tnpw_e3.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Review" part="R174" description=""/>
+      <property name="Manufacturer" value="Vishay Dale"/>
+      <property name="MPN" value="TNPW06031K58BEEA"/>
+      <property name="Sheetname" value="01_Input_Protection"/>
+      <property name="Sheetfile" value="01_Input_Protection.kicad_sch"/>
+      <sheetpath names="/01_Input_Protection/" tstamps="/fd15575e-1382-4330-aa71-24076d1c30f0/"/>
+      <tstamps>1aab626a-2e23-5b7f-b3de-1804831b8d28</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -997,12 +1105,12 @@
     </comp>
     <comp ref="U2">
       <value>LM5069MM-1/NOPB</value>
-      <footprint>Package_SO:MSOP-10_3x3mm_P0.5mm</footprint>
+      <footprint>Review:DGS0010A_Heavy</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/lm5069.pdf</datasheet>
       <fields>
         <field name="Manufacturer">TI</field>
         <field name="MPN">LM5069MM-1/NOPB</field>
-        <field name="Footprint">Package_SO:MSOP-10_3x3mm_P0.5mm</field>
+        <field name="Footprint">Review:DGS0010A_Heavy</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lm5069.pdf</field>
         <field name="Description"/>
       </fields>
@@ -1026,6 +1134,39 @@
             <pin num="10"/>
             <pin num="9"/>
             <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U53">
+      <value>LT6108HMS8-1#PBF</value>
+      <footprint>Package_SO:MSOP-8_3x3mm_P0.65mm</footprint>
+      <datasheet>https://www.analog.com/media/en/technical-documentation/data-sheets/610812fa.pdf</datasheet>
+      <fields>
+        <field name="Manufacturer">Analog Devices</field>
+        <field name="MPN">LT6108HMS8-1#PBF</field>
+        <field name="Footprint">Package_SO:MSOP-8_3x3mm_P0.65mm</field>
+        <field name="Datasheet">https://www.analog.com/media/en/technical-documentation/data-sheets/610812fa.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Review" part="U53" description=""/>
+      <property name="Manufacturer" value="Analog Devices"/>
+      <property name="MPN" value="LT6108HMS8-1#PBF"/>
+      <property name="Sheetname" value="01_Input_Protection"/>
+      <property name="Sheetfile" value="01_Input_Protection.kicad_sch"/>
+      <sheetpath names="/01_Input_Protection/" tstamps="/fd15575e-1382-4330-aa71-24076d1c30f0/"/>
+      <tstamps>693cc77d-411b-5596-a4d3-de45b1e47e9a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="7"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="3"/>
+            <pin num="4"/>
           </pins>
         </unit>
       </units>
@@ -5108,19 +5249,19 @@
       </units>
     </comp>
     <comp ref="R40">
-      <value>49.9k</value>
+      <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <datasheet>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0749K9L</datasheet>
+      <datasheet>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL</datasheet>
       <fields>
         <field name="Manufacturer">Yageo</field>
-        <field name="MPN">RT0603BRD0749K9L</field>
+        <field name="MPN">RT0603BRD0710KL</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
-        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0749K9L</field>
+        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="R40" description=""/>
       <property name="Manufacturer" value="Yageo"/>
-      <property name="MPN" value="RT0603BRD0749K9L"/>
+      <property name="MPN" value="RT0603BRD0710KL"/>
       <property name="Sheetname" value="05_5V_NeoPixel_And_Battery_Monitor"/>
       <property name="Sheetfile" value="05_5V_NeoPixel_And_Battery_Monitor.kicad_sch"/>
       <sheetpath names="/05_5V_NeoPixel_And_Battery_Monitor/" tstamps="/bd6d93d8-85c8-414f-b085-1619c6aaaa7c/"/>
@@ -5135,19 +5276,19 @@
       </units>
     </comp>
     <comp ref="R41">
-      <value>49.9k</value>
+      <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <datasheet>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0749K9L</datasheet>
+      <datasheet>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL</datasheet>
       <fields>
         <field name="Manufacturer">Yageo</field>
-        <field name="MPN">RT0603BRD0749K9L</field>
+        <field name="MPN">RT0603BRD0710KL</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
-        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0749K9L</field>
+        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="R41" description=""/>
       <property name="Manufacturer" value="Yageo"/>
-      <property name="MPN" value="RT0603BRD0749K9L"/>
+      <property name="MPN" value="RT0603BRD0710KL"/>
       <property name="Sheetname" value="05_5V_NeoPixel_And_Battery_Monitor"/>
       <property name="Sheetfile" value="05_5V_NeoPixel_And_Battery_Monitor.kicad_sch"/>
       <sheetpath names="/05_5V_NeoPixel_And_Battery_Monitor/" tstamps="/bd6d93d8-85c8-414f-b085-1619c6aaaa7c/"/>
@@ -5162,19 +5303,19 @@
       </units>
     </comp>
     <comp ref="R42">
-      <value>10k</value>
+      <value>2k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <datasheet>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL</datasheet>
+      <datasheet>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD072KL</datasheet>
       <fields>
         <field name="Manufacturer">Yageo</field>
-        <field name="MPN">RT0603BRD0710KL</field>
+        <field name="MPN">RT0603BRD072KL</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
-        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL</field>
+        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD072KL</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="R42" description=""/>
       <property name="Manufacturer" value="Yageo"/>
-      <property name="MPN" value="RT0603BRD0710KL"/>
+      <property name="MPN" value="RT0603BRD072KL"/>
       <property name="Sheetname" value="05_5V_NeoPixel_And_Battery_Monitor"/>
       <property name="Sheetfile" value="05_5V_NeoPixel_And_Battery_Monitor.kicad_sch"/>
       <sheetpath names="/05_5V_NeoPixel_And_Battery_Monitor/" tstamps="/bd6d93d8-85c8-414f-b085-1619c6aaaa7c/"/>
@@ -5189,19 +5330,19 @@
       </units>
     </comp>
     <comp ref="R43">
-      <value>4.7k</value>
+      <value>1.3k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <datasheet>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD074K7L</datasheet>
+      <datasheet>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071K3L</datasheet>
       <fields>
         <field name="Manufacturer">Yageo</field>
-        <field name="MPN">RT0603BRD074K7L</field>
+        <field name="MPN">RT0603BRD071K3L</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
-        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD074K7L</field>
+        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071K3L</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="R43" description=""/>
       <property name="Manufacturer" value="Yageo"/>
-      <property name="MPN" value="RT0603BRD074K7L"/>
+      <property name="MPN" value="RT0603BRD071K3L"/>
       <property name="Sheetname" value="05_5V_NeoPixel_And_Battery_Monitor"/>
       <property name="Sheetfile" value="05_5V_NeoPixel_And_Battery_Monitor.kicad_sch"/>
       <sheetpath names="/05_5V_NeoPixel_And_Battery_Monitor/" tstamps="/bd6d93d8-85c8-414f-b085-1619c6aaaa7c/"/>
@@ -5243,19 +5384,19 @@
       </units>
     </comp>
     <comp ref="R45">
-      <value>47k</value>
+      <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <datasheet>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0747KL</datasheet>
+      <datasheet>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL</datasheet>
       <fields>
         <field name="Manufacturer">Yageo</field>
-        <field name="MPN">RT0603BRD0747KL</field>
+        <field name="MPN">RT0603BRD0710KL</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
-        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0747KL</field>
+        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="R45" description=""/>
       <property name="Manufacturer" value="Yageo"/>
-      <property name="MPN" value="RT0603BRD0747KL"/>
+      <property name="MPN" value="RT0603BRD0710KL"/>
       <property name="Sheetname" value="05_5V_NeoPixel_And_Battery_Monitor"/>
       <property name="Sheetfile" value="05_5V_NeoPixel_And_Battery_Monitor.kicad_sch"/>
       <sheetpath names="/05_5V_NeoPixel_And_Battery_Monitor/" tstamps="/bd6d93d8-85c8-414f-b085-1619c6aaaa7c/"/>
@@ -5758,12 +5899,12 @@
     </comp>
     <comp ref="J4">
       <value>STM32</value>
-      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <footprint>Review:J4_Vertical_Heavy</footprint>
       <datasheet>https://www.jst-mfg.com/product/pdf/eng/ePH.pdf</datasheet>
       <fields>
         <field name="Manufacturer">JST</field>
         <field name="MPN">B2B-PH-K-S</field>
-        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Footprint">Review:J4_Vertical_Heavy</field>
         <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/ePH.pdf</field>
         <field name="Description"/>
       </fields>
@@ -5785,12 +5926,12 @@
     </comp>
     <comp ref="J5">
       <value>NEOPIXEL</value>
-      <footprint>Connector_Molex:Molex_Micro-Fit_3.0_43045-0212_2x01_P3.00mm_Vertical</footprint>
+      <footprint>Review:J5_Vertical_Heavy</footprint>
       <datasheet>https://www.molex.com/en-us/products/part-detail/430450212</datasheet>
       <fields>
         <field name="Manufacturer">Molex</field>
         <field name="MPN">430450212</field>
-        <field name="Footprint">Connector_Molex:Molex_Micro-Fit_3.0_43045-0212_2x01_P3.00mm_Vertical</field>
+        <field name="Footprint">Review:J5_Vertical_Heavy</field>
         <field name="Datasheet">https://www.molex.com/en-us/products/part-detail/430450212</field>
         <field name="Description"/>
       </fields>
@@ -6612,19 +6753,19 @@
       </units>
     </comp>
     <comp ref="U9">
-      <value>TPS259470ARPWR</value>
+      <value>TPS259470LRPWR</value>
       <footprint>Review:RPW0010A</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/tps25947.pdf</datasheet>
       <fields>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="U9" description=""/>
       <property name="Manufacturer" value="TI"/>
-      <property name="MPN" value="TPS259470ARPWR"/>
+      <property name="MPN" value="TPS259470LRPWR"/>
       <property name="Sheetname" value="06_Sensitive"/>
       <property name="Sheetfile" value="06_Sensitive.kicad_sch"/>
       <sheetpath names="/06_Sensitive/" tstamps="/bcf464a3-f7e0-445d-910b-c0d6bdacf360/"/>
@@ -6647,19 +6788,19 @@
       </units>
     </comp>
     <comp ref="U10">
-      <value>TPS259470ARPWR</value>
+      <value>TPS259470LRPWR</value>
       <footprint>Review:RPW0010A</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/tps25947.pdf</datasheet>
       <fields>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="U10" description=""/>
       <property name="Manufacturer" value="TI"/>
-      <property name="MPN" value="TPS259470ARPWR"/>
+      <property name="MPN" value="TPS259470LRPWR"/>
       <property name="Sheetname" value="06_Sensitive"/>
       <property name="Sheetfile" value="06_Sensitive.kicad_sch"/>
       <sheetpath names="/06_Sensitive/" tstamps="/bcf464a3-f7e0-445d-910b-c0d6bdacf360/"/>
@@ -6682,19 +6823,19 @@
       </units>
     </comp>
     <comp ref="U11">
-      <value>TPS259470ARPWR</value>
+      <value>TPS259470LRPWR</value>
       <footprint>Review:RPW0010A</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/tps25947.pdf</datasheet>
       <fields>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="U11" description=""/>
       <property name="Manufacturer" value="TI"/>
-      <property name="MPN" value="TPS259470ARPWR"/>
+      <property name="MPN" value="TPS259470LRPWR"/>
       <property name="Sheetname" value="06_Sensitive"/>
       <property name="Sheetfile" value="06_Sensitive.kicad_sch"/>
       <sheetpath names="/06_Sensitive/" tstamps="/bcf464a3-f7e0-445d-910b-c0d6bdacf360/"/>
@@ -7717,19 +7858,19 @@
       </units>
     </comp>
     <comp ref="U12">
-      <value>TPS259470ARPWR</value>
+      <value>TPS259470LRPWR</value>
       <footprint>Review:RPW0010A</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/tps25947.pdf</datasheet>
       <fields>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="U12" description=""/>
       <property name="Manufacturer" value="TI"/>
-      <property name="MPN" value="TPS259470ARPWR"/>
+      <property name="MPN" value="TPS259470LRPWR"/>
       <property name="Sheetname" value="07_Drives"/>
       <property name="Sheetfile" value="07_Drives.kicad_sch"/>
       <sheetpath names="/07_Drives/" tstamps="/b0cc653f-343e-4c03-a311-93cc4ed309a8/"/>
@@ -7752,19 +7893,19 @@
       </units>
     </comp>
     <comp ref="U13">
-      <value>TPS259470ARPWR</value>
+      <value>TPS259470LRPWR</value>
       <footprint>Review:RPW0010A</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/tps25947.pdf</datasheet>
       <fields>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="U13" description=""/>
       <property name="Manufacturer" value="TI"/>
-      <property name="MPN" value="TPS259470ARPWR"/>
+      <property name="MPN" value="TPS259470LRPWR"/>
       <property name="Sheetname" value="07_Drives"/>
       <property name="Sheetfile" value="07_Drives.kicad_sch"/>
       <sheetpath names="/07_Drives/" tstamps="/b0cc653f-343e-4c03-a311-93cc4ed309a8/"/>
@@ -8703,19 +8844,19 @@
       </units>
     </comp>
     <comp ref="U17">
-      <value>TPS259470ARPWR</value>
+      <value>TPS259470LRPWR</value>
       <footprint>Review:RPW0010A</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/tps25947.pdf</datasheet>
       <fields>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="U17" description=""/>
       <property name="Manufacturer" value="TI"/>
-      <property name="MPN" value="TPS259470ARPWR"/>
+      <property name="MPN" value="TPS259470LRPWR"/>
       <property name="Sheetname" value="08_Drives"/>
       <property name="Sheetfile" value="08_Drives.kicad_sch"/>
       <sheetpath names="/08_Drives/" tstamps="/1e8dce5e-3ffe-4f53-b440-46b379a77bde/"/>
@@ -8738,19 +8879,19 @@
       </units>
     </comp>
     <comp ref="U18">
-      <value>TPS259470ARPWR</value>
+      <value>TPS259470LRPWR</value>
       <footprint>Review:RPW0010A</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/tps25947.pdf</datasheet>
       <fields>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="U18" description=""/>
       <property name="Manufacturer" value="TI"/>
-      <property name="MPN" value="TPS259470ARPWR"/>
+      <property name="MPN" value="TPS259470LRPWR"/>
       <property name="Sheetname" value="08_Drives"/>
       <property name="Sheetfile" value="08_Drives.kicad_sch"/>
       <sheetpath names="/08_Drives/" tstamps="/1e8dce5e-3ffe-4f53-b440-46b379a77bde/"/>
@@ -10035,19 +10176,19 @@
       </units>
     </comp>
     <comp ref="U14">
-      <value>TPS259470ARPWR</value>
+      <value>TPS259470LRPWR</value>
       <footprint>Review:RPW0010A</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/tps25947.pdf</datasheet>
       <fields>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="U14" description=""/>
       <property name="Manufacturer" value="TI"/>
-      <property name="MPN" value="TPS259470ARPWR"/>
+      <property name="MPN" value="TPS259470LRPWR"/>
       <property name="Sheetname" value="09_Logic"/>
       <property name="Sheetfile" value="09_Logic.kicad_sch"/>
       <sheetpath names="/09_Logic/" tstamps="/8516528b-3c52-4245-8afb-b9ff50037f61/"/>
@@ -10070,19 +10211,19 @@
       </units>
     </comp>
     <comp ref="U15">
-      <value>TPS259470ARPWR</value>
+      <value>TPS259470LRPWR</value>
       <footprint>Review:RPW0010A</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/tps25947.pdf</datasheet>
       <fields>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="U15" description=""/>
       <property name="Manufacturer" value="TI"/>
-      <property name="MPN" value="TPS259470ARPWR"/>
+      <property name="MPN" value="TPS259470LRPWR"/>
       <property name="Sheetname" value="09_Logic"/>
       <property name="Sheetfile" value="09_Logic.kicad_sch"/>
       <sheetpath names="/09_Logic/" tstamps="/8516528b-3c52-4245-8afb-b9ff50037f61/"/>
@@ -10105,19 +10246,19 @@
       </units>
     </comp>
     <comp ref="U16">
-      <value>TPS259470ARPWR</value>
+      <value>TPS259470LRPWR</value>
       <footprint>Review:RPW0010A</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/tps25947.pdf</datasheet>
       <fields>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="U16" description=""/>
       <property name="Manufacturer" value="TI"/>
-      <property name="MPN" value="TPS259470ARPWR"/>
+      <property name="MPN" value="TPS259470LRPWR"/>
       <property name="Sheetname" value="09_Logic"/>
       <property name="Sheetfile" value="09_Logic.kicad_sch"/>
       <sheetpath names="/09_Logic/" tstamps="/8516528b-3c52-4245-8afb-b9ff50037f61/"/>
@@ -11514,19 +11655,19 @@
       </units>
     </comp>
     <comp ref="U19">
-      <value>TPS259470ARPWR</value>
+      <value>TPS259470LRPWR</value>
       <footprint>Review:RPW0010A</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/tps25947.pdf</datasheet>
       <fields>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="U19" description=""/>
       <property name="Manufacturer" value="TI"/>
-      <property name="MPN" value="TPS259470ARPWR"/>
+      <property name="MPN" value="TPS259470LRPWR"/>
       <property name="Sheetname" value="10_Logic"/>
       <property name="Sheetfile" value="10_Logic.kicad_sch"/>
       <sheetpath names="/10_Logic/" tstamps="/a4625cca-50dc-4ce7-a114-353af3dae162/"/>
@@ -11549,19 +11690,19 @@
       </units>
     </comp>
     <comp ref="U20">
-      <value>TPS259470ARPWR</value>
+      <value>TPS259470LRPWR</value>
       <footprint>Review:RPW0010A</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/tps25947.pdf</datasheet>
       <fields>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="U20" description=""/>
       <property name="Manufacturer" value="TI"/>
-      <property name="MPN" value="TPS259470ARPWR"/>
+      <property name="MPN" value="TPS259470LRPWR"/>
       <property name="Sheetname" value="10_Logic"/>
       <property name="Sheetfile" value="10_Logic.kicad_sch"/>
       <sheetpath names="/10_Logic/" tstamps="/a4625cca-50dc-4ce7-a114-353af3dae162/"/>
@@ -11584,19 +11725,19 @@
       </units>
     </comp>
     <comp ref="U21">
-      <value>TPS259470ARPWR</value>
+      <value>TPS259470LRPWR</value>
       <footprint>Review:RPW0010A</footprint>
       <datasheet>https://www.ti.com/lit/ds/symlink/tps25947.pdf</datasheet>
       <fields>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Review" part="U21" description=""/>
       <property name="Manufacturer" value="TI"/>
-      <property name="MPN" value="TPS259470ARPWR"/>
+      <property name="MPN" value="TPS259470LRPWR"/>
       <property name="Sheetname" value="10_Logic"/>
       <property name="Sheetfile" value="10_Logic.kicad_sch"/>
       <sheetpath names="/10_Logic/" tstamps="/a4625cca-50dc-4ce7-a114-353af3dae162/"/>
@@ -15204,6 +15345,22 @@
         <pin num="2" name="1" type="passive"/>
       </pins>
     </libpart>
+    <libpart lib="Review" part="C166">
+      <docs>https://www.yageogroup.com/component-documentation/download/specsheet/C1206C104J1RACTM</docs>
+      <fields>
+        <field name="Reference">C166</field>
+        <field name="Value">100n 100V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/C1206C104J1RACTM</field>
+        <field name="Description"/>
+        <field name="Manufacturer">KEMET</field>
+        <field name="MPN">C1206C104J1RACTM</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
     <libpart lib="Review" part="C17">
       <docs>https://in.ftcelectronics.com/datasheets-fd/GRM21BR71E225KA73L.pdf</docs>
       <fields>
@@ -17184,7 +17341,7 @@
       <fields>
         <field name="Reference">J4</field>
         <field name="Value">STM32</field>
-        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Footprint">Review:J4_Vertical_Heavy</field>
         <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/ePH.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">JST</field>
@@ -17200,7 +17357,7 @@
       <fields>
         <field name="Reference">J5</field>
         <field name="Value">NEOPIXEL</field>
-        <field name="Footprint">Connector_Molex:Molex_Micro-Fit_3.0_43045-0212_2x01_P3.00mm_Vertical</field>
+        <field name="Footprint">Review:J5_Vertical_Heavy</field>
         <field name="Datasheet">https://www.molex.com/en-us/products/part-detail/430450212</field>
         <field name="Description"/>
         <field name="Manufacturer">Molex</field>
@@ -18953,6 +19110,54 @@
         <pin num="2" name="1" type="passive"/>
       </pins>
     </libpart>
+    <libpart lib="Review" part="R172">
+      <docs>https://www.vishay.com/docs/28758/tnpw_e3.pdf</docs>
+      <fields>
+        <field name="Reference">R172</field>
+        <field name="Value">200</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.vishay.com/docs/28758/tnpw_e3.pdf</field>
+        <field name="Description"/>
+        <field name="Manufacturer">Vishay Dale</field>
+        <field name="MPN">TNPW0603200RBEEA</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Review" part="R173">
+      <docs>https://www.vishay.com/docs/28758/tnpw_e3.pdf</docs>
+      <fields>
+        <field name="Reference">R173</field>
+        <field name="Value">200</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.vishay.com/docs/28758/tnpw_e3.pdf</field>
+        <field name="Description"/>
+        <field name="Manufacturer">Vishay Dale</field>
+        <field name="MPN">TNPW0603200RBEEA</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Review" part="R174">
+      <docs>https://www.vishay.com/docs/28758/tnpw_e3.pdf</docs>
+      <fields>
+        <field name="Reference">R174</field>
+        <field name="Value">1.58k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.vishay.com/docs/28758/tnpw_e3.pdf</field>
+        <field name="Description"/>
+        <field name="Manufacturer">Vishay Dale</field>
+        <field name="MPN">TNPW06031K58BEEA</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
     <libpart lib="Review" part="R18">
       <docs>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD07127KL</docs>
       <fields>
@@ -19354,41 +19559,9 @@
       </pins>
     </libpart>
     <libpart lib="Review" part="R40">
-      <docs>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0749K9L</docs>
-      <fields>
-        <field name="Reference">R40</field>
-        <field name="Value">49.9k</field>
-        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
-        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0749K9L</field>
-        <field name="Description"/>
-        <field name="Manufacturer">Yageo</field>
-        <field name="MPN">RT0603BRD0749K9L</field>
-      </fields>
-      <pins>
-        <pin num="1" name="0" type="passive"/>
-        <pin num="2" name="1" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Review" part="R41">
-      <docs>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0749K9L</docs>
-      <fields>
-        <field name="Reference">R41</field>
-        <field name="Value">49.9k</field>
-        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
-        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0749K9L</field>
-        <field name="Description"/>
-        <field name="Manufacturer">Yageo</field>
-        <field name="MPN">RT0603BRD0749K9L</field>
-      </fields>
-      <pins>
-        <pin num="1" name="0" type="passive"/>
-        <pin num="2" name="1" type="passive"/>
-      </pins>
-    </libpart>
-    <libpart lib="Review" part="R42">
       <docs>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL</docs>
       <fields>
-        <field name="Reference">R42</field>
+        <field name="Reference">R40</field>
         <field name="Value">10k</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
         <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL</field>
@@ -19401,16 +19574,48 @@
         <pin num="2" name="1" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="Review" part="R43">
-      <docs>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD074K7L</docs>
+    <libpart lib="Review" part="R41">
+      <docs>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL</docs>
       <fields>
-        <field name="Reference">R43</field>
-        <field name="Value">4.7k</field>
+        <field name="Reference">R41</field>
+        <field name="Value">10k</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
-        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD074K7L</field>
+        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL</field>
         <field name="Description"/>
         <field name="Manufacturer">Yageo</field>
-        <field name="MPN">RT0603BRD074K7L</field>
+        <field name="MPN">RT0603BRD0710KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="0" type="passive"/>
+        <pin num="2" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Review" part="R42">
+      <docs>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD072KL</docs>
+      <fields>
+        <field name="Reference">R42</field>
+        <field name="Value">2k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD072KL</field>
+        <field name="Description"/>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RT0603BRD072KL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="0" type="passive"/>
+        <pin num="2" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Review" part="R43">
+      <docs>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071K3L</docs>
+      <fields>
+        <field name="Reference">R43</field>
+        <field name="Value">1.3k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071K3L</field>
+        <field name="Description"/>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RT0603BRD071K3L</field>
       </fields>
       <pins>
         <pin num="1" name="0" type="passive"/>
@@ -19434,15 +19639,15 @@
       </pins>
     </libpart>
     <libpart lib="Review" part="R45">
-      <docs>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0747KL</docs>
+      <docs>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL</docs>
       <fields>
         <field name="Reference">R45</field>
-        <field name="Value">47k</field>
+        <field name="Value">10k</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
-        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0747KL</field>
+        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL</field>
         <field name="Description"/>
         <field name="Manufacturer">Yageo</field>
-        <field name="MPN">RT0603BRD0747KL</field>
+        <field name="MPN">RT0603BRD0710KL</field>
       </fields>
       <pins>
         <pin num="1" name="0" type="passive"/>
@@ -19690,15 +19895,15 @@
       </pins>
     </libpart>
     <libpart lib="Review" part="R6">
-      <docs>https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0713K7L</docs>
+      <docs>https://www.vishay.com/docs/28758/tnpw_e3.pdf</docs>
       <fields>
         <field name="Reference">R6</field>
-        <field name="Value">13.7k</field>
+        <field name="Value">12.7k</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
-        <field name="Datasheet">https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0713K7L</field>
+        <field name="Datasheet">https://www.vishay.com/docs/28758/tnpw_e3.pdf</field>
         <field name="Description"/>
-        <field name="Manufacturer">Yageo</field>
-        <field name="MPN">RT0603BRD0713K7L</field>
+        <field name="Manufacturer">Vishay Dale</field>
+        <field name="MPN">TNPW060312K7BEEA</field>
       </fields>
       <pins>
         <pin num="1" name="0" type="passive"/>
@@ -21182,12 +21387,12 @@
       <docs>https://www.ti.com/lit/ds/symlink/tps25947.pdf</docs>
       <fields>
         <field name="Reference">U10</field>
-        <field name="Value">TPS259470ARPWR</field>
+        <field name="Value">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
       </fields>
       <pins>
         <pin num="1" name="EN" type="input"/>
@@ -21206,12 +21411,12 @@
       <docs>https://www.ti.com/lit/ds/symlink/tps25947.pdf</docs>
       <fields>
         <field name="Reference">U11</field>
-        <field name="Value">TPS259470ARPWR</field>
+        <field name="Value">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
       </fields>
       <pins>
         <pin num="1" name="EN" type="input"/>
@@ -21230,12 +21435,12 @@
       <docs>https://www.ti.com/lit/ds/symlink/tps25947.pdf</docs>
       <fields>
         <field name="Reference">U12</field>
-        <field name="Value">TPS259470ARPWR</field>
+        <field name="Value">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
       </fields>
       <pins>
         <pin num="1" name="EN" type="input"/>
@@ -21254,12 +21459,12 @@
       <docs>https://www.ti.com/lit/ds/symlink/tps25947.pdf</docs>
       <fields>
         <field name="Reference">U13</field>
-        <field name="Value">TPS259470ARPWR</field>
+        <field name="Value">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
       </fields>
       <pins>
         <pin num="1" name="EN" type="input"/>
@@ -21278,12 +21483,12 @@
       <docs>https://www.ti.com/lit/ds/symlink/tps25947.pdf</docs>
       <fields>
         <field name="Reference">U14</field>
-        <field name="Value">TPS259470ARPWR</field>
+        <field name="Value">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
       </fields>
       <pins>
         <pin num="1" name="EN" type="input"/>
@@ -21302,12 +21507,12 @@
       <docs>https://www.ti.com/lit/ds/symlink/tps25947.pdf</docs>
       <fields>
         <field name="Reference">U15</field>
-        <field name="Value">TPS259470ARPWR</field>
+        <field name="Value">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
       </fields>
       <pins>
         <pin num="1" name="EN" type="input"/>
@@ -21326,12 +21531,12 @@
       <docs>https://www.ti.com/lit/ds/symlink/tps25947.pdf</docs>
       <fields>
         <field name="Reference">U16</field>
-        <field name="Value">TPS259470ARPWR</field>
+        <field name="Value">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
       </fields>
       <pins>
         <pin num="1" name="EN" type="input"/>
@@ -21350,12 +21555,12 @@
       <docs>https://www.ti.com/lit/ds/symlink/tps25947.pdf</docs>
       <fields>
         <field name="Reference">U17</field>
-        <field name="Value">TPS259470ARPWR</field>
+        <field name="Value">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
       </fields>
       <pins>
         <pin num="1" name="EN" type="input"/>
@@ -21374,12 +21579,12 @@
       <docs>https://www.ti.com/lit/ds/symlink/tps25947.pdf</docs>
       <fields>
         <field name="Reference">U18</field>
-        <field name="Value">TPS259470ARPWR</field>
+        <field name="Value">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
       </fields>
       <pins>
         <pin num="1" name="EN" type="input"/>
@@ -21398,12 +21603,12 @@
       <docs>https://www.ti.com/lit/ds/symlink/tps25947.pdf</docs>
       <fields>
         <field name="Reference">U19</field>
-        <field name="Value">TPS259470ARPWR</field>
+        <field name="Value">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
       </fields>
       <pins>
         <pin num="1" name="EN" type="input"/>
@@ -21423,7 +21628,7 @@
       <fields>
         <field name="Reference">U2</field>
         <field name="Value">LM5069MM-1/NOPB</field>
-        <field name="Footprint">Package_SO:MSOP-10_3x3mm_P0.5mm</field>
+        <field name="Footprint">Review:DGS0010A_Heavy</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lm5069.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">TI</field>
@@ -21446,12 +21651,12 @@
       <docs>https://www.ti.com/lit/ds/symlink/tps25947.pdf</docs>
       <fields>
         <field name="Reference">U20</field>
-        <field name="Value">TPS259470ARPWR</field>
+        <field name="Value">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
       </fields>
       <pins>
         <pin num="1" name="EN" type="input"/>
@@ -21470,12 +21675,12 @@
       <docs>https://www.ti.com/lit/ds/symlink/tps25947.pdf</docs>
       <fields>
         <field name="Reference">U21</field>
-        <field name="Value">TPS259470ARPWR</field>
+        <field name="Value">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
       </fields>
       <pins>
         <pin num="1" name="EN" type="input"/>
@@ -22171,6 +22376,28 @@
         <pin num="3" name="NC" type="passive"/>
       </pins>
     </libpart>
+    <libpart lib="Review" part="U53">
+      <docs>https://www.analog.com/media/en/technical-documentation/data-sheets/610812fa.pdf</docs>
+      <fields>
+        <field name="Reference">U53</field>
+        <field name="Value">LT6108HMS8-1#PBF</field>
+        <field name="Footprint">Package_SO:MSOP-8_3x3mm_P0.65mm</field>
+        <field name="Datasheet">https://www.analog.com/media/en/technical-documentation/data-sheets/610812fa.pdf</field>
+        <field name="Description"/>
+        <field name="Manufacturer">Analog Devices</field>
+        <field name="MPN">LT6108HMS8-1#PBF</field>
+      </fields>
+      <pins>
+        <pin num="1" name="SENSELO" type="input"/>
+        <pin num="2" name="EN/RST" type="input"/>
+        <pin num="3" name="~{OUTC}" type="open_collector"/>
+        <pin num="4" name="V-" type="power_in"/>
+        <pin num="5" name="INC" type="input"/>
+        <pin num="6" name="OUTA" type="output"/>
+        <pin num="7" name="V+" type="power_in"/>
+        <pin num="8" name="SENSEHI" type="input"/>
+      </pins>
+    </libpart>
     <libpart lib="Review" part="U6">
       <docs>https://www.ti.com/lit/ds/symlink/lm76005.pdf</docs>
       <fields>
@@ -22282,12 +22509,12 @@
       <docs>https://www.ti.com/lit/ds/symlink/tps25947.pdf</docs>
       <fields>
         <field name="Reference">U9</field>
-        <field name="Value">TPS259470ARPWR</field>
+        <field name="Value">TPS259470LRPWR</field>
         <field name="Footprint">Review:RPW0010A</field>
         <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps25947.pdf</field>
         <field name="Description"/>
         <field name="Manufacturer">TI</field>
-        <field name="MPN">TPS259470ARPWR</field>
+        <field name="MPN">TPS259470LRPWR</field>
       </fields>
       <pins>
         <pin num="1" name="EN" type="input"/>
@@ -22315,11 +22542,13 @@
     </net>
     <net code="2" name="/01_Input_Protection/KELVIN_N" class="CONTROL">
       <node ref="R1" pin="4" pinfunction="V-_4" pintype="passive"/>
+      <node ref="R173" pin="1" pintype="passive"/>
       <node ref="U2" pin="1" pinfunction="SENSE_1" pintype="input"/>
     </net>
     <net code="3" name="/01_Input_Protection/KELVIN_P" class="CONTROL">
       <node ref="C2" pin="1" pinfunction="0_1" pintype="passive"/>
       <node ref="R1" pin="3" pinfunction="V+_3" pintype="passive"/>
+      <node ref="R172" pin="1" pintype="passive"/>
       <node ref="U2" pin="2" pinfunction="VIN_2" pintype="power_in"/>
     </net>
     <net code="4" name="/01_Input_Protection/OV_TRIP" class="CONTROL">
@@ -22351,6 +22580,7 @@
       <node ref="R2" pin="2" pinfunction="1_2" pintype="passive"/>
       <node ref="R3" pin="1" pinfunction="0_1" pintype="passive"/>
       <node ref="U2" pin="3" pinfunction="UVLO_3" pintype="input"/>
+      <node ref="U53" pin="3" pinfunction="~{OUTC}_3" pintype="open_collector"/>
     </net>
     <net code="11" name="/02_19V_Jetson/FB_TOP" class="CONTROL">
       <node ref="R13" pin="1" pinfunction="0_1" pintype="passive"/>
@@ -23208,6 +23438,7 @@
       <node ref="TP1" pin="1" pinfunction="TP_1" pintype="passive"/>
     </net>
     <net code="191" name="BAT_REV" class="BAT_20A,CONTROL">
+      <node ref="C166" pin="1" pintype="passive"/>
       <node ref="D1" pin="1" pinfunction="0_1" pintype="passive"/>
       <node ref="Q1" pin="5" pinfunction="D_5" pintype="passive"/>
       <node ref="R1" pin="1" pinfunction="I+_1" pintype="passive"/>
@@ -23216,6 +23447,8 @@
       <node ref="R40" pin="1" pinfunction="0_1" pintype="passive"/>
       <node ref="TP51" pin="1" pinfunction="TP_1" pintype="passive"/>
       <node ref="U1" pin="4" pinfunction="CATHODE_4" pintype="input"/>
+      <node ref="U53" pin="2" pinfunction="EN/RST_2" pintype="input"/>
+      <node ref="U53" pin="7" pinfunction="V+_7" pintype="power_in"/>
     </net>
     <net code="192" name="BR1_12V" class="CONTROL">
       <node ref="C156" pin="1" pinfunction="0_1" pintype="passive"/>
@@ -23318,6 +23551,7 @@
       <node ref="C150" pin="2" pinfunction="1_2" pintype="passive"/>
       <node ref="C152" pin="2" pinfunction="1_2" pintype="passive"/>
       <node ref="C153" pin="2" pinfunction="1_2" pintype="passive"/>
+      <node ref="C166" pin="2" pintype="passive"/>
       <node ref="C17" pin="2" pinfunction="1_2" pintype="passive"/>
       <node ref="C18" pin="2" pinfunction="1_2" pintype="passive"/>
       <node ref="C19" pin="2" pinfunction="1_2" pintype="passive"/>
@@ -23411,6 +23645,7 @@
       <node ref="R126" pin="2" pinfunction="1_2" pintype="passive"/>
       <node ref="R14" pin="2" pinfunction="1_2" pintype="passive"/>
       <node ref="R16" pin="2" pinfunction="1_2" pintype="passive"/>
+      <node ref="R174" pin="2" pintype="passive"/>
       <node ref="R29" pin="2" pinfunction="1_2" pintype="passive"/>
       <node ref="R3" pin="2" pinfunction="1_2" pintype="passive"/>
       <node ref="R31" pin="2" pinfunction="1_2" pintype="passive"/>
@@ -23487,6 +23722,7 @@
       <node ref="U5" pin="25" pinfunction="PGND_25" pintype="power_in"/>
       <node ref="U5" pin="26" pinfunction="PGND_26" pintype="power_in"/>
       <node ref="U5" pin="31" pinfunction="EP_31" pintype="power_in"/>
+      <node ref="U53" pin="4" pinfunction="V-_4" pintype="power_in"/>
       <node ref="U6" pin="13" pinfunction="AGND_13" pintype="power_in"/>
       <node ref="U6" pin="14" pinfunction="AGND_14" pintype="power_in"/>
       <node ref="U6" pin="15" pinfunction="AGND_15" pintype="power_in"/>
@@ -23963,7 +24199,20 @@
       <node ref="R96" pin="2" pinfunction="1_2" pintype="passive"/>
       <node ref="U51" pin="1" pinfunction="K_1" pintype="passive"/>
     </net>
-    <net code="236" name="REF3V3" class="ADC_SIGNAL,CONTROL">
+    <net code="236" name="Net-(U53-INC)" class="CONTROL">
+      <node ref="R174" pin="1" pintype="passive"/>
+      <node ref="U53" pin="5" pinfunction="INC_5" pintype="input"/>
+      <node ref="U53" pin="6" pinfunction="OUTA_6" pintype="output"/>
+    </net>
+    <net code="237" name="Net-(U53-SENSEHI)" class="CONTROL">
+      <node ref="R172" pin="2" pintype="passive"/>
+      <node ref="U53" pin="8" pinfunction="SENSEHI_8" pintype="input"/>
+    </net>
+    <net code="238" name="Net-(U53-SENSELO)" class="CONTROL">
+      <node ref="R173" pin="2" pintype="passive"/>
+      <node ref="U53" pin="1" pinfunction="SENSELO_1" pintype="input"/>
+    </net>
+    <net code="239" name="REF3V3" class="ADC_SIGNAL,CONTROL">
       <node ref="C152" pin="1" pinfunction="0_1" pintype="passive"/>
       <node ref="C153" pin="1" pinfunction="0_1" pintype="passive"/>
       <node ref="J2" pin="3" pinfunction="REF3V3_3" pintype="passive"/>
@@ -23972,25 +24221,25 @@
       <node ref="U22" pin="3" pinfunction="VDD_3" pintype="power_in"/>
       <node ref="U23" pin="14" pinfunction="VDD_14" pintype="power_in"/>
     </net>
-    <net code="237" name="STM32" class="STM32_1A,CONTROL">
+    <net code="240" name="STM32" class="STM32_1A,CONTROL">
       <node ref="C102" pin="1" pinfunction="0_1" pintype="passive"/>
       <node ref="J4" pin="1" pinfunction="+_1" pintype="passive"/>
       <node ref="TP17" pin="1" pinfunction="TP_1" pintype="passive"/>
       <node ref="U10" pin="6" pinfunction="OUT_6" pintype="power_out"/>
     </net>
-    <net code="238" name="S_EN" class="CONTROL">
+    <net code="241" name="S_EN" class="CONTROL">
       <node ref="D7" pin="2" pinfunction="1_2" pintype="passive"/>
       <node ref="R28" pin="2" pinfunction="1_2" pintype="passive"/>
       <node ref="R29" pin="1" pinfunction="0_1" pintype="passive"/>
       <node ref="U5" pin="18" pinfunction="EN_18" pintype="input"/>
     </net>
-    <net code="239" name="ULTRASONIC" class="LOGIC_0P5A,CONTROL">
+    <net code="242" name="ULTRASONIC" class="LOGIC_0P5A,CONTROL">
       <node ref="C150" pin="1" pinfunction="0_1" pintype="passive"/>
       <node ref="J15" pin="1" pinfunction="+_1" pintype="passive"/>
       <node ref="TP50" pin="1" pinfunction="TP_1" pintype="passive"/>
       <node ref="U21" pin="6" pinfunction="OUT_6" pintype="power_out"/>
     </net>
-    <net code="240" name="VBUS_PROT" class="BUS_20A,CONTROL">
+    <net code="243" name="VBUS_PROT" class="BUS_20A,CONTROL">
       <node ref="C10" pin="1" pinfunction="0_1" pintype="passive"/>
       <node ref="C25" pin="1" pinfunction="0_1" pintype="passive"/>
       <node ref="C26" pin="1" pinfunction="0_1" pintype="passive"/>
@@ -24041,178 +24290,178 @@
       <node ref="U7" pin="21" pinfunction="PVIN_21" pintype="power_in"/>
       <node ref="U7" pin="22" pinfunction="PVIN_22" pintype="power_in"/>
     </net>
-    <net code="241" name="unconnected-(U3-PGOOD-Pad17)" class="CONTROL">
+    <net code="244" name="unconnected-(U3-PGOOD-Pad17)" class="CONTROL">
       <node ref="U3" pin="17" pinfunction="PGOOD_17" pintype="open_collector+no_connect"/>
     </net>
-    <net code="242" name="unconnected-(U4-PGOOD-Pad17)" class="CONTROL">
+    <net code="245" name="unconnected-(U4-PGOOD-Pad17)" class="CONTROL">
       <node ref="U4" pin="17" pinfunction="PGOOD_17" pintype="open_collector+no_connect"/>
     </net>
-    <net code="243" name="unconnected-(U5-NC-Pad7)" class="CONTROL">
+    <net code="246" name="unconnected-(U5-NC-Pad7)" class="CONTROL">
       <node ref="U5" pin="7" pinfunction="NC_7" pintype="no_connect"/>
     </net>
-    <net code="244" name="unconnected-(U5-NC-Pad19)" class="CONTROL">
+    <net code="247" name="unconnected-(U5-NC-Pad19)" class="CONTROL">
       <node ref="U5" pin="19" pinfunction="NC_19" pintype="no_connect"/>
     </net>
-    <net code="245" name="unconnected-(U5-NC-Pad23)" class="CONTROL">
+    <net code="248" name="unconnected-(U5-NC-Pad23)" class="CONTROL">
       <node ref="U5" pin="23" pinfunction="NC_23" pintype="no_connect"/>
     </net>
-    <net code="246" name="unconnected-(U5-NC-Pad27)" class="CONTROL">
+    <net code="249" name="unconnected-(U5-NC-Pad27)" class="CONTROL">
       <node ref="U5" pin="27" pinfunction="NC_27" pintype="no_connect"/>
     </net>
-    <net code="247" name="unconnected-(U5-NC-Pad28)" class="CONTROL">
+    <net code="250" name="unconnected-(U5-NC-Pad28)" class="CONTROL">
       <node ref="U5" pin="28" pinfunction="NC_28" pintype="no_connect"/>
     </net>
-    <net code="248" name="unconnected-(U5-NC-Pad29)" class="CONTROL">
+    <net code="251" name="unconnected-(U5-NC-Pad29)" class="CONTROL">
       <node ref="U5" pin="29" pinfunction="NC_29" pintype="no_connect"/>
     </net>
-    <net code="249" name="unconnected-(U5-NC-Pad30)" class="CONTROL">
+    <net code="252" name="unconnected-(U5-NC-Pad30)" class="CONTROL">
       <node ref="U5" pin="30" pinfunction="NC_30" pintype="no_connect"/>
     </net>
-    <net code="250" name="unconnected-(U5-PGOOD-Pad16)" class="CONTROL">
+    <net code="253" name="unconnected-(U5-PGOOD-Pad16)" class="CONTROL">
       <node ref="U5" pin="16" pinfunction="PGOOD_16" pintype="open_collector+no_connect"/>
     </net>
-    <net code="251" name="unconnected-(U5-RT-Pad10)" class="CONTROL">
+    <net code="254" name="unconnected-(U5-RT-Pad10)" class="CONTROL">
       <node ref="U5" pin="10" pinfunction="RT_10" pintype="input+no_connect"/>
     </net>
-    <net code="252" name="unconnected-(U5-SS-Pad11)" class="CONTROL">
+    <net code="255" name="unconnected-(U5-SS-Pad11)" class="CONTROL">
       <node ref="U5" pin="11" pinfunction="SS_11" pintype="input+no_connect"/>
     </net>
-    <net code="253" name="unconnected-(U6-NC-Pad7)" class="CONTROL">
+    <net code="256" name="unconnected-(U6-NC-Pad7)" class="CONTROL">
       <node ref="U6" pin="7" pinfunction="NC_7" pintype="no_connect"/>
     </net>
-    <net code="254" name="unconnected-(U6-NC-Pad19)" class="CONTROL">
+    <net code="257" name="unconnected-(U6-NC-Pad19)" class="CONTROL">
       <node ref="U6" pin="19" pinfunction="NC_19" pintype="no_connect"/>
     </net>
-    <net code="255" name="unconnected-(U6-NC-Pad23)" class="CONTROL">
+    <net code="258" name="unconnected-(U6-NC-Pad23)" class="CONTROL">
       <node ref="U6" pin="23" pinfunction="NC_23" pintype="no_connect"/>
     </net>
-    <net code="256" name="unconnected-(U6-NC-Pad27)" class="CONTROL">
+    <net code="259" name="unconnected-(U6-NC-Pad27)" class="CONTROL">
       <node ref="U6" pin="27" pinfunction="NC_27" pintype="no_connect"/>
     </net>
-    <net code="257" name="unconnected-(U6-NC-Pad28)" class="CONTROL">
+    <net code="260" name="unconnected-(U6-NC-Pad28)" class="CONTROL">
       <node ref="U6" pin="28" pinfunction="NC_28" pintype="no_connect"/>
     </net>
-    <net code="258" name="unconnected-(U6-NC-Pad29)" class="CONTROL">
+    <net code="261" name="unconnected-(U6-NC-Pad29)" class="CONTROL">
       <node ref="U6" pin="29" pinfunction="NC_29" pintype="no_connect"/>
     </net>
-    <net code="259" name="unconnected-(U6-NC-Pad30)" class="CONTROL">
+    <net code="262" name="unconnected-(U6-NC-Pad30)" class="CONTROL">
       <node ref="U6" pin="30" pinfunction="NC_30" pintype="no_connect"/>
     </net>
-    <net code="260" name="unconnected-(U6-PGOOD-Pad16)" class="CONTROL">
+    <net code="263" name="unconnected-(U6-PGOOD-Pad16)" class="CONTROL">
       <node ref="U6" pin="16" pinfunction="PGOOD_16" pintype="open_collector+no_connect"/>
     </net>
-    <net code="261" name="unconnected-(U6-RT-Pad10)" class="CONTROL">
+    <net code="264" name="unconnected-(U6-RT-Pad10)" class="CONTROL">
       <node ref="U6" pin="10" pinfunction="RT_10" pintype="input+no_connect"/>
     </net>
-    <net code="262" name="unconnected-(U6-SS-Pad11)" class="CONTROL">
+    <net code="265" name="unconnected-(U6-SS-Pad11)" class="CONTROL">
       <node ref="U6" pin="11" pinfunction="SS_11" pintype="input+no_connect"/>
     </net>
-    <net code="263" name="unconnected-(U7-NC-Pad7)" class="CONTROL">
+    <net code="266" name="unconnected-(U7-NC-Pad7)" class="CONTROL">
       <node ref="U7" pin="7" pinfunction="NC_7" pintype="no_connect"/>
     </net>
-    <net code="264" name="unconnected-(U7-NC-Pad19)" class="CONTROL">
+    <net code="267" name="unconnected-(U7-NC-Pad19)" class="CONTROL">
       <node ref="U7" pin="19" pinfunction="NC_19" pintype="no_connect"/>
     </net>
-    <net code="265" name="unconnected-(U7-NC-Pad23)" class="CONTROL">
+    <net code="268" name="unconnected-(U7-NC-Pad23)" class="CONTROL">
       <node ref="U7" pin="23" pinfunction="NC_23" pintype="no_connect"/>
     </net>
-    <net code="266" name="unconnected-(U7-NC-Pad27)" class="CONTROL">
+    <net code="269" name="unconnected-(U7-NC-Pad27)" class="CONTROL">
       <node ref="U7" pin="27" pinfunction="NC_27" pintype="no_connect"/>
     </net>
-    <net code="267" name="unconnected-(U7-NC-Pad28)" class="CONTROL">
+    <net code="270" name="unconnected-(U7-NC-Pad28)" class="CONTROL">
       <node ref="U7" pin="28" pinfunction="NC_28" pintype="no_connect"/>
     </net>
-    <net code="268" name="unconnected-(U7-NC-Pad29)" class="CONTROL">
+    <net code="271" name="unconnected-(U7-NC-Pad29)" class="CONTROL">
       <node ref="U7" pin="29" pinfunction="NC_29" pintype="no_connect"/>
     </net>
-    <net code="269" name="unconnected-(U7-NC-Pad30)" class="CONTROL">
+    <net code="272" name="unconnected-(U7-NC-Pad30)" class="CONTROL">
       <node ref="U7" pin="30" pinfunction="NC_30" pintype="no_connect"/>
     </net>
-    <net code="270" name="unconnected-(U7-PGOOD-Pad16)" class="CONTROL">
+    <net code="273" name="unconnected-(U7-PGOOD-Pad16)" class="CONTROL">
       <node ref="U7" pin="16" pinfunction="PGOOD_16" pintype="open_collector+no_connect"/>
     </net>
-    <net code="271" name="unconnected-(U7-RT-Pad10)" class="CONTROL">
+    <net code="274" name="unconnected-(U7-RT-Pad10)" class="CONTROL">
       <node ref="U7" pin="10" pinfunction="RT_10" pintype="input+no_connect"/>
     </net>
-    <net code="272" name="unconnected-(U7-SS-Pad11)" class="CONTROL">
+    <net code="275" name="unconnected-(U7-SS-Pad11)" class="CONTROL">
       <node ref="U7" pin="11" pinfunction="SS_11" pintype="input+no_connect"/>
     </net>
-    <net code="273" name="unconnected-(U8-NC-Pad3)" class="CONTROL">
+    <net code="276" name="unconnected-(U8-NC-Pad3)" class="CONTROL">
       <node ref="U8" pin="3" pinfunction="NC_3" pintype="no_connect"/>
     </net>
-    <net code="274" name="unconnected-(U24-NC-Pad3)" class="CONTROL">
+    <net code="277" name="unconnected-(U24-NC-Pad3)" class="CONTROL">
       <node ref="U24" pin="3" pinfunction="NC_3" pintype="no_connect"/>
     </net>
-    <net code="275" name="unconnected-(U26-NC-Pad3)" class="CONTROL">
+    <net code="278" name="unconnected-(U26-NC-Pad3)" class="CONTROL">
       <node ref="U26" pin="3" pinfunction="NC_3" pintype="no_connect"/>
     </net>
-    <net code="276" name="unconnected-(U28-NC-Pad3)" class="CONTROL">
+    <net code="279" name="unconnected-(U28-NC-Pad3)" class="CONTROL">
       <node ref="U28" pin="3" pinfunction="NC_3" pintype="no_connect"/>
     </net>
-    <net code="277" name="unconnected-(U30-NC-Pad3)" class="CONTROL">
+    <net code="280" name="unconnected-(U30-NC-Pad3)" class="CONTROL">
       <node ref="U30" pin="3" pinfunction="NC_3" pintype="no_connect"/>
     </net>
-    <net code="278" name="unconnected-(U32-NC-Pad3)" class="CONTROL">
+    <net code="281" name="unconnected-(U32-NC-Pad3)" class="CONTROL">
       <node ref="U32" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="279" name="unconnected-(U33-NC-Pad3)" class="CONTROL">
+    <net code="282" name="unconnected-(U33-NC-Pad3)" class="CONTROL">
       <node ref="U33" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="280" name="unconnected-(U34-NC-Pad3)" class="CONTROL">
+    <net code="283" name="unconnected-(U34-NC-Pad3)" class="CONTROL">
       <node ref="U34" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="281" name="unconnected-(U35-NC-Pad3)" class="CONTROL">
+    <net code="284" name="unconnected-(U35-NC-Pad3)" class="CONTROL">
       <node ref="U35" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="282" name="unconnected-(U36-NC-Pad3)" class="CONTROL">
+    <net code="285" name="unconnected-(U36-NC-Pad3)" class="CONTROL">
       <node ref="U36" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="283" name="unconnected-(U37-NC-Pad3)" class="CONTROL">
+    <net code="286" name="unconnected-(U37-NC-Pad3)" class="CONTROL">
       <node ref="U37" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="284" name="unconnected-(U38-NC-Pad3)" class="CONTROL">
+    <net code="287" name="unconnected-(U38-NC-Pad3)" class="CONTROL">
       <node ref="U38" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="285" name="unconnected-(U39-NC-Pad3)" class="CONTROL">
+    <net code="288" name="unconnected-(U39-NC-Pad3)" class="CONTROL">
       <node ref="U39" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="286" name="unconnected-(U40-NC-Pad3)" class="CONTROL">
+    <net code="289" name="unconnected-(U40-NC-Pad3)" class="CONTROL">
       <node ref="U40" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="287" name="unconnected-(U41-NC-Pad3)" class="CONTROL">
+    <net code="290" name="unconnected-(U41-NC-Pad3)" class="CONTROL">
       <node ref="U41" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="288" name="unconnected-(U42-NC-Pad3)" class="CONTROL">
+    <net code="291" name="unconnected-(U42-NC-Pad3)" class="CONTROL">
       <node ref="U42" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="289" name="unconnected-(U43-NC-Pad3)" class="CONTROL">
+    <net code="292" name="unconnected-(U43-NC-Pad3)" class="CONTROL">
       <node ref="U43" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="290" name="unconnected-(U44-NC-Pad3)" class="CONTROL">
+    <net code="293" name="unconnected-(U44-NC-Pad3)" class="CONTROL">
       <node ref="U44" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="291" name="unconnected-(U45-NC-Pad3)" class="CONTROL">
+    <net code="294" name="unconnected-(U45-NC-Pad3)" class="CONTROL">
       <node ref="U45" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="292" name="unconnected-(U46-NC-Pad3)" class="CONTROL">
+    <net code="295" name="unconnected-(U46-NC-Pad3)" class="CONTROL">
       <node ref="U46" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="293" name="unconnected-(U47-NC-Pad3)" class="CONTROL">
+    <net code="296" name="unconnected-(U47-NC-Pad3)" class="CONTROL">
       <node ref="U47" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="294" name="unconnected-(U48-NC-Pad3)" class="CONTROL">
+    <net code="297" name="unconnected-(U48-NC-Pad3)" class="CONTROL">
       <node ref="U48" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="295" name="unconnected-(U49-NC-Pad3)" class="CONTROL">
+    <net code="298" name="unconnected-(U49-NC-Pad3)" class="CONTROL">
       <node ref="U49" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="296" name="unconnected-(U50-NC-Pad3)" class="CONTROL">
+    <net code="299" name="unconnected-(U50-NC-Pad3)" class="CONTROL">
       <node ref="U50" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="297" name="unconnected-(U51-NC-Pad3)" class="CONTROL">
+    <net code="300" name="unconnected-(U51-NC-Pad3)" class="CONTROL">
       <node ref="U51" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
-    <net code="298" name="unconnected-(U52-NC-Pad3)" class="CONTROL">
+    <net code="301" name="unconnected-(U52-NC-Pad3)" class="CONTROL">
       <node ref="U52" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
     </net>
   </nets>
