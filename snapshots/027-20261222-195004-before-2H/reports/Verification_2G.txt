@@ -1,0 +1,10 @@
+Revision 2G  |  KiCad native XML vs reloaded filled board
+498 schematic references = 498 on-board BOM references = 498 matched PCB references. 507 footprints including H1-H6 and FD1-FD3.
+1310 distinct numbered pins, 1418 numbered pad shapes, 298 net names including 58 explicit no-connects, 240 functional nets.
+0 reference, MPN, footprint or pin-net discrepancies, 0 DNP. All 47 connector pins match the independent harness map.
+2674 segments, 1172 vias. Minimum projected courtyard gap 0.1 mm. 42 simplified component models.
+No electrical credit for mechanical NPTH, unnumbered paste or fiducials. HS1 shares Q2 copper. F1 uses the holder footprint.
+
+Default ERC 0 / 0. Strict ERC 19 warnings listed in ERC_review.csv. Default and strict DRC 0 / 0.
+446 assembled component envelopes. Zero pairwise bounding-box overlaps.
+No release files.

@@ -1,0 +1,36 @@
+﻿Rail,Vin,ENlow_est,ENhigh,OVlow_est,OVhigh,Scope
+Jetson,18.68,1.6865,1.7099,1.098,1.1144,energized
+Jetson,19,1.7154,1.7392,1.1168,1.1335,energized
+Jetson,19.32,1.7443,1.7685,1.1356,1.1526,energized
+Jetson,23,2.0767,2.1052,1.3306,1.3403,energized
+Jetson,25.2,2.2755,2.3064,1.3306,1.3403,"pin stress only, IN outside operating range"
+Jetson,28.15,2.5419,2.5763,1.3306,1.3403,"pin stress only, IN outside operating range"
+Jetson,45.4,4.1002,4.1545,1.3306,1.3403,"pin stress only, IN outside operating range"
+Motor each,17.7,1.598,1.6203,0.9932,1.0083,energized
+Motor each,18,1.6251,1.6477,1.0101,1.0254,energized
+Motor each,18.3,1.6522,1.6752,1.0269,1.0425,energized
+Motor each,23,2.0767,2.1052,1.2909,1.31,energized
+Motor each,25.2,2.2755,2.3064,1.3306,1.3403,"pin stress only, IN outside operating range"
+Motor each,28.15,2.5419,2.5763,1.3306,1.3403,"pin stress only, IN outside operating range"
+Motor each,45.4,4.1002,4.1545,1.3306,1.3403,"pin stress only, IN outside operating range"
+MCU,8.93,1.4813,1.5004,1.098,1.1133,energized
+MCU,9.06,1.5029,1.5222,1.114,1.1295,energized
+MCU,9.23,1.5311,1.5507,1.1349,1.1507,energized
+MCU,23,2.52,2.52,1.3306,1.3403,energized
+MCU,25.2,2.52,2.52,1.3306,1.3403,"pin stress only, IN outside operating range"
+MCU,28.15,2.52,2.52,1.3306,1.3403,"pin stress only, IN outside operating range"
+MCU,45.4,2.52,2.52,1.3306,1.3403,"pin stress only, IN outside operating range"
+Logic / ultrasonic each,4.95,1.249,1.2637,1.0632,1.0765,energized
+Logic / ultrasonic each,5.02,1.2667,1.2815,1.0782,1.0917,energized
+Logic / ultrasonic each,5.11,1.2894,1.3045,1.0976,1.1112,energized
+Logic / ultrasonic each,23,2.52,2.52,1.3306,1.3403,energized
+Logic / ultrasonic each,25.2,2.52,2.52,1.3306,1.3403,"pin stress only, IN outside operating range"
+Logic / ultrasonic each,28.15,2.52,2.52,1.3306,1.3403,"pin stress only, IN outside operating range"
+Logic / ultrasonic each,45.4,2.52,2.52,1.3306,1.3403,"pin stress only, IN outside operating range"
+LED,4.95,1.249,1.2637,1.0632,1.0765,energized
+LED,5.02,1.2667,1.2815,1.0782,1.0917,energized
+LED,5.11,1.2894,1.3045,1.0976,1.1112,energized
+LED,23,2.52,2.52,1.3306,1.3403,energized
+LED,25.2,2.52,2.52,1.3306,1.3403,"pin stress only, IN outside operating range"
+LED,28.15,2.52,2.52,1.3306,1.3403,"pin stress only, IN outside operating range"
+LED,45.4,2.52,2.52,1.3306,1.3403,"pin stress only, IN outside operating range"
