@@ -1,0 +1,48 @@
+﻿Ref,MPN,Function,Pin,Signal,V,A,Mate,Status,Pitch_mm,Contact,Rating_A,Role,Edge,X_mm,Y_mm,Orientation_deg,Parity,HarnessDesign
+J1,768290006,BAT,1,GND,0,20,1700010106,Component side. Mirror for mating face.,5.70,768230322,"12/contact design, three per polarity AWG12",Return,North,13.0,6.0,0,PASS,GND
+J1,768290006,BAT,2,GND,0,20,1700010106,Component side. Mirror for mating face.,5.70,768230322,"12/contact design, three per polarity AWG12",Return,North,18.7,6.0,0,PASS,GND
+J1,768290006,BAT,3,GND,0,20,1700010106,Component side. Mirror for mating face.,5.70,768230322,"12/contact design, three per polarity AWG12",Return,North,24.4,6.0,0,PASS,GND
+J1,768290006,BAT,4,BAT_IN,18-25.2,20,1700010106,Component side. Mirror for mating face.,5.70,768230322,"12/contact design, three per polarity AWG12",Positive,North,13.0,11.7,0,PASS,BAT_IN
+J1,768290006,BAT,5,BAT_IN,18-25.2,20,1700010106,Component side. Mirror for mating face.,5.70,768230322,"12/contact design, three per polarity AWG12",Positive,North,18.7,11.7,0,PASS,BAT_IN
+J1,768290006,BAT,6,BAT_IN,18-25.2,20,1700010106,Component side. Mirror for mating face.,5.70,768230322,"12/contact design, three per polarity AWG12",Positive,North,24.4,11.7,0,PASS,BAT_IN
+J2,B3B-XH-A,BAT_ADC,1,BAT_ADC,0 to 1.95 nominal full scale,signal,XHP-3,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,ADC out,West,5.0,50.0,90,PASS,BAT_ADC
+J2,B3B-XH-A,BAT_ADC,2,GND,0,signal,XHP-3,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,Return,West,5.0,47.5,90,PASS,GND
+J2,B3B-XH-A,BAT_ADC,3,REF3V3,3.3,signal,XHP-3,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,Switched reference in,West,5.0,45.0,90,PASS,REF3V3
+J3,39281023,JETSON,1,JETSON,19,3,39012020,Component side. Mirror for mating face.,4.20 family / 5.50 rows,39000038,"9 header max, qualify harness at 3",Positive,West,5.0,86.0,90,PASS,JETSON
+J3,39281023,JETSON,2,GND,0,3,39012020,Component side. Mirror for mating face.,4.20 family / 5.50 rows,39000038,"9 header max, qualify harness at 3",Return,West,10.5,86.0,90,PASS,GND
+J4,B2B-PH-K-S,STM32,1,STM32,9,1,PHR-2,Component side. Mirror for mating face.,2.00,SPH-002T-P0.5S,2 with AWG24,Positive,North,132.0,5.0,180,PASS,STM32
+J4,B2B-PH-K-S,STM32,2,GND,0,1,PHR-2,Component side. Mirror for mating face.,2.00,SPH-002T-P0.5S,2 with AWG24,Return,North,130.0,5.0,180,PASS,GND
+J5,430450212,NEOPIXEL,1,GND,0,4,430250200,Component side. Mirror for mating face.,3.00,430300007,"8.5 header max, qualify harness at 4",Return,West,5.0,126.0,90,PASS,GND
+J5,430450212,NEOPIXEL,2,NEOPIXEL,5,4,430250200,Component side. Mirror for mating face.,3.00,430300007,"8.5 header max, qualify harness at 4",Positive,West,8.0,126.0,90,PASS,NEOPIXEL
+J6,B3P-VH,MOTOR_1,1,MGND,0,3,VHR-3N,Component side. Mirror for mating face.,3.96,SVH-41T-P1.1,10 with AWG16,Return,North,156.0,7.0,180,PASS,MGND
+J6,B3P-VH,MOTOR_1,2,MGND,0,3,VHR-3N,Component side. Mirror for mating face.,3.96,SVH-41T-P1.1,10 with AWG16,Return,North,152.04,7.0,180,PASS,MGND
+J6,B3P-VH,MOTOR_1,3,MOTOR_1,18,3,VHR-3N,Component side. Mirror for mating face.,3.96,SVH-41T-P1.1,10 with AWG16,Positive,North,148.08,7.0,180,PASS,MOTOR_1
+J7,B3P-VH,MOTOR_2,1,MGND,0,3,VHR-3N,Component side. Mirror for mating face.,3.96,SVH-41T-P1.1,10 with AWG16,Return,North,204.0,7.0,180,PASS,MGND
+J7,B3P-VH,MOTOR_2,2,MGND,0,3,VHR-3N,Component side. Mirror for mating face.,3.96,SVH-41T-P1.1,10 with AWG16,Return,North,200.04,7.0,180,PASS,MGND
+J7,B3P-VH,MOTOR_2,3,MOTOR_2,18,3,VHR-3N,Component side. Mirror for mating face.,3.96,SVH-41T-P1.1,10 with AWG16,Positive,North,196.08,7.0,180,PASS,MOTOR_2
+J8,B2B-XH-A,BTS_LOGIC_1,1,BTS_LOGIC_1,5,0.5,XHP-2,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,Positive,South,15.75,174.0,0,PASS,BTS_LOGIC_1
+J8,B2B-XH-A,BTS_LOGIC_1,2,GND,0,0.5,XHP-2,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,Return,South,18.25,174.0,0,PASS,GND
+J9,B2B-XH-A,BTS_LOGIC_2,1,BTS_LOGIC_2,5,0.5,XHP-2,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,Positive,South,36.75,174.0,0,PASS,BTS_LOGIC_2
+J9,B2B-XH-A,BTS_LOGIC_2,2,GND,0,0.5,XHP-2,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,Return,South,39.25,174.0,0,PASS,GND
+J10,B2B-XH-A,BTS_LOGIC_3,1,BTS_LOGIC_3,5,0.5,XHP-2,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,Positive,South,57.75,174.0,0,PASS,BTS_LOGIC_3
+J10,B2B-XH-A,BTS_LOGIC_3,2,GND,0,0.5,XHP-2,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,Return,South,60.25,174.0,0,PASS,GND
+J11,B3P-VH,MOTOR_3,1,MGND,0,3,VHR-3N,Component side. Mirror for mating face.,3.96,SVH-41T-P1.1,10 with AWG16,Return,South,175.0,173.0,0,PASS,MGND
+J11,B3P-VH,MOTOR_3,2,MGND,0,3,VHR-3N,Component side. Mirror for mating face.,3.96,SVH-41T-P1.1,10 with AWG16,Return,South,178.96,173.0,0,PASS,MGND
+J11,B3P-VH,MOTOR_3,3,MOTOR_3,18,3,VHR-3N,Component side. Mirror for mating face.,3.96,SVH-41T-P1.1,10 with AWG16,Positive,South,182.92,173.0,0,PASS,MOTOR_3
+J12,B3P-VH,MOTOR_4,1,MGND,0,3,VHR-3N,Component side. Mirror for mating face.,3.96,SVH-41T-P1.1,10 with AWG16,Return,South,220.0,173.0,0,PASS,MGND
+J12,B3P-VH,MOTOR_4,2,MGND,0,3,VHR-3N,Component side. Mirror for mating face.,3.96,SVH-41T-P1.1,10 with AWG16,Return,South,223.96,173.0,0,PASS,MGND
+J12,B3P-VH,MOTOR_4,3,MOTOR_4,18,3,VHR-3N,Component side. Mirror for mating face.,3.96,SVH-41T-P1.1,10 with AWG16,Positive,South,227.92,173.0,0,PASS,MOTOR_4
+J13,B2B-XH-A,BTS_LOGIC_4,1,BTS_LOGIC_4,5,0.5,XHP-2,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,Positive,South,78.75,174.0,0,PASS,BTS_LOGIC_4
+J13,B2B-XH-A,BTS_LOGIC_4,2,GND,0,0.5,XHP-2,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,Return,South,81.25,174.0,0,PASS,GND
+J14,B2B-XH-A,BTS_LOGIC_5,1,BTS_LOGIC_5,5,0.5,XHP-2,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,Positive,South,99.75,174.0,0,PASS,BTS_LOGIC_5
+J14,B2B-XH-A,BTS_LOGIC_5,2,GND,0,0.5,XHP-2,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,Return,South,102.25,174.0,0,PASS,GND
+J15,B2B-XH-A,ULTRASONIC,1,ULTRASONIC,5,0.5,XHP-2,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,Positive,South,120.75,174.0,0,PASS,ULTRASONIC
+J15,B2B-XH-A,ULTRASONIC,2,GND,0,0.5,XHP-2,Component side. Mirror for mating face.,2.50,SXH-001T-P0.6,3 with AWG22,Return,South,123.25,174.0,0,PASS,GND
+J16,B2P-VH,Brake 1,1,MOTOR_1,18 nominal,6.70 pulse,VHR-2N,"Numbered from component side. HSC2003R3J only, floating.",3.96,SVH-41T-P1.1,10 with AWG16,Positive,North,175.0,7.0,180,PASS,MOTOR_1
+J16,B2P-VH,Brake 1,2,/12_Braking/BR1_SW,0 to branch + diode,6.70 pulse,VHR-2N,"Numbered from component side. HSC2003R3J only, floating.",3.96,SVH-41T-P1.1,10 with AWG16,Switched drain,North,171.04,7.0,180,PASS,BR1_SW
+J17,B2P-VH,Brake 2,1,MOTOR_2,18 nominal,6.70 pulse,VHR-2N,"Numbered from component side. HSC2003R3J only, floating.",3.96,SVH-41T-P1.1,10 with AWG16,Positive,North,223.0,7.0,180,PASS,MOTOR_2
+J17,B2P-VH,Brake 2,2,/12_Braking/BR2_SW,0 to branch + diode,6.70 pulse,VHR-2N,"Numbered from component side. HSC2003R3J only, floating.",3.96,SVH-41T-P1.1,10 with AWG16,Switched drain,North,219.04,7.0,180,PASS,BR2_SW
+J18,B2P-VH,Brake 3,1,MOTOR_3,18 nominal,6.70 pulse,VHR-2N,"Numbered from component side. HSC2003R3J only, floating.",3.96,SVH-41T-P1.1,10 with AWG16,Positive,South,156.0,173.0,0,PASS,MOTOR_3
+J18,B2P-VH,Brake 3,2,/13_Braking/BR3_SW,0 to branch + diode,6.70 pulse,VHR-2N,"Numbered from component side. HSC2003R3J only, floating.",3.96,SVH-41T-P1.1,10 with AWG16,Switched drain,South,159.96,173.0,0,PASS,BR3_SW
+J19,B2P-VH,Brake 4,1,MOTOR_4,18 nominal,6.70 pulse,VHR-2N,"Numbered from component side. HSC2003R3J only, floating.",3.96,SVH-41T-P1.1,10 with AWG16,Positive,South,201.0,173.0,0,PASS,MOTOR_4
+J19,B2P-VH,Brake 4,2,/13_Braking/BR4_SW,0 to branch + diode,6.70 pulse,VHR-2N,"Numbered from component side. HSC2003R3J only, floating.",3.96,SVH-41T-P1.1,10 with AWG16,Switched drain,South,204.96,173.0,0,PASS,BR4_SW

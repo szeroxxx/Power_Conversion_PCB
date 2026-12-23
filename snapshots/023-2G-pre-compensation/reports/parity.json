@@ -1,0 +1,373 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T18:33:43",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "Power_Conversion_PCB.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of NT1 on F.Cu",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 28.0
+                    },
+                    "uuid": "37b828ea-b777-4371-b7d3-71a464e03611"
+                },
+                {
+                    "description": "Via [MGND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.8,
+                        "y": 27.0
+                    },
+                    "uuid": "9fdaa1a9-8509-4c55-9ef6-f29a10963c88"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of NT1 on F.Cu",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 28.0
+                    },
+                    "uuid": "37b828ea-b777-4371-b7d3-71a464e03611"
+                },
+                {
+                    "description": "Via [MGND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.8,
+                        "y": 28.0
+                    },
+                    "uuid": "91b30e92-e103-4f49-870d-076c2cdfb0d4"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1942 mm)",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of NT1 on F.Cu",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 28.0
+                    },
+                    "uuid": "37b828ea-b777-4371-b7d3-71a464e03611"
+                },
+                {
+                    "description": "Via [MGND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.8,
+                        "y": 30.0
+                    },
+                    "uuid": "789c8edf-3b09-420e-8b98-b12f58867358"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1942 mm)",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of NT1 on F.Cu",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 28.0
+                    },
+                    "uuid": "37b828ea-b777-4371-b7d3-71a464e03611"
+                },
+                {
+                    "description": "Via [MGND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.8,
+                        "y": 26.0
+                    },
+                    "uuid": "623a7a98-907e-4b64-916c-5efc094fa448"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of NT1 on F.Cu",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 28.0
+                    },
+                    "uuid": "37b828ea-b777-4371-b7d3-71a464e03611"
+                },
+                {
+                    "description": "Via [MGND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.8,
+                        "y": 29.0
+                    },
+                    "uuid": "44936e55-6b40-415b-9473-d204dc73d35b"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of NT1 on F.Cu",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 28.0
+                    },
+                    "uuid": "37b828ea-b777-4371-b7d3-71a464e03611"
+                },
+                {
+                    "description": "Via [MGND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.4,
+                        "y": 28.5
+                    },
+                    "uuid": "3fbc2470-cfcf-490e-add4-e9c7a31fc48f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1942 mm)",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of NT1 on F.Cu",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 28.0
+                    },
+                    "uuid": "37b828ea-b777-4371-b7d3-71a464e03611"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 133.2,
+                        "y": 30.0
+                    },
+                    "uuid": "fee8723b-5686-47b6-a75e-f2e4b2aabf3f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1942 mm)",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of NT1 on F.Cu",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 28.0
+                    },
+                    "uuid": "37b828ea-b777-4371-b7d3-71a464e03611"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 133.2,
+                        "y": 26.0
+                    },
+                    "uuid": "cc6106a0-4264-4238-8832-1628385d446a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of NT1 on F.Cu",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 28.0
+                    },
+                    "uuid": "37b828ea-b777-4371-b7d3-71a464e03611"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 133.2,
+                        "y": 29.0
+                    },
+                    "uuid": "57b6665b-4a5d-4053-9414-2ed0ff3e008f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of NT1 on F.Cu",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 28.0
+                    },
+                    "uuid": "37b828ea-b777-4371-b7d3-71a464e03611"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 133.6,
+                        "y": 27.5
+                    },
+                    "uuid": "2e4531ca-e369-431c-9330-08c648211d82"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of NT1 on F.Cu",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 28.0
+                    },
+                    "uuid": "37b828ea-b777-4371-b7d3-71a464e03611"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 133.2,
+                        "y": 27.0
+                    },
+                    "uuid": "25dad55e-6773-4765-9d94-a177101db2d1"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment [<no net>] of NT1 on F.Cu",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 28.0
+                    },
+                    "uuid": "37b828ea-b777-4371-b7d3-71a464e03611"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 133.2,
+                        "y": 28.0
+                    },
+                    "uuid": "15921c20-f7b4-4e2b-a5da-65ebbcff3660"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [MOT_18V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 208.0,
+                        "y": 71.5
+                    },
+                    "uuid": "24746455-e503-4617-8278-46985b15e8e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [VBUS_PROT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 169.1,
+                        "y": 85.4
+                    },
+                    "uuid": "48a9b3d6-b4dc-452c-adab-940aa77f40b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [VBUS_PROT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 79.9,
+                        "y": 83.6
+                    },
+                    "uuid": "d7b592c2-1a11-4771-b514-924369ab54c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "Zone 'BAT_REV B.Cu' [BAT_REV] on B.Cu, priority 4",
+                    "pos": {
+                        "x": 72.2,
+                        "y": 5.0
+                    },
+                    "uuid": "067fd997-123d-459e-8162-b0ee79af6a2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        }
+    ]
+}
