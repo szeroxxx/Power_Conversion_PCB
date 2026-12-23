@@ -1,0 +1,13 @@
+# Keep project bytes and review checksums stable across Windows and Unix.
+*.kicad_* -text
+*.zip binary
+*.pdf binary
+*.glb binary
+snapshots/** -text
+reports/** -text
+sourcing/** -text
+calculations/** -text
+docs/** -text
+Review.3dshapes/** -text
+fp-lib-table -text
+sym-lib-table -text
