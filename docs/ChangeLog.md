@@ -1,3 +1,15 @@
+# Revision 2I • 23 December 2026
+
+Independent engineering review. No manufacturing release. [Detailed disposition](../reports/Independent_Review_2I.md).
+
+* Preserved 2H in snapshot 034 and stored regenerated evidence under reports/Audit_2H. Root and 13 child sheets marked 2I. Board outline, original placements, connector families and locked port ratings retained.
+* Input protection sheet 01, U2.7 R6 13.7k to 12.7k for lower Q2 stress. Retain Q2 CSD19536KTT, −1 LM5069 latch and existing sink. Added underside LT6108HMS8-1#PBF U53, matched R172/R173 200 Ω, R174 1.58k and C166 100 nF 100 V. Sense across R1, latch UV low before the high LM5069 threshold could exceed 25 A continuously. Updated library and board fields.
+* Sheets 06–10 U9–21 TPS259470ARPWR to TPS259470LRPWR with equivalent pin layout, to avoid repeated fault cycling. ADC R40/R41 49.9k to 10k, R42 10k to 2k, R43 4.7k to 1.3k, R45 47k to 10k. Revised notes and computed loaded calibration. Firmware conversion must change.
+* Review.pretty includes DGS0010A_Heavy for U2, J4_Vertical_Heavy and J5_Vertical_Heavy. Reduced U2 pad widths to 0.30 mm, 1.45 mm length on 4.40 row centres. J4/J5 increased ring from 0.225/0.240 to 0.285/0.290 mm.
+* Selected JLC041621-7628 nominal 1.6 mm. Updated pressed dielectric, mask, copper and Dk in board. L1 segments unchanged, L4 +24. Two new routing vias plus 57 reinforcing vias. GND +6 and MGND +10. Refilled zones. Board text ≥1.0 mm high, ≥0.15 mm strokes. Added brake pulse and ADC REF markings and new refs. Moved R173 legend. All board categories enabled. Separate 0.15 mm silk test in reports in addition to general graphic spacing 0.05.
+* Rebuilt BOM, connector pin schedule, order groups, counts, net exports, placement maps, schematic PDF, 3D, review atlas, ERC/DRC, pin and geometric checks. Recalculated SOA, ADC, power, thermal, copper, field, timing, branch and converter screens. Added test plan, matrix and design hold. Backed up review as snapshot 035. Git publishing uses the existing main branch. No Gerber, drill, assembly placement or manufacturing files generated.
+
+
 # Revision 2H · 22 December 2026
 
 * Preserved the 2G input in snapshot 027. No edits to the schematic, pin mapping, ratings, output count, protection settings, connector family or outline.

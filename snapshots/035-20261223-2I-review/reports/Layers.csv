@@ -1,0 +1,5 @@
+﻿Layer,Segments,Length_mm,MinimumTrack_mm,FilledZones
+F.Cu,1852,2812.51,0.15,78
+In1.Cu,0,0,plane,2
+In2.Cu,0,0,plane,10
+B.Cu,761,1329.24,0.15,15

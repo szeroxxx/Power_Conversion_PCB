@@ -11,3 +11,5 @@ docs/** -text
 Review.3dshapes/** -text
 fp-lib-table -text
 sym-lib-table -text
+
+/README.md -text

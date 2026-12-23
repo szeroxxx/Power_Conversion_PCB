@@ -1,0 +1,13 @@
+﻿Path,A,EffectiveWidthAssumed_mm,Cu_um,LengthAssumed_mm,Drop_mV,Loss_W,Rise_K_screen,ParallelViasIfFullTransfer
+Input pair per leg,20,10,70,100,60.0,1.2,8.96,27
+In2 trunk,20,36,30,140,54.444,1.0889,21.2,27
+Motor distribution,12,8,70,100,45.0,0.54,4.05,16
+In2 auxiliary motor trunk,12,22,30,105,40.091,0.4811,14.95,16
+In2 logic strip,3,10,30,115,24.15,0.0725,2.35,4
+CS assist shared with top,7,13,30,33,12.438,0.0871,10.45,10
+LED,4,2,70,40,24.0,0.096,3.28,6
+Jetson or motor branch,3,1.5,70,50,30.0,0.09,2.74,4
+STM32,1,0.6,70,45,22.5,0.0225,1.02,2
+Logic per output,0.5,0.4,70,30,11.25,0.0056,0.41,1
+NT1 bridge,15,8,70,8,4.5,0.0675,6.73,20
+Brake on pulse,6.7,2.4,70,30,25.125,0.1683,7.84,9

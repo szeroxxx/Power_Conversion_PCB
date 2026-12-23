@@ -1,0 +1,12 @@
+#VRML V2.0 utf8
+Transform { translation 2.24409 -1.12205 0.39370 children [ Shape { appearance Appearance { material Material { diffuseColor 0.12 0.13 0.14 } } geometry Box { size 9.40945 5.51181 0.78740 } } ] }
+Transform { translation -2.30315 -1.12205 3.93701 children [ Shape { appearance Appearance { material Material { diffuseColor 0.12 0.13 0.14 } } geometry Box { size 0.31496 5.51181 7.87402 } } ] }
+Transform { translation 2.24409 1.47638 3.93701 children [ Shape { appearance Appearance { material Material { diffuseColor 0.12 0.13 0.14 } } geometry Box { size 9.40945 0.31496 7.87402 } } ] }
+Transform { translation 6.79134 -1.12205 3.93701 children [ Shape { appearance Appearance { material Material { diffuseColor 0.12 0.13 0.14 } } geometry Box { size 0.31496 5.51181 7.87402 } } ] }
+Transform { translation 2.24409 -3.72047 3.93701 children [ Shape { appearance Appearance { material Material { diffuseColor 0.12 0.13 0.14 } } geometry Box { size 9.40945 0.31496 7.87402 } } ] }
+Transform { translation 0.00000 -0.00000 2.95276 children [ Shape { appearance Appearance { material Material { diffuseColor 0.68 0.69 0.64 } } geometry Box { size 0.39370 0.39370 8.26772 } } ] }
+Transform { translation 2.24409 -0.00000 2.95276 children [ Shape { appearance Appearance { material Material { diffuseColor 0.68 0.69 0.64 } } geometry Box { size 0.39370 0.39370 8.26772 } } ] }
+Transform { translation 4.48819 -0.00000 2.95276 children [ Shape { appearance Appearance { material Material { diffuseColor 0.68 0.69 0.64 } } geometry Box { size 0.39370 0.39370 8.26772 } } ] }
+Transform { translation 0.00000 -2.24409 2.95276 children [ Shape { appearance Appearance { material Material { diffuseColor 0.68 0.69 0.64 } } geometry Box { size 0.39370 0.39370 8.26772 } } ] }
+Transform { translation 2.24409 -2.24409 2.95276 children [ Shape { appearance Appearance { material Material { diffuseColor 0.68 0.69 0.64 } } geometry Box { size 0.39370 0.39370 8.26772 } } ] }
+Transform { translation 4.48819 -2.24409 2.95276 children [ Shape { appearance Appearance { material Material { diffuseColor 0.68 0.69 0.64 } } geometry Box { size 0.39370 0.39370 8.26772 } } ] }
