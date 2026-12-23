@@ -1,1 +1,7 @@
-2F. 463 board references, 1212 pin entries, 227 multi-pin nets and 37 NC. All 39 connector pins match. Exactly one component changed. Q2 G1 HS_GATE, D2/tab PASS_D, S3 VBUS_PROT. No board import.
+{'Layer': 'F.Cu', 'Tracks': 1852, 'Length_mm': 2812.5, 'ThroughVias': 1213, 'FilledZones': 78, 'Pour_mm2': 39258.1, 'PourPct': 90.88}
+{'Layer': 'In1.Cu', 'Tracks': 0, 'Length_mm': 0, 'ThroughVias': 1213, 'FilledZones': 2, 'Pour_mm2': 41435.2, 'PourPct': 95.91}
+{'Layer': 'In2.Cu', 'Tracks': 0, 'Length_mm': 0, 'ThroughVias': 1213, 'FilledZones': 10, 'Pour_mm2': 40637.2, 'PourPct': 94.07}
+{'Layer': 'B.Cu', 'Tracks': 737, 'Length_mm': 1291.1, 'ThroughVias': 1213, 'FilledZones': 15, 'Pour_mm2': 39268.6, 'PourPct': 90.9}
+498 schematic references matched. 1310 unique pins and 1418 electrical pad shapes. 240 functional nets and 58 deliberate NC.
+drc 0 DRC / 0 opens / 0 parity issues
+strict-drc 0 DRC / 0 opens / 0 parity issues
