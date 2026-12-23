@@ -76,6 +76,7 @@ F.Silkscreen,C12,65.0,46.395,1.0,0.15
 F.Silkscreen,L1,65.0,90.275,1.0,0.15
 F.Silkscreen,U3,65.5,64.775,1.0,0.15
 F.Silkscreen,U1,66.0,21.825,1.0,0.15
+F.Silkscreen,1,67.1,2.0,1.0,0.15
 F.Silkscreen,R11,68.1,46.395,1.0,0.15
 F.Silkscreen,C81,69.0,130.105,1.0,0.15
 F.Silkscreen,C11,69.5,53.0,1.0,0.15
@@ -109,6 +110,7 @@ F.Silkscreen,C139,80.0,148.795,1.0,0.15
 F.Silkscreen,C142,80.0,159.605,1.0,0.15
 F.Silkscreen,R1,81.0,13.825,1.0,0.15
 F.Silkscreen,C80,81.0,128.275,1.0,0.15
+F.Silkscreen,J20,82.0,4.0,1.0,0.15
 F.Silkscreen,U2,82.0,25.125,1.0,0.15
 F.Silkscreen,C78,82.0,115.275,1.0,0.15
 F.Silkscreen,C2,84.0,19.425,1.0,0.15
@@ -328,7 +330,7 @@ F.Silkscreen,1 SIG   2 RET   3 REF,10.0,59.0,1.0,0.15
 F.Silkscreen,J4  STM32,121.0,2.5,1.0,0.15
 F.Silkscreen,J8  BTS1,17.0,166.0,1.0,0.15
 F.Silkscreen,J9  BTS2,38.0,166.0,1.0,0.15
-F.Silkscreen,REV 2I    +    2026-12-23    +    ENGINEERING SAMPLE,44.0,109.0,1.0,0.15
+F.Silkscreen,REV 2J    +    2026-12-23    +    ENGINEERING SAMPLE,44.0,109.0,1.0,0.15
 F.Silkscreen,J10  BTS3,59.0,166.0,1.0,0.15
 F.Silkscreen,J13  BTS4,80.0,166.0,1.0,0.15
 F.Silkscreen,J14  BTS5,101.0,166.0,1.0,0.15
@@ -348,6 +350,7 @@ F.Silkscreen,POWER CONVERSION    /    6S,43.0,105.0,1.65,0.23
 B.Silkscreen,R164,6.35,153.85,1.0,0.15
 B.Silkscreen,U37,6.95,152.1,1.0,0.15
 B.Silkscreen,U36,8.55,161.425,1.0,0.15
+B.Silkscreen,R180,9.0,37.5,1.0,0.15
 B.Silkscreen,R45,12.0,42.605,1.0,0.15
 B.Silkscreen,R76,12.6,147.545,1.0,0.15
 B.Silkscreen,R79,12.6,158.055,1.0,0.15
@@ -400,20 +403,32 @@ B.Silkscreen,U41,50.45,146.275,1.0,0.15
 B.Silkscreen,U40,50.55,161.425,1.0,0.15
 B.Silkscreen,R88,54.6,147.545,1.0,0.15
 B.Silkscreen,R91,54.6,158.055,1.0,0.15
+B.Silkscreen,C167,55.8,24.2,1.0,0.15
 B.Silkscreen,R89,58.1,151.6,1.0,0.15
 B.Silkscreen,R90,58.1,154.0,1.0,0.15
+B.Silkscreen,R178,59.0,15.1,1.0,0.15
+B.Silkscreen,U54,60.0,26.0,1.0,0.15
 B.Silkscreen,C127,62.9,153.505,1.0,0.15
 B.Silkscreen,C126,62.9,158.205,1.0,0.15
+B.Silkscreen,R176,64.0,14.0,1.0,0.15
+B.Silkscreen,C169,64.7,26.4,1.0,0.15
+B.Silkscreen,R177,65.0,18.9,1.0,0.15
+B.Silkscreen,R182,67.5,16.1,1.0,0.15
+B.Silkscreen,R175,67.8,28.3,1.0,0.15
 B.Silkscreen,R9,68.3,54.605,1.0,0.15
+B.Silkscreen,R179,68.5,131.2,1.0,0.15
 B.Silkscreen,R169,69.35,153.85,1.0,0.15
 B.Silkscreen,R8,71.0,54.605,1.0,0.15
 B.Silkscreen,U43,71.45,146.275,1.0,0.15
 B.Silkscreen,U42,71.55,161.425,1.0,0.15
 B.Silkscreen,C10,72.2,99.425,1.0,0.15
+B.Silkscreen,C168,72.6,32.6,1.0,0.15
 B.Silkscreen,D6,74.5,55.275,1.0,0.15
 B.Silkscreen,R106,75.6,147.545,1.0,0.15
 B.Silkscreen,R109,75.6,158.055,1.0,0.15
 B.Silkscreen,R37,76.5,133.0,1.0,0.15
+B.Silkscreen,J20  PERMIT   1-2 AIR    3-4 TEMP,77.2,8.4,1.0,0.15
+B.Silkscreen,DRY ONLY   25.2V MAX   <0.5mA,77.2,10.4,1.0,0.15
 B.Silkscreen,R107,79.1,151.6,1.0,0.15
 B.Silkscreen,R108,79.1,154.0,1.0,0.15
 B.Silkscreen,R36,80.0,128.845,1.0,0.15
@@ -473,6 +488,7 @@ B.Silkscreen,R147,166.0,137.645,1.0,0.15
 B.Silkscreen,R146,166.0,143.855,1.0,0.15
 B.Silkscreen,R129,169.0,40.855,1.0,0.15
 B.Silkscreen,C28,169.0,70.425,1.0,0.15
+B.Silkscreen,R181,169.0,112.5,1.0,0.15
 B.Silkscreen,R124,170.0,118.855,1.0,0.15
 B.Silkscreen,U51,170.55,162.425,1.0,0.15
 B.Silkscreen,R167,170.85,152.245,1.0,0.15
@@ -513,7 +529,7 @@ B.Silkscreen,R102,223.1,155.0,1.0,0.15
 B.Silkscreen,C136,227.9,154.505,1.0,0.15
 B.Silkscreen,C135,227.9,159.205,1.0,0.15
 B.Silkscreen,J2 REF 3V3 / ADC,12.5,58.0,1.0,0.15
-B.Silkscreen,C166,68.5,24.2,1.0,0.15
+B.Silkscreen,C166,69.7,24.2,1.0,0.15
 B.Silkscreen,R174,72.0,15.15,1.0,0.15
 B.Silkscreen,U53,72.6,28.5,1.0,0.15
 B.Silkscreen,R172,77.4,14.1,1.0,0.15
@@ -524,4 +540,4 @@ B.Silkscreen,J19 18V 7A PULSE,203.0,164.0,1.0,0.15
 B.Silkscreen,J17 18V 7A PULSE,221.0,16.0,1.0,0.15
 B.Silkscreen,MAIN FUSE 25A     +     NO HOT PLUG     +     BATTERY 18.0 - 25.2 VDC,105.0,95.0,1.0,0.163
 B.Silkscreen,BOTTOM    /    2026-12-23    /    8mm STANDOFF MIN,109.0,99.0,1.0,0.163
-B.Silkscreen,POWER CONVERSION PCB    /    6S Li-ion    /    REV 2I    /    PROTOTYPE ONLY,104.0,91.0,1.25,0.213
+B.Silkscreen,POWER CONVERSION PCB    /    6S Li-ion    /    REV 2J    /    PROTOTYPE ONLY,104.0,91.0,1.25,0.213

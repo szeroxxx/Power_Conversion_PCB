@@ -1,0 +1,3 @@
+# Numerical checks for 2J
+
+Run only in a disposable copy of the review archive. These scripts overwrite calculation reports in the working directory. Copy this folder's files into the disposable project root. Python 3 with NumPy, SciPy and Shapely 2 is required for field and geometry work. Run field.py, mesh.py, cuts.py and analysis_j.py in that order. The mesh solve may take several minutes and uses the KiCad geometry stored in auditboard.json and coord.json. The XML export is portable with local absolute directory prefixes removed. Scripts do not generate CAD or manufacturing outputs. The earlier analysis_i.py in repository history is obsolete.

@@ -1,14 +1,11 @@
 ﻿Net,Type,Top_mm,Bottom_mm,Vias,Tree_mm,SixFlights_ns,AssumedEdge_ns,L2_ground_projection_mm,L3_ground_projection_mm,Crosses_x138,Review
 /01_Input_Protection/HS_GATE,"Local bias, control or DC",6.45,24.07,2,33.72,1.477,20,28.56,0.0,False,Lumped screen
-/01_Input_Protection/KELVIN_N,Analog,14.59,13.58,2,31.37,1.374,5,25.68,0.0,False,Lumped screen
-/01_Input_Protection/KELVIN_P,Analog,23.53,3.65,1,28.78,1.26,5,25.71,0.0,False,Lumped screen
 /01_Input_Protection/OV_TRIP,"Local bias, control or DC",7.82,8.7,2,19.72,0.864,20,14.55,0.0,False,Lumped screen
 /01_Input_Protection/PASS_D,Power / return,33.34,0,50,113.34,4.964,,31.41,0.0,False,DC / loop area
 /01_Input_Protection/PUMP,"Local bias, control or DC",3.4,0,0,3.4,0.149,20,3.4,0.0,False,Lumped screen
 /01_Input_Protection/PWR_SET,"Local bias, control or DC",6.45,0,0,6.45,0.283,20,6.45,0.0,False,Lumped screen
 /01_Input_Protection/REV_GATE,"Local bias, control or DC",2.41,5.56,2,11.17,0.489,20,6.01,0.0,False,Lumped screen
 /01_Input_Protection/TMR,"Local bias, control or DC",6.81,0,0,6.81,0.298,20,6.81,0.0,False,Lumped screen
-/01_Input_Protection/UV,"Local bias, control or DC",5.67,17.59,2,26.46,1.159,20,20.8,0.0,False,Lumped screen
 /02_19V_Jetson/FB_TOP,Analog,3.16,0,0,3.16,0.139,5,3.16,0.0,False,Lumped screen
 /02_19V_Jetson/JET_BS1,Gate / bootstrap,12.25,4.9,2,20.35,0.891,2,14.21,0.0,False,Lumped screen
 /02_19V_Jetson/JET_BS2,Gate / bootstrap,13.33,5.04,2,21.56,0.945,2,16.4,0.0,False,Lumped screen
@@ -184,12 +181,13 @@
 /13_Braking/BR4_REF,"Local bias, control or DC",0.99,16.39,1,18.98,0.831,20,16.4,6.98,False,Lumped screen
 /13_Braking/BR4_SENSE,Analog,4.38,24.92,3,34.11,1.494,5,26.36,5.55,False,Lumped screen
 /13_Braking/BR4_SW,Switch copper,30.77,7.74,2,41.71,1.827,,34.98,8.97,False,DC / loop area
+/14_Safety/PERMIT_LINK,"Local bias, control or DC",2.5,0,0,2.5,0.11,20,0.42,0.42,False,Lumped screen
 ADC_IN,Analog,3.16,7.91,2,14.27,0.625,5,9.1,9.1,False,Lumped screen
 ADC_SW,Analog,0,18.85,0,18.85,0.825,5,18.85,18.85,False,Lumped screen
-BAT_ADC,Analog,10.47,10.24,1,22.31,0.977,5,18.36,18.36,False,Lumped screen
+BAT_ADC,Analog,10.47,13.11,1,25.17,1.103,5,21.22,21.22,False,Lumped screen
 BAT_FUSED,Power / return,33.27,0,24,71.67,3.139,,22.39,0.46,False,DC / loop area
 BAT_IN,Power / return,40.45,0,12,59.65,2.613,,21.15,21.15,False,DC / loop area
-BAT_REV,Power / return,64.87,10.89,2,78.96,3.458,,72.45,2.51,False,DC / loop area
+BAT_REV,Power / return,64.87,37.58,2,105.65,4.627,,99.14,2.51,False,DC / loop area
 BR1_12V,"Local bias, control or DC",21.83,3.82,2,28.85,1.264,20,23.69,0.0,False,Lumped screen
 BR2_12V,"Local bias, control or DC",21.83,3.82,2,28.85,1.264,20,23.69,0.0,False,Lumped screen
 BR3_12V,"Local bias, control or DC",21.83,3.82,2,28.85,1.264,20,23.69,16.96,False,Lumped screen
@@ -199,14 +197,18 @@ BTS_LOGIC_2,Power / return,26.84,0,0,26.84,1.176,,25.5,10.94,False,DC / loop are
 BTS_LOGIC_3,Power / return,26.84,0,0,26.84,1.176,,25.5,10.94,False,DC / loop area
 BTS_LOGIC_4,Power / return,26.84,0,0,26.84,1.176,,25.5,10.94,False,DC / loop area
 BTS_LOGIC_5,Power / return,26.84,0,0,26.84,1.176,,25.5,10.94,False,DC / loop area
-GND,Power / return,156.31,63.7,316,725.61,31.782,,220.01,87.58,False,DC / loop area
+FLOW_SRC,"Local bias, control or DC",17.13,9.62,2,29.95,1.312,20,23.42,3.72,False,Lumped screen
+GND,Power / return,156.31,75.92,323,749.03,32.808,,232.23,95.53,False,DC / loop area
 HS_GOOD,Open drain distribution,89.51,159.31,2,252.03,11.039,20,245.9,0.0,True,Lumped screen
 JETSON,Power / return,24.18,0,0,24.18,1.059,,22.02,22.02,False,DC / loop area
 JET_19V,Power / return,15.91,0,24,54.31,2.379,,8.33,5.7,False,DC / loop area
 JET_ISNS_P,Power / return,39.55,0,0,39.55,1.732,,39.55,0.0,False,DC / loop area
 JET_RUN,"Local bias, control or DC",2.55,7.65,1,11.79,0.516,20,9.21,0.0,False,Lumped screen
 J_VCC,"Local bias, control or DC",25.7,12.25,8,50.75,2.223,20,29.24,0.0,False,Lumped screen
+KELVIN_N,Analog,14.59,41.26,2,59.05,2.586,5,53.36,0.0,False,Lumped screen
+KELVIN_P,Analog,23.53,19.55,1,44.68,1.957,5,41.61,0.0,False,Lumped screen
 LED_5V,Power / return,18.18,0,21,51.78,2.268,,9.8,1.52,False,DC / loop area
+LED_RT,"Local bias, control or DC",4.04,1.12,1,6.76,0.296,20,4.18,0.0,False,Lumped screen
 LOGIC_5V,Power / return,28.68,10.8,37,98.68,4.322,,21.29,0.0,False,DC / loop area
 L_EN,"Local bias, control or DC",2.09,10.41,1,14.1,0.617,20,11.47,0.0,False,Lumped screen
 MCU_9V,Power / return,13.48,0,16,39.08,1.712,,7.55,0.0,False,DC / loop area
@@ -217,10 +219,11 @@ MOTOR_3,Power / return,83.33,8.71,3,96.85,4.242,,85.47,21.45,False,DC / loop are
 MOTOR_4,Power / return,83.33,8.71,3,96.85,4.242,,85.47,20.13,False,DC / loop area
 MOT_18V,Power / return,28.84,7.2,80,164.04,7.185,,19.33,0.0,False,DC / loop area
 MOT_ISNS_P,Power / return,44.33,0,0,44.33,1.942,,44.33,0.0,False,DC / loop area
-MOT_RUN,"Local bias, control or DC",2.55,13.24,1,17.39,0.762,20,14.81,0.0,False,Lumped screen
+MOT_RUN,"Local bias, control or DC",2.55,16.66,1,20.8,0.911,20,18.22,0.0,False,Lumped screen
 M_VCC,"Local bias, control or DC",14.79,24.08,8,51.66,2.263,20,29.36,0.0,False,Lumped screen
 NEOPIXEL,Power / return,21.18,0,0,21.18,0.928,,20.19,20.19,False,DC / loop area
 N_EN,"Local bias, control or DC",2.09,10.41,1,14.1,0.617,20,11.47,0.0,False,Lumped screen
+Net-(J20-TEMP_RETURN),"Local bias, control or DC",6.79,41.16,1,49.55,2.17,20,45.84,5.17,False,Lumped screen
 Net-(R102-1),"Local bias, control or DC",0,10.43,0,10.43,0.457,20,10.43,0.0,False,Lumped screen
 Net-(R108-1),"Local bias, control or DC",0,10.43,0,10.43,0.457,20,10.43,0.0,False,Lumped screen
 Net-(R114-1),"Local bias, control or DC",0,10.43,0,10.43,0.457,20,10.43,0.0,False,Lumped screen
@@ -234,11 +237,17 @@ Net-(R164-0),"Local bias, control or DC",0,10.43,0,10.43,0.457,20,10.43,0.0,Fals
 Net-(R165-0),"Local bias, control or DC",0,10.43,0,10.43,0.457,20,10.43,0.0,False,Lumped screen
 Net-(R166-0),"Local bias, control or DC",0,10.43,0,10.43,0.457,20,10.43,0.0,False,Lumped screen
 Net-(R167-0),"Local bias, control or DC",0,10.43,0,10.43,0.457,20,10.43,0.0,False,Lumped screen
-Net-(U53-INC),"Local bias, control or DC",0,5.01,0,5.01,0.219,20,5.01,0.0,False,Lumped screen
 Net-(U53-SENSEHI),"Local bias, control or DC",0,5.93,0,5.93,0.26,20,5.93,0.0,False,Lumped screen
 Net-(U53-SENSELO),"Local bias, control or DC",0,7.72,0,7.72,0.338,20,7.72,0.0,False,Lumped screen
+Net-(U54-INC),"Local bias, control or DC",0,4.04,0,4.04,0.177,20,4.04,0.0,False,Lumped screen
+Net-(U54-SENSEHI),"Local bias, control or DC",0,5.31,0,5.31,0.233,20,5.31,0.0,False,Lumped screen
+Net-(U54-SENSELO),"Local bias, control or DC",0,7.71,0,7.71,0.338,20,7.71,0.0,False,Lumped screen
+Net-(U54-~{OUTC}),"Local bias, control or DC",1.7,173.87,2,178.77,7.83,20,173.16,0.0,True,Lumped screen
+PACK_FILT,"Local bias, control or DC",0,10.21,0,10.21,0.447,20,10.21,0.0,False,Lumped screen
+PACK_SENSE,Analog,0,5.09,0,5.09,0.223,5,5.09,0.0,False,Lumped screen
 REF3V3,"Local bias, control or DC",0,37.61,0,37.61,1.647,20,36.48,36.48,False,Lumped screen
 STM32,Power / return,54.35,0,0,54.35,2.381,,53.29,1.68,False,DC / loop area
 S_EN,"Local bias, control or DC",2.09,10.41,1,14.1,0.617,20,11.47,0.0,False,Lumped screen
 ULTRASONIC,Power / return,26.84,0,0,26.84,1.176,,25.5,10.94,False,DC / loop area
+UV,"Local bias, control or DC",4.28,26.4,2,33.88,1.484,20,28.22,0.0,False,Lumped screen
 VBUS_PROT,Power / return,39.68,11.5,199,369.58,16.187,,27.9,0.0,False,DC / loop area

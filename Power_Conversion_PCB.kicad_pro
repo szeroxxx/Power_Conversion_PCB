@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "2B"
+      "sch_revision": "2J"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -999,44 +999,60 @@
       "Power_Conversion_PCB"
     ],
     [
-      "85216175-78a1-4063-9842-e0ac3f96ed46",
+      "fd15575e-1382-4330-aa71-24076d1c30f0",
       "01_Input_Protection"
     ],
     [
-      "19b2ffbe-9a34-43d5-8379-27d653ab9fae",
+      "28633235-33b7-4f59-a058-354d49eaecd9",
       "02_19V_Jetson"
     ],
     [
-      "de57c096-8eaf-40bd-8f25-30bba13b0138",
+      "a8f1b4f0-ea2f-493b-8041-9e201ce917f6",
       "03_18V_Motors"
     ],
     [
-      "b7359cd8-a0ad-44d1-84c1-5873edde1a36",
+      "c55962e0-62d9-4ce3-9515-b57786382068",
       "04_9V_And_5V_Logic"
     ],
     [
-      "4f194e34-acf8-4dcc-86e5-6d5d1716c33d",
+      "bd6d93d8-85c8-414f-b085-1619c6aaaa7c",
       "05_5V_NeoPixel_And_Battery_Monitor"
     ],
     [
-      "2124c888-6059-4ab5-941d-6fdfbf1315d8",
+      "bcf464a3-f7e0-445d-910b-c0d6bdacf360",
       "06_Sensitive"
     ],
     [
-      "2a1ec3f8-fdd8-4c35-b380-71db29548ea8",
+      "b0cc653f-343e-4c03-a311-93cc4ed309a8",
       "07_Drives"
     ],
     [
-      "aa4807dc-2c2a-4a5f-8f3c-034884f85db0",
+      "1e8dce5e-3ffe-4f53-b440-46b379a77bde",
       "08_Drives"
     ],
     [
-      "6f5bff97-825d-4e85-8a77-f3ad63ee29f5",
+      "8516528b-3c52-4245-8afb-b9ff50037f61",
       "09_Logic"
     ],
     [
-      "2cd97813-baa4-4d68-9c77-93e439192fc8",
+      "a4625cca-50dc-4ce7-a114-353af3dae162",
       "10_Logic"
+    ],
+    [
+      "45bba878-54cc-4d47-a45d-d02e6dd71bb0",
+      "11_Sequencing"
+    ],
+    [
+      "5fbc4827-377d-4824-9b68-228391e05b4f",
+      "12_Braking"
+    ],
+    [
+      "188097f5-ce18-40e3-9f23-4fdae6add8f3",
+      "13_Braking"
+    ],
+    [
+      "d265e502-ab80-47b4-bc4f-bf984acead9e",
+      "14_Safety"
     ]
   ],
   "text_variables": {},

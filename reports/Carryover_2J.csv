@@ -1,0 +1,42 @@
+﻿ID,Prior,Current,Assessment,Needed,Evidence
+A03,FAIL,FAIL,"18 V target 19.515 A, component estimate 19.008 A, stress 20.211 A",Stress exceeds 20 A by 0.211 A. Establish guaranteed hot losses or reduce them,calculations/Power.csv + calculations/LossBuild.csv
+A04,UNVERIFIED,UNVERIFIED,"U3/4.11 feedback. At 17.7 V both boost, at 21.9/24.9 both buck in ideal model",Prove transition and hot loss,calculations/Stability.csv
+A06,FAIL,UNVERIFIED,U54.3 to R181 and U4.1. Step 20 to 24 A leaves 1.45 ms estimated reserve. 40 A step can invert order,"Prove fault selectivity, current decay and Jetson ride-through",calculations/Step.csv + calculations/Priority.csv
+A07,UNVERIFIED,UNVERIFIED,"U2.8, R7, D6–10. 1.254 mA PGD pull-up before bias. Can release with 1.85 V across Q2",Converter overlap and diode corners,calculations/Power.md
+B02,FAIL,UNVERIFIED,25 A MAXI chart allows 23 A at 65 C ambient. Estimated F1 body 82.31 C with plate versus 99.8 C air only,"Verify F1 and holder contact temperature, resin and resistance",calculations/Cooled.csv + calculations/Power.md
+B03,UNVERIFIED,UNVERIFIED,1 kA at 32 V and 2100 A²s nominal do not bound actual pack,Prospective current and actual clearing curves,calculations/Power.md
+B05,UNVERIFIED,UNVERIFIED,D1 28 V standoff 45.4 V clamp. Retained bus plus reverse 50.4 V vs 60 V Q1,Waveforms and surge energy,calculations/Power.md
+B06,UNVERIFIED,UNVERIFIED,C4/C5 plus input ceramics 832 to 1348 µF scenario,"Bias curves, harness damping and EMI",calculations/HotSOA.md
+B08,UNVERIFIED,UNVERIFIED,R1 taps shared with U2/U53/U54. 0.814 W. Minimum calculated threshold separation only 0.46 mV differential,"Kelvin error, fast breaker, PWM noise and actual shunt heating",calculations/HotSOA.md
+B09,UNVERIFIED,UNVERIFIED,R2 + R175 52.2k. UV rising to 17.58 V with bias. OV rising 25.76–28.26 V,"Cable transients, hysteresis and recovery",calculations/Power.md
+B12,UNVERIFIED,UNVERIFIED,Q2 at 28.4 V / 85 C gives only 1.259x DC screen and sense voltage below TI floor. 45.4 V transient unbounded,Scope loaded fault and turnoff. Require 1.30x pulse SOA including overshoot,calculations/HotSOA.md
+B13,FAIL,UNVERIFIED,Q2 1.795 W gives 70.07 C with boss and 81.03 C air only. 75 C target,Prove plate path ≤36.07 K/W and HS1 performance with neighbours,calculations/Cooled.csv + calculations/CoolingFootprints.csv
+C01,UNVERIFIED,UNVERIFIED,R10/20 R11/21 C11/31 C12/32 C15/16/35/36. 11–18.6 ms SS,Validate slope and VCC at mode transition,calculations/Power.md
+C02,UNVERIFIED,UNVERIFIED,J5 4.818–5.235 V static sweep. All ports within proposed ±5% static screen,"Ripple, lead losses, dynamic response and final load tolerances",calculations/Ports.csv
+C03,UNVERIFIED,UNVERIFIED,R17 12 mΩ gives 3.496 A. R26 || R27 gives 12.985 A at +2.5% effective resistance and 43 mV,"Confirm TCR, slope correction, Kelvin error and startup under load",calculations/Power.md
+C04,UNVERIFIED,UNVERIFIED,"U5/U6 pin 10 open, U7 R179 selects 251 kHz. U7 calculated peak 5.160 A vs 6 A limit screen",Validate internal ramps and valley limits,calculations/Stability.csv
+C05,UNVERIFIED,UNVERIFIED,L1-5. L2 peak 15.68 A at 24.9 V modeled vs 39 A nominal saturation,"Core loss, temperature and fault saturation",calculations/Stability.csv
+C06,UNVERIFIED,UNVERIFIED,U4 input RMS 5.37 A. Output capacitive ripple 127 mV at 40% nominal,Supplier bias and impedance data,calculations/Stability.csv
+C07,UNVERIFIED,UNVERIFIED,R12/C14 zero 122 Hz. R22/C34 zero 284 Hz. No measured loop gain,"All rails ≥45 degrees, ≥10 dB",calculations/Power.md
+C09,UNVERIFIED,UNVERIFIED,Unclamped 5 V EN 7.14 V in 28 V fault. LM4040 clamps populated. 21 V cold reverse limit,Transient and clamp current limits,calculations/eFuse.csv
+C10,FAIL,UNVERIFIED,"Plate model Q7 95.08, Q9 104.13, U7 86.29 and U11 80.09 C. Air alone misses Q7 and U7 targets","Validate local air, spreading, die and component temperatures",calculations/Thermal.csv + calculations/Cooled.csv
+C11,FAIL,UNVERIFIED,J20.1–2 and 3–4 isolated contacts in UV feed. Broken loop inhibits start. Stuck contacts can defeat it,"Verify controls, thermal lag, airflow calibration, loss and restart behavior",calculations/HotSOA.md + reports/Prototype.md
+D01,UNVERIFIED,UNVERIFIED,U12/13/17/18 static trip 3.189–4.007 A. C109/114/131/136 timers 15.28–52.67 ms,"Actual motor and mechanical profiles, all four starts",calculations/eFuse.csv
+D03,UNVERIFIED,UNVERIFIED,U25 R130-132 threshold 19.695 V. At 6 A only 28.5 µs to 21 V. 3.3 Ω chassis loads,"Verify inertia, cold supply, cable and backup protection",calculations/Power.md
+D04,UNVERIFIED,UNVERIFIED,"NT1 is board star. External driver common B−/logic, shields or equipment can bypass",Continuity and interface isolation review,reports/Layout_Review.md
+E02,UNVERIFIED,UNVERIFIED,"R45 || R180. One open leaves 20k, ≤1.996 V normal powered. REF collapse and clamp dynamics unresolved","Measure shutdown injection with real receiver, require no back-power",calculations/ADC.csv + calculations/Power.md
+E03,UNVERIFIED,UNVERIFIED,2377 Ω nominal. 305 ns ideal RC acquisition at assumed 10 pF,"Actual channel, sampling switch and cable",calculations/Power.md
+F03,UNVERIFIED,UNVERIFIED,"LT6108AHMS8-1#PBF pair, CSS2H-2512K-2L00F and Q2 CSD19536KTTT recorded","Exact lifecycle, lot and manufacturer drawing qualification",sourcing/Purchase.csv
+F04,FAIL,UNVERIFIED,"121 of 121 order groups with sufficient indexed counts, including RS for external air switch. No live cart proof","Recheck India delivery, distributor SKU, MOQ, quantity and valid pricing for every line",sourcing/Purchase.csv + sourcing/CostScreen.csv
+F05,UNVERIFIED,UNVERIFIED,"52 partial prices, 69 missing. Partial INR 13883.57 + USD 39.60","Obtain complete board, assembly, harness and thermal system quotations",reports/Independent_Review_2J.md
+G02,UNVERIFIED,UNVERIFIED,Physical pads and logical parity audited. Full drawing signoff missing,"Complete tolerance, paste and polarity review",reports/FootprintVerification.csv + reports/PadGeometry.csv
+G04,UNVERIFIED,UNVERIFIED,Nearest nominal connector clearance 1.425 mm. J5.1 return vs J3.1 and J4.1 supply. J20 dry contacts only,"Check actual plug, key and latch withdrawal, wiring and fuse removal",sourcing/Connectors.csv
+G06,UNVERIFIED,UNVERIFIED,"42 approximations. F1 34.7, C4/C5 22, underside margin 5.38 mm nominal","Manufacturer envelopes, insertion travel and housing",reports/Layout_Review.md
+G07,UNVERIFIED,UNVERIFIED,"Five opposing overlaps including D1/U53, C1/U54, U1/R177","Check heat coupling, dielectric compression and tolerances",reports/OppositeSide.csv
+H06,UNVERIFIED,UNVERIFIED,"MOT_CS via estimate 1.392 A, isolated 36 mm plane 21.2 K. Parallel conduction present","Confirm barrel plating, local PWM and thermal rise",calculations/Copper.csv + calculations/PathDrop.csv
+H08,UNVERIFIED,UNVERIFIED,"MOT_GH1 33.42 mm two vias, HS_GOOD 252.03 mm spans split, JET_SW2 28.31 mm² internal","Switch-node susceptibility, gate ringing and Kelvin capture",reports/SignalAudit.csv + reports/ZoneArea.csv
+H09,UNVERIFIED,UNVERIFIED,"Global 0.15 mm, edge 0.50, symmetric outer zone sums. Environmental basis missing",CAM and material review,reports/Layout_Review.md
+I01,UNVERIFIED,UNVERIFIED,One stack selected. No accepted quotation or finished tolerances,Written fabricator acceptance,reports/Layout_Review.md
+I04,UNVERIFIED,UNVERIFIED,"FD1–6 H5/6, proposed bottom first",Process qualification,reports/Layout_Review.md
+I06,UNVERIFIED,UNVERIFIED,Conditional plan only. No energized prototype results,Execute after design gate,reports/Prototype.md
+J02,UNVERIFIED,UNVERIFIED,Public main. Prior gitlink .history and historical work files. Pattern scan cannot certify absence of all secrets,Owner visibility decision and repository hygiene,reports/Independent_Review_2J.md

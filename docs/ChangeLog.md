@@ -1,3 +1,10 @@
+# 2J • Power and cooling corrections
+
+* Replaced R1 and U53, retuned R174, added the U54 motor latch with R176–178, R181 and C167. Added R182/C169 to the main latch. Changed R8 and C151 to prioritize compute. Wired J20, R2, R175 and C168 into UV. Added sheet 14 and refreshed the project sheet directory.
+* Increased current-limit headroom at R17 and R26/R27. Replaced L3 and L5 with the L4 type. Added R179 for U7. Trimmed R39 after the loaded J5 check failed. Added R180 and doubled R45 for redundant ADC discharge. Updated trims, capacitors and brake feedback ordering codes. [All part changes](../reports/Changes.csv) include off-board additions.
+* Rerouted outer layers and added a return via at R174. Refilled zones and verified schematic parity. Added a cooling interface schedule, external permit requirements and partial pricing. Recalculated the copper, current, SOA, ADC, branch and thermal screens. Kept the 317 W and 20 A requirements unchanged.
+* Preserved the 035 baseline. Review only. No Gerbers, drills, placement release or fabrication data.
+
 # Revision 2I • 23 December 2026
 
 Independent engineering review. No manufacturing release. [Detailed disposition](../reports/Independent_Review_2I.md).

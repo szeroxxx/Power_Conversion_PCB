@@ -1,0 +1,6 @@
+﻿First,Second,Overlap_mm2,SameSide,HeatReview
+D1,R173,1.04,False,Check underside
+D1,U53,5.1,False,Check heat coupling
+C1,U54,0.281,False,Check heat coupling
+U1,R177,0.03,False,Check heat coupling
+R4,C168,0.12,False,Check underside

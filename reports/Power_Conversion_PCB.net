@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "C:\\Users\\Sagar\\Documents\\KiCad\\Power_Conversion_PCB\\phase2i\\Power_Conversion_PCB.kicad_sch")
-		(date "2026-12-23T12:22:16")
+		(source "C:\\Users\\Sagar\\Documents\\KiCad\\Power_Conversion_PCB\\Power_Conversion_PCB.kicad_sch")
+		(date "2026-12-23T17:06:33")
 		(tool "Eeschema 10.0.9")
 		(sheet
 			(number "1")
@@ -11,7 +11,7 @@
 			(title_block
 				(title "Power distribution | Sheet directory")
 				(company "Power Conversion PCB | Engineering review")
-				(rev "2I")
+				(rev "2J")
 				(date "2026-12-23")
 				(source "Power_Conversion_PCB.kicad_sch")
 				(comment
@@ -59,7 +59,7 @@
 			(title_block
 				(title "01    Battery entry and disconnect")
 				(company "Power Conversion PCB | Engineering review")
-				(rev "2I")
+				(rev "2J")
 				(date "2026-12-23")
 				(source "01_Input_Protection.kicad_sch")
 				(comment
@@ -107,7 +107,7 @@
 			(title_block
 				(title "02    Jetson   /   19 V   3 A")
 				(company "Power Conversion PCB | Engineering review")
-				(rev "2I")
+				(rev "2J")
 				(date "2026-12-23")
 				(source "02_19V_Jetson.kicad_sch")
 				(comment
@@ -155,7 +155,7 @@
 			(title_block
 				(title "03    Motor power   /   18 V   12 A")
 				(company "Power Conversion PCB | Engineering review")
-				(rev "2I")
+				(rev "2J")
 				(date "2026-12-23")
 				(source "03_18V_Motors.kicad_sch")
 				(comment
@@ -203,7 +203,7 @@
 			(title_block
 				(title "04    Auxiliary conversion")
 				(company "Power Conversion PCB | Engineering review")
-				(rev "2I")
+				(rev "2J")
 				(date "2026-12-23")
 				(source "04_9V_And_5V_Logic.kicad_sch")
 				(comment
@@ -251,7 +251,7 @@
 			(title_block
 				(title "05    LEDs and battery measurement")
 				(company "Power Conversion PCB | Engineering review")
-				(rev "2I")
+				(rev "2J")
 				(date "2026-12-23")
 				(source "05_5V_NeoPixel_And_Battery_Monitor.kicad_sch")
 				(comment
@@ -299,7 +299,7 @@
 			(title_block
 				(title "06    Compute and LED protection")
 				(company "Power Conversion PCB | Engineering review")
-				(rev "2I")
+				(rev "2J")
 				(date "2026-12-23")
 				(source "06_Sensitive.kicad_sch")
 				(comment
@@ -347,7 +347,7 @@
 			(title_block
 				(title "07    Motor power   /   pair 1")
 				(company "Power Conversion PCB | Engineering review")
-				(rev "2I")
+				(rev "2J")
 				(date "2026-12-23")
 				(source "07_Drives.kicad_sch")
 				(comment
@@ -395,7 +395,7 @@
 			(title_block
 				(title "08    Motor power   /   pair 2")
 				(company "Power Conversion PCB | Engineering review")
-				(rev "2I")
+				(rev "2J")
 				(date "2026-12-23")
 				(source "08_Drives.kicad_sch")
 				(comment
@@ -443,7 +443,7 @@
 			(title_block
 				(title "Logic distribution   /   group 1")
 				(company "Power Conversion PCB | Engineering review")
-				(rev "2I")
+				(rev "2J")
 				(date "2026-12-23")
 				(source "09_Logic.kicad_sch")
 				(comment
@@ -491,7 +491,7 @@
 			(title_block
 				(title "Logic distribution   /   group 2")
 				(company "Power Conversion PCB | Engineering review")
-				(rev "2I")
+				(rev "2J")
 				(date "2026-12-23")
 				(source "10_Logic.kicad_sch")
 				(comment
@@ -539,7 +539,7 @@
 			(title_block
 				(title "11    Startup and ADC interlocks")
 				(company "Power Conversion PCB | Engineering review")
-				(rev "2I")
+				(rev "2J")
 				(date "2026-12-23")
 				(source "11_Sequencing.kicad_sch")
 				(comment
@@ -587,7 +587,7 @@
 			(title_block
 				(title "12    Motor braking   /   pair 1")
 				(company "Power Conversion PCB | Engineering review")
-				(rev "2I")
+				(rev "2J")
 				(date "2026-12-23")
 				(source "12_Braking.kicad_sch")
 				(comment
@@ -635,9 +635,57 @@
 			(title_block
 				(title "13    Motor braking   /   pair 2")
 				(company "Power Conversion PCB | Engineering review")
-				(rev "2I")
+				(rev "2J")
 				(date "2026-12-23")
 				(source "13_Braking.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "15")
+			(name "/14_Safety/")
+			(tstamps "/d265e502-ab80-47b4-bc4f-bf984acead9e/")
+			(title_block
+				(title "Priority shed and cooling permit")
+				(company "Power Conversion PCB  |  ENGINEERING HOLD")
+				(rev "2J")
+				(date "2026-12-23")
+				(source "14_Safety.kicad_sch")
 				(comment
 					(number "1")
 					(value "")
@@ -1516,18 +1564,18 @@
 		)
 		(comp
 			(ref "R1")
-			(value "2.30m  5W")
+			(value "2.00m  5W")
 			(footprint "Review:CSI2H_2512K_Kelvin")
-			(datasheet "https://www.bourns.com/docs/product-datasheets/csi2h-2512.pdf")
+			(datasheet "https://www.bourns.com/docs/product-datasheets/css2h-2512.pdf")
 			(fields
 				(field
 					(name "Manufacturer") "Bourns")
 				(field
-					(name "MPN") "CSI2H-2512K-2L30F")
+					(name "MPN") "CSS2H-2512K-2L00F")
 				(field
 					(name "Footprint") "Review:CSI2H_2512K_Kelvin")
 				(field
-					(name "Datasheet") "https://www.bourns.com/docs/product-datasheets/csi2h-2512.pdf")
+					(name "Datasheet") "https://www.bourns.com/docs/product-datasheets/css2h-2512.pdf")
 				(field
 					(name "Description")
 				)
@@ -1543,7 +1591,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "CSI2H-2512K-2L30F")
+				(value "CSS2H-2512K-2L00F")
 			)
 			(property
 				(name "Sheetname")
@@ -1580,18 +1628,18 @@
 		)
 		(comp
 			(ref "R2")
-			(value "53.6k")
+			(value "26.1k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0753K6L")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0726K1L")
 			(fields
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD0753K6L")
+					(name "MPN") "RT0603BRD0726K1L")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0753K6L")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0726K1L")
 				(field
 					(name "Description")
 				)
@@ -1607,7 +1655,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD0753K6L")
+				(value "RT0603BRD0726K1L")
 			)
 			(property
 				(name "Sheetname")
@@ -2044,14 +2092,14 @@
 		)
 		(comp
 			(ref "R174")
-			(value "1.58k")
+			(value "1.74k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
 			(datasheet "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
 			(fields
 				(field
 					(name "Manufacturer") "Vishay Dale")
 				(field
-					(name "MPN") "TNPW06031K58BEEA")
+					(name "MPN") "TNPW06031K74BEEA")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -2071,7 +2119,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "TNPW06031K58BEEA")
+				(value "TNPW06031K74BEEA")
 			)
 			(property
 				(name "Sheetname")
@@ -2584,14 +2632,14 @@
 		)
 		(comp
 			(ref "U53")
-			(value "LT6108HMS8-1#PBF")
+			(value "LT6108AHMS8-1#PBF")
 			(footprint "Package_SO:MSOP-8_3x3mm_P0.65mm")
 			(datasheet "https://www.analog.com/media/en/technical-documentation/data-sheets/610812fa.pdf")
 			(fields
 				(field
 					(name "Manufacturer") "Analog Devices")
 				(field
-					(name "MPN") "LT6108HMS8-1#PBF")
+					(name "MPN") "LT6108AHMS8-1#PBF")
 				(field
 					(name "Footprint") "Package_SO:MSOP-8_3x3mm_P0.65mm")
 				(field
@@ -2611,7 +2659,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "LT6108HMS8-1#PBF")
+				(value "LT6108AHMS8-1#PBF")
 			)
 			(property
 				(name "Sheetname")
@@ -4088,18 +4136,18 @@
 		)
 		(comp
 			(ref "R8")
-			(value "127k")
+			(value "121k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD07127KL")
+			(datasheet "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
 			(fields
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "Manufacturer") "Vishay Dale")
 				(field
-					(name "MPN") "RT0603BRD07127KL")
+					(name "MPN") "TNPW0603121KBEEA")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD07127KL")
+					(name "Datasheet") "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
 				(field
 					(name "Description")
 				)
@@ -4111,11 +4159,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "Vishay Dale")
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD07127KL")
+				(value "TNPW0603121KBEEA")
 			)
 			(property
 				(name "Sheetname")
@@ -4610,18 +4658,18 @@
 		)
 		(comp
 			(ref "R17")
-			(value "13.0m")
+			(value "12.0m")
 			(footprint "Resistor_SMD:R_2512_6332Metric")
-			(datasheet "https://www.vishay.com/docs/30387/wfm.pdf")
+			(datasheet "https://www.vishay.com/docs/30100/wsl.pdf")
 			(fields
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Vishay Dale")
 				(field
-					(name "MPN") "WFMA2512R0130FEA")
+					(name "MPN") "WSL2512R0120FEA")
 				(field
 					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/30387/wfm.pdf")
+					(name "Datasheet") "https://www.vishay.com/docs/30100/wsl.pdf")
 				(field
 					(name "Description")
 				)
@@ -4633,11 +4681,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Vishay")
+				(value "Vishay Dale")
 			)
 			(property
 				(name "MPN")
-				(value "WFMA2512R0130FEA")
+				(value "WSL2512R0120FEA")
 			)
 			(property
 				(name "Sheetname")
@@ -7218,18 +7266,18 @@
 		)
 		(comp
 			(ref "R26")
-			(value "7.0m")
+			(value "6.0m")
 			(footprint "Resistor_SMD:R_2512_6332Metric")
-			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/PA2512FKM7T0R007E")
+			(datasheet "https://www.vishay.com/docs/30122/wslp.pdf")
 			(fields
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "Manufacturer") "Vishay Dale")
 				(field
-					(name "MPN") "PA2512FKM7T0R007E")
+					(name "MPN") "WSLP25126L000FEA")
 				(field
 					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/PA2512FKM7T0R007E")
+					(name "Datasheet") "https://www.vishay.com/docs/30122/wslp.pdf")
 				(field
 					(name "Description")
 				)
@@ -7241,11 +7289,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "Vishay Dale")
 			)
 			(property
 				(name "MPN")
-				(value "PA2512FKM7T0R007E")
+				(value "WSLP25126L000FEA")
 			)
 			(property
 				(name "Sheetname")
@@ -7278,16 +7326,16 @@
 			(ref "R27")
 			(value "7.0m")
 			(footprint "Resistor_SMD:R_2512_6332Metric")
-			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/PA2512FKM7T0R007E")
+			(datasheet "https://www.vishay.com/docs/30122/wslp.pdf")
 			(fields
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "Manufacturer") "Vishay Dale")
 				(field
-					(name "MPN") "PA2512FKM7T0R007E")
+					(name "MPN") "WSLP25127L000FEA")
 				(field
 					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/PA2512FKM7T0R007E")
+					(name "Datasheet") "https://www.vishay.com/docs/30122/wslp.pdf")
 				(field
 					(name "Description")
 				)
@@ -7299,11 +7347,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "Vishay Dale")
 			)
 			(property
 				(name "MPN")
-				(value "PA2512FKM7T0R007E")
+				(value "WSLP25127L000FEA")
 			)
 			(property
 				(name "Sheetname")
@@ -9094,18 +9142,18 @@
 		)
 		(comp
 			(ref "L3")
-			(value "15uH")
+			(value "10uH")
 			(footprint "Inductor_SMD:L_Coilcraft_XAL1010-XXX")
-			(datasheet "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-153/")
+			(datasheet "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-103/")
 			(fields
 				(field
 					(name "Manufacturer") "Coilcraft")
 				(field
-					(name "MPN") "XAL1010-153MED")
+					(name "MPN") "XAL1010-103MED")
 				(field
 					(name "Footprint") "Inductor_SMD:L_Coilcraft_XAL1010-XXX")
 				(field
-					(name "Datasheet") "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-153/")
+					(name "Datasheet") "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-103/")
 				(field
 					(name "Description")
 				)
@@ -9121,7 +9169,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "XAL1010-153MED")
+				(value "XAL1010-103MED")
 			)
 			(property
 				(name "Sheetname")
@@ -11243,18 +11291,18 @@
 		)
 		(comp
 			(ref "L5")
-			(value "6.8uH")
+			(value "10uH")
 			(footprint "Inductor_SMD:L_Coilcraft_XAL1010-XXX")
-			(datasheet "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-682/")
+			(datasheet "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-103/")
 			(fields
 				(field
 					(name "Manufacturer") "Coilcraft")
 				(field
-					(name "MPN") "XAL1010-682MED")
+					(name "MPN") "XAL1010-103MED")
 				(field
 					(name "Footprint") "Inductor_SMD:L_Coilcraft_XAL1010-XXX")
 				(field
-					(name "Datasheet") "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-682/")
+					(name "Datasheet") "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-103/")
 				(field
 					(name "Description")
 				)
@@ -11270,7 +11318,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "XAL1010-682MED")
+				(value "XAL1010-103MED")
 			)
 			(property
 				(name "Sheetname")
@@ -11475,18 +11523,18 @@
 		)
 		(comp
 			(ref "R39")
-			(value "10k")
+			(value "9.76k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD079K76L")
 			(fields
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD0710KL")
+					(name "MPN") "RT0603BRD079K76L")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD079K76L")
 				(field
 					(name "Description")
 				)
@@ -11502,7 +11550,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD0710KL")
+				(value "RT0603BRD079K76L")
 			)
 			(property
 				(name "Sheetname")
@@ -11823,18 +11871,18 @@
 		)
 		(comp
 			(ref "R45")
-			(value "10k")
+			(value "20k")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0720KL")
 			(fields
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD0710KL")
+					(name "MPN") "RT0603BRD0720KL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0720KL")
 				(field
 					(name "Description")
 				)
@@ -11850,7 +11898,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD0710KL")
+				(value "RT0603BRD0720KL")
 			)
 			(property
 				(name "Sheetname")
@@ -12257,16 +12305,16 @@
 			(ref "C96")
 			(value "3.3n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(datasheet "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
@@ -12282,7 +12330,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H332KA01D")
+				(value "GRM188R72A332KA01D")
 			)
 			(property
 				(name "Sheetname")
@@ -12489,16 +12537,16 @@
 			(ref "C100")
 			(value "3.3n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(datasheet "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
@@ -12514,7 +12562,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H332KA01D")
+				(value "GRM188R72A332KA01D")
 			)
 			(property
 				(name "Sheetname")
@@ -12721,16 +12769,16 @@
 			(ref "C104")
 			(value "3.3n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(datasheet "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
@@ -12746,7 +12794,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H332KA01D")
+				(value "GRM188R72A332KA01D")
 			)
 			(property
 				(name "Sheetname")
@@ -13299,18 +13347,18 @@
 		)
 		(comp
 			(ref "R50")
-			(value "17.4")
+			(value "18")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.vishay.com/docs/60124/patt.pdf")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 			(fields
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "PATT0603E17R4BGTS")
+					(name "MPN") "RC0603FR-0718RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/60124/patt.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 				(field
 					(name "Description")
 				)
@@ -13322,11 +13370,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Vishay")
+				(value "Yageo")
 			)
 			(property
 				(name "MPN")
-				(value "PATT0603E17R4BGTS")
+				(value "RC0603FR-0718RL")
 			)
 			(property
 				(name "Sheetname")
@@ -13649,16 +13697,16 @@
 			(ref "R56")
 			(value "14.0")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.vishay.com/docs/60124/patt.pdf")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0714RL")
 			(fields
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "PATT0603E14R0BGTS")
+					(name "MPN") "RT0603BRD0714RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/60124/patt.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0714RL")
 				(field
 					(name "Description")
 				)
@@ -13670,11 +13718,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Vishay")
+				(value "Yageo")
 			)
 			(property
 				(name "MPN")
-				(value "PATT0603E14R0BGTS")
+				(value "RT0603BRD0714RL")
 			)
 			(property
 				(name "Sheetname")
@@ -13995,18 +14043,18 @@
 		)
 		(comp
 			(ref "R62")
-			(value "9.09")
+			(value "10")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD079R09L")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710RL")
 			(fields
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD079R09L")
+					(name "MPN") "RC0603FR-0710RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD079R09L")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710RL")
 				(field
 					(name "Description")
 				)
@@ -14022,7 +14070,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD079R09L")
+				(value "RC0603FR-0710RL")
 			)
 			(property
 				(name "Sheetname")
@@ -15391,16 +15439,16 @@
 			(ref "C108")
 			(value "3.3n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(datasheet "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
@@ -15416,7 +15464,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H332KA01D")
+				(value "GRM188R72A332KA01D")
 			)
 			(property
 				(name "Sheetname")
@@ -15449,16 +15497,16 @@
 			(ref "C109")
 			(value "33n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 			(fields
 				(field
-					(name "Manufacturer") "Murata")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "MPN") "GRM188R71H333KA61D")
+					(name "MPN") "C0603C333K5RACTU")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 				(field
 					(name "Description")
 				)
@@ -15470,11 +15518,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Murata")
+				(value "KEMET")
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H333KA61D")
+				(value "C0603C333K5RACTU")
 			)
 			(property
 				(name "Sheetname")
@@ -15681,16 +15729,16 @@
 			(ref "C113")
 			(value "3.3n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(datasheet "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
@@ -15706,7 +15754,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H332KA01D")
+				(value "GRM188R72A332KA01D")
 			)
 			(property
 				(name "Sheetname")
@@ -15739,16 +15787,16 @@
 			(ref "C114")
 			(value "33n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 			(fields
 				(field
-					(name "Manufacturer") "Murata")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "MPN") "GRM188R71H333KA61D")
+					(name "MPN") "C0603C333K5RACTU")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 				(field
 					(name "Description")
 				)
@@ -15760,11 +15808,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Murata")
+				(value "KEMET")
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H333KA61D")
+				(value "C0603C333K5RACTU")
 			)
 			(property
 				(name "Sheetname")
@@ -16265,18 +16313,18 @@
 		)
 		(comp
 			(ref "R68")
-			(value "17.4")
+			(value "18")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.vishay.com/docs/60124/patt.pdf")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 			(fields
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "PATT0603E17R4BGTS")
+					(name "MPN") "RC0603FR-0718RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/60124/patt.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 				(field
 					(name "Description")
 				)
@@ -16288,11 +16336,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Vishay")
+				(value "Yageo")
 			)
 			(property
 				(name "MPN")
-				(value "PATT0603E17R4BGTS")
+				(value "RC0603FR-0718RL")
 			)
 			(property
 				(name "Sheetname")
@@ -16613,18 +16661,18 @@
 		)
 		(comp
 			(ref "R74")
-			(value "17.4")
+			(value "18")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.vishay.com/docs/60124/patt.pdf")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 			(fields
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "PATT0603E17R4BGTS")
+					(name "MPN") "RC0603FR-0718RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/60124/patt.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 				(field
 					(name "Description")
 				)
@@ -16636,11 +16684,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Vishay")
+				(value "Yageo")
 			)
 			(property
 				(name "MPN")
-				(value "PATT0603E17R4BGTS")
+				(value "RC0603FR-0718RL")
 			)
 			(property
 				(name "Sheetname")
@@ -17521,16 +17569,16 @@
 			(ref "C130")
 			(value "3.3n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(datasheet "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
@@ -17546,7 +17594,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H332KA01D")
+				(value "GRM188R72A332KA01D")
 			)
 			(property
 				(name "Sheetname")
@@ -17579,16 +17627,16 @@
 			(ref "C131")
 			(value "33n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 			(fields
 				(field
-					(name "Manufacturer") "Murata")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "MPN") "GRM188R71H333KA61D")
+					(name "MPN") "C0603C333K5RACTU")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 				(field
 					(name "Description")
 				)
@@ -17600,11 +17648,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Murata")
+				(value "KEMET")
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H333KA61D")
+				(value "C0603C333K5RACTU")
 			)
 			(property
 				(name "Sheetname")
@@ -17811,16 +17859,16 @@
 			(ref "C135")
 			(value "3.3n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(datasheet "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
@@ -17836,7 +17884,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H332KA01D")
+				(value "GRM188R72A332KA01D")
 			)
 			(property
 				(name "Sheetname")
@@ -17869,16 +17917,16 @@
 			(ref "C136")
 			(value "33n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 			(fields
 				(field
-					(name "Manufacturer") "Murata")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "MPN") "GRM188R71H333KA61D")
+					(name "MPN") "C0603C333K5RACTU")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 				(field
 					(name "Description")
 				)
@@ -17890,11 +17938,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Murata")
+				(value "KEMET")
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H333KA61D")
+				(value "C0603C333K5RACTU")
 			)
 			(property
 				(name "Sheetname")
@@ -18395,18 +18443,18 @@
 		)
 		(comp
 			(ref "R98")
-			(value "17.4")
+			(value "18")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.vishay.com/docs/60124/patt.pdf")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 			(fields
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "PATT0603E17R4BGTS")
+					(name "MPN") "RC0603FR-0718RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/60124/patt.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 				(field
 					(name "Description")
 				)
@@ -18418,11 +18466,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Vishay")
+				(value "Yageo")
 			)
 			(property
 				(name "MPN")
-				(value "PATT0603E17R4BGTS")
+				(value "RC0603FR-0718RL")
 			)
 			(property
 				(name "Sheetname")
@@ -18743,18 +18791,18 @@
 		)
 		(comp
 			(ref "R104")
-			(value "17.4")
+			(value "18")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.vishay.com/docs/60124/patt.pdf")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 			(fields
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "PATT0603E17R4BGTS")
+					(name "MPN") "RC0603FR-0718RL")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/60124/patt.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 				(field
 					(name "Description")
 				)
@@ -18766,11 +18814,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Vishay")
+				(value "Yageo")
 			)
 			(property
 				(name "MPN")
-				(value "PATT0603E17R4BGTS")
+				(value "RC0603FR-0718RL")
 			)
 			(property
 				(name "Sheetname")
@@ -19651,16 +19699,16 @@
 			(ref "C118")
 			(value "3.3n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(datasheet "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
@@ -19676,7 +19724,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H332KA01D")
+				(value "GRM188R72A332KA01D")
 			)
 			(property
 				(name "Sheetname")
@@ -19883,16 +19931,16 @@
 			(ref "C122")
 			(value "3.3n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(datasheet "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
@@ -19908,7 +19956,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H332KA01D")
+				(value "GRM188R72A332KA01D")
 			)
 			(property
 				(name "Sheetname")
@@ -20115,16 +20163,16 @@
 			(ref "C126")
 			(value "3.3n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(datasheet "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
@@ -20140,7 +20188,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H332KA01D")
+				(value "GRM188R72A332KA01D")
 			)
 			(property
 				(name "Sheetname")
@@ -22846,16 +22894,16 @@
 			(ref "C140")
 			(value "3.3n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(datasheet "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
@@ -22871,7 +22919,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H332KA01D")
+				(value "GRM188R72A332KA01D")
 			)
 			(property
 				(name "Sheetname")
@@ -23078,16 +23126,16 @@
 			(ref "C144")
 			(value "3.3n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(datasheet "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
@@ -23103,7 +23151,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H332KA01D")
+				(value "GRM188R72A332KA01D")
 			)
 			(property
 				(name "Sheetname")
@@ -23310,16 +23358,16 @@
 			(ref "C148")
 			(value "3.3n")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(datasheet "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(datasheet "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
@@ -23335,7 +23383,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "GRM188R71H332KA01D")
+				(value "GRM188R72A332KA01D")
 			)
 			(property
 				(name "Sheetname")
@@ -25981,18 +26029,18 @@
 		)
 		(comp
 			(ref "C151")
-			(value "1u")
+			(value "100n")
 			(footprint "Capacitor_SMD:C_0805_2012Metric")
-			(datasheet "https://datasheet.octopart.com/GRM21BR71H105KA12L-Murata-datasheet-62320253.pdf")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/C0805C104K5RACTU")
 			(fields
 				(field
-					(name "Manufacturer") "Murata")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "MPN") "GRM21BR71H105KA12L")
+					(name "MPN") "C0805C104K5RACTU")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
-					(name "Datasheet") "https://datasheet.octopart.com/GRM21BR71H105KA12L-Murata-datasheet-62320253.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/C0805C104K5RACTU")
 				(field
 					(name "Description")
 				)
@@ -26004,11 +26052,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "Murata")
+				(value "KEMET")
 			)
 			(property
 				(name "MPN")
-				(value "GRM21BR71H105KA12L")
+				(value "C0805C104K5RACTU")
 			)
 			(property
 				(name "Sheetname")
@@ -27896,16 +27944,16 @@
 			(ref "R132")
 			(value "1M")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 			(fields
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD071ML")
+					(name "MPN") "RC0603FR-071ML")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 				(field
 					(name "Description")
 				)
@@ -27921,7 +27969,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD071ML")
+				(value "RC0603FR-071ML")
 			)
 			(property
 				(name "Sheetname")
@@ -28360,16 +28408,16 @@
 			(ref "R140")
 			(value "1M")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 			(fields
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD071ML")
+					(name "MPN") "RC0603FR-071ML")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 				(field
 					(name "Description")
 				)
@@ -28385,7 +28433,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD071ML")
+				(value "RC0603FR-071ML")
 			)
 			(property
 				(name "Sheetname")
@@ -29916,16 +29964,16 @@
 			(ref "R148")
 			(value "1M")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 			(fields
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD071ML")
+					(name "MPN") "RC0603FR-071ML")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 				(field
 					(name "Description")
 				)
@@ -29941,7 +29989,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD071ML")
+				(value "RC0603FR-071ML")
 			)
 			(property
 				(name "Sheetname")
@@ -30380,16 +30428,16 @@
 			(ref "R156")
 			(value "1M")
 			(footprint "Resistor_SMD:R_0603_1608Metric")
-			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 			(fields
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD071ML")
+					(name "MPN") "RC0603FR-071ML")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 				(field
 					(name "Description")
 				)
@@ -30405,7 +30453,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RT0603BRD071ML")
+				(value "RC0603FR-071ML")
 			)
 			(property
 				(name "Sheetname")
@@ -30812,6 +30860,784 @@
 				)
 			)
 		)
+		(comp
+			(ref "C167")
+			(value "100n 100V")
+			(footprint "Capacitor_SMD:C_1206_3216Metric")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/C1206C104J1RACTM")
+			(fields
+				(field
+					(name "Manufacturer") "KEMET")
+				(field
+					(name "MPN") "C1206C104J1RACTM")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+				(field
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/C1206C104J1RACTM")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Review")
+				(part "C167")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "KEMET")
+			)
+			(property
+				(name "MPN")
+				(value "C1206C104J1RACTM")
+			)
+			(property
+				(name "Sheetname")
+				(value "14_Safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "14_Safety.kicad_sch")
+			)
+			(sheetpath
+				(names "/14_Safety/")
+				(tstamps "/d265e502-ab80-47b4-bc4f-bf984acead9e/")
+			)
+			(tstamps "2bb416fc-54fb-5ca2-9e63-2ca7dbd030f0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C168")
+			(value "1n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://datasheet.octopart.com/GRM1885C1H102JA01D-Murata-datasheet-14397102.pdf")
+			(fields
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "MPN") "GRM1885C1H102JA01D")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://datasheet.octopart.com/GRM1885C1H102JA01D-Murata-datasheet-14397102.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Review")
+				(part "C168")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "MPN")
+				(value "GRM1885C1H102JA01D")
+			)
+			(property
+				(name "Sheetname")
+				(value "14_Safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "14_Safety.kicad_sch")
+			)
+			(sheetpath
+				(names "/14_Safety/")
+				(tstamps "/d265e502-ab80-47b4-bc4f-bf984acead9e/")
+			)
+			(tstamps "b5081b75-11e4-5677-949a-414d40fffe74")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C169")
+			(value "1u")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://psearch.en.murata.com/capacitor/product/GRM188R71C105KA12D.html")
+			(fields
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "MPN") "GRM188R71C105KA12D")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R71C105KA12D.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Review")
+				(part "C169")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Murata")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71C105KA12D")
+			)
+			(property
+				(name "Sheetname")
+				(value "14_Safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "14_Safety.kicad_sch")
+			)
+			(sheetpath
+				(names "/14_Safety/")
+				(tstamps "/d265e502-ab80-47b4-bc4f-bf984acead9e/")
+			)
+			(tstamps "f718062d-4ea6-5aea-8036-52c56611136a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J20")
+			(value "B4B-XH-A")
+			(footprint "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical")
+			(datasheet "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf")
+			(fields
+				(field
+					(name "Manufacturer") "JST")
+				(field
+					(name "MPN") "B4B-XH-A")
+				(field
+					(name "Footprint") "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical")
+				(field
+					(name "Datasheet") "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Review")
+				(part "J20")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "JST")
+			)
+			(property
+				(name "MPN")
+				(value "B4B-XH-A")
+			)
+			(property
+				(name "Sheetname")
+				(value "14_Safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "14_Safety.kicad_sch")
+			)
+			(sheetpath
+				(names "/14_Safety/")
+				(tstamps "/d265e502-ab80-47b4-bc4f-bf984acead9e/")
+			)
+			(tstamps "68d46031-b4a4-5c68-a1a9-f8a255f3cf2a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R175")
+			(value "26.1k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0726K1L")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RT0603BRD0726K1L")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0726K1L")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Review")
+				(part "R175")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RT0603BRD0726K1L")
+			)
+			(property
+				(name "Sheetname")
+				(value "14_Safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "14_Safety.kicad_sch")
+			)
+			(sheetpath
+				(names "/14_Safety/")
+				(tstamps "/d265e502-ab80-47b4-bc4f-bf984acead9e/")
+			)
+			(tstamps "86ecdb5c-e520-5902-a1b3-738a86c6e7ca")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R176")
+			(value "200")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+			(fields
+				(field
+					(name "Manufacturer") "Vishay Dale")
+				(field
+					(name "MPN") "TNPW0603200RBEEA")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Review")
+				(part "R176")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Vishay Dale")
+			)
+			(property
+				(name "MPN")
+				(value "TNPW0603200RBEEA")
+			)
+			(property
+				(name "Sheetname")
+				(value "14_Safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "14_Safety.kicad_sch")
+			)
+			(sheetpath
+				(names "/14_Safety/")
+				(tstamps "/d265e502-ab80-47b4-bc4f-bf984acead9e/")
+			)
+			(tstamps "fe59832b-65c8-5c59-8a75-7edd0cb522e1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R177")
+			(value "200")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+			(fields
+				(field
+					(name "Manufacturer") "Vishay Dale")
+				(field
+					(name "MPN") "TNPW0603200RBEEA")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Review")
+				(part "R177")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Vishay Dale")
+			)
+			(property
+				(name "MPN")
+				(value "TNPW0603200RBEEA")
+			)
+			(property
+				(name "Sheetname")
+				(value "14_Safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "14_Safety.kicad_sch")
+			)
+			(sheetpath
+				(names "/14_Safety/")
+				(tstamps "/d265e502-ab80-47b4-bc4f-bf984acead9e/")
+			)
+			(tstamps "bcd4c6a4-2480-55db-827e-29fba4a977a8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R178")
+			(value "1.87k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+			(fields
+				(field
+					(name "Manufacturer") "Vishay Dale")
+				(field
+					(name "MPN") "TNPW06031K87BEEA")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Review")
+				(part "R178")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Vishay Dale")
+			)
+			(property
+				(name "MPN")
+				(value "TNPW06031K87BEEA")
+			)
+			(property
+				(name "Sheetname")
+				(value "14_Safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "14_Safety.kicad_sch")
+			)
+			(sheetpath
+				(names "/14_Safety/")
+				(tstamps "/d265e502-ab80-47b4-bc4f-bf984acead9e/")
+			)
+			(tstamps "88ebf535-60c1-5bf1-a65f-f851779cf947")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R179")
+			(value "162k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+			(fields
+				(field
+					(name "Manufacturer") "Vishay Dale")
+				(field
+					(name "MPN") "TNPW0603162KBEEA")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Review")
+				(part "R179")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Vishay Dale")
+			)
+			(property
+				(name "MPN")
+				(value "TNPW0603162KBEEA")
+			)
+			(property
+				(name "Sheetname")
+				(value "14_Safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "14_Safety.kicad_sch")
+			)
+			(sheetpath
+				(names "/14_Safety/")
+				(tstamps "/d265e502-ab80-47b4-bc4f-bf984acead9e/")
+			)
+			(tstamps "62ad108d-09e2-5b61-8b89-e068177dc970")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R180")
+			(value "20k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0720KL")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RT0603BRD0720KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0720KL")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Review")
+				(part "R180")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RT0603BRD0720KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "14_Safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "14_Safety.kicad_sch")
+			)
+			(sheetpath
+				(names "/14_Safety/")
+				(tstamps "/d265e502-ab80-47b4-bc4f-bf984acead9e/")
+			)
+			(tstamps "bbdd1706-73ff-536b-a6bf-0eb833e9f836")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R181")
+			(value "3.9k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD073K9L")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RT0603BRD073K9L")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD073K9L")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Review")
+				(part "R181")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RT0603BRD073K9L")
+			)
+			(property
+				(name "Sheetname")
+				(value "14_Safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "14_Safety.kicad_sch")
+			)
+			(sheetpath
+				(names "/14_Safety/")
+				(tstamps "/d265e502-ab80-47b4-bc4f-bf984acead9e/")
+			)
+			(tstamps "3aeebcfa-bbff-5b77-a3cf-5146bcbc9dbd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R182")
+			(value "3.9k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD073K9L")
+			(fields
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RT0603BRD073K9L")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD073K9L")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Review")
+				(part "R182")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Yageo")
+			)
+			(property
+				(name "MPN")
+				(value "RT0603BRD073K9L")
+			)
+			(property
+				(name "Sheetname")
+				(value "14_Safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "14_Safety.kicad_sch")
+			)
+			(sheetpath
+				(names "/14_Safety/")
+				(tstamps "/d265e502-ab80-47b4-bc4f-bf984acead9e/")
+			)
+			(tstamps "140223f1-3919-5805-a6e8-3a00f7a56b5f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U54")
+			(value "LT6108AHMS8-1#PBF")
+			(footprint "Package_SO:MSOP-8_3x3mm_P0.65mm")
+			(datasheet "https://www.analog.com/media/en/technical-documentation/data-sheets/610812fa.pdf")
+			(fields
+				(field
+					(name "Manufacturer") "Analog Devices")
+				(field
+					(name "MPN") "LT6108AHMS8-1#PBF")
+				(field
+					(name "Footprint") "Package_SO:MSOP-8_3x3mm_P0.65mm")
+				(field
+					(name "Datasheet") "https://www.analog.com/media/en/technical-documentation/data-sheets/610812fa.pdf")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Review")
+				(part "U54")
+				(description "")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Analog Devices")
+			)
+			(property
+				(name "MPN")
+				(value "LT6108AHMS8-1#PBF")
+			)
+			(property
+				(name "Sheetname")
+				(value "14_Safety")
+			)
+			(property
+				(name "Sheetfile")
+				(value "14_Safety.kicad_sch")
+			)
+			(sheetpath
+				(names "/14_Safety/")
+				(tstamps "/d265e502-ab80-47b4-bc4f-bf984acead9e/")
+			)
+			(tstamps "251aeeb7-747a-5bd9-82f9-a8eebe6e264e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
 	)
 	(groups)
 	(variants)
@@ -30887,7 +31713,7 @@
 		(libpart
 			(lib "Review")
 			(part "C100")
-			(docs "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(docs "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Reference") "C100")
@@ -30896,14 +31722,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 			)
 			(pins
 				(pin
@@ -31023,7 +31849,7 @@
 		(libpart
 			(lib "Review")
 			(part "C104")
-			(docs "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(docs "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Reference") "C104")
@@ -31032,14 +31858,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 			)
 			(pins
 				(pin
@@ -31159,7 +31985,7 @@
 		(libpart
 			(lib "Review")
 			(part "C108")
-			(docs "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(docs "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Reference") "C108")
@@ -31168,14 +31994,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 			)
 			(pins
 				(pin
@@ -31193,7 +32019,7 @@
 		(libpart
 			(lib "Review")
 			(part "C109")
-			(docs "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 			(fields
 				(field
 					(name "Reference") "C109")
@@ -31202,14 +32028,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Murata")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "MPN") "GRM188R71H333KA61D")
+					(name "MPN") "C0603C333K5RACTU")
 			)
 			(pins
 				(pin
@@ -31363,7 +32189,7 @@
 		(libpart
 			(lib "Review")
 			(part "C113")
-			(docs "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(docs "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Reference") "C113")
@@ -31372,14 +32198,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 			)
 			(pins
 				(pin
@@ -31397,7 +32223,7 @@
 		(libpart
 			(lib "Review")
 			(part "C114")
-			(docs "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 			(fields
 				(field
 					(name "Reference") "C114")
@@ -31406,14 +32232,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Murata")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "MPN") "GRM188R71H333KA61D")
+					(name "MPN") "C0603C333K5RACTU")
 			)
 			(pins
 				(pin
@@ -31533,7 +32359,7 @@
 		(libpart
 			(lib "Review")
 			(part "C118")
-			(docs "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(docs "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Reference") "C118")
@@ -31542,14 +32368,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 			)
 			(pins
 				(pin
@@ -31703,7 +32529,7 @@
 		(libpart
 			(lib "Review")
 			(part "C122")
-			(docs "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(docs "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Reference") "C122")
@@ -31712,14 +32538,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 			)
 			(pins
 				(pin
@@ -31839,7 +32665,7 @@
 		(libpart
 			(lib "Review")
 			(part "C126")
-			(docs "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(docs "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Reference") "C126")
@@ -31848,14 +32674,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 			)
 			(pins
 				(pin
@@ -32009,7 +32835,7 @@
 		(libpart
 			(lib "Review")
 			(part "C130")
-			(docs "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(docs "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Reference") "C130")
@@ -32018,14 +32844,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 			)
 			(pins
 				(pin
@@ -32043,7 +32869,7 @@
 		(libpart
 			(lib "Review")
 			(part "C131")
-			(docs "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 			(fields
 				(field
 					(name "Reference") "C131")
@@ -32052,14 +32878,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Murata")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "MPN") "GRM188R71H333KA61D")
+					(name "MPN") "C0603C333K5RACTU")
 			)
 			(pins
 				(pin
@@ -32179,7 +33005,7 @@
 		(libpart
 			(lib "Review")
 			(part "C135")
-			(docs "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(docs "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Reference") "C135")
@@ -32188,14 +33014,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 			)
 			(pins
 				(pin
@@ -32213,7 +33039,7 @@
 		(libpart
 			(lib "Review")
 			(part "C136")
-			(docs "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 			(fields
 				(field
 					(name "Reference") "C136")
@@ -32222,14 +33048,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://imrad.com.ua/userdata/modules/productFiles/f0Dn7Glc_183768.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/C0603C333K5RACTU")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Murata")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "MPN") "GRM188R71H333KA61D")
+					(name "MPN") "C0603C333K5RACTU")
 			)
 			(pins
 				(pin
@@ -32383,7 +33209,7 @@
 		(libpart
 			(lib "Review")
 			(part "C140")
-			(docs "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(docs "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Reference") "C140")
@@ -32392,14 +33218,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 			)
 			(pins
 				(pin
@@ -32519,7 +33345,7 @@
 		(libpart
 			(lib "Review")
 			(part "C144")
-			(docs "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(docs "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Reference") "C144")
@@ -32528,14 +33354,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 			)
 			(pins
 				(pin
@@ -32655,7 +33481,7 @@
 		(libpart
 			(lib "Review")
 			(part "C148")
-			(docs "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(docs "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Reference") "C148")
@@ -32664,14 +33490,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 			)
 			(pins
 				(pin
@@ -32791,23 +33617,23 @@
 		(libpart
 			(lib "Review")
 			(part "C151")
-			(docs "https://datasheet.octopart.com/GRM21BR71H105KA12L-Murata-datasheet-62320253.pdf")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/C0805C104K5RACTU")
 			(fields
 				(field
 					(name "Reference") "C151")
 				(field
-					(name "Value") "1u")
+					(name "Value") "100n")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
-					(name "Datasheet") "https://datasheet.octopart.com/GRM21BR71H105KA12L-Murata-datasheet-62320253.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/C0805C104K5RACTU")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Murata")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "MPN") "GRM21BR71H105KA12L")
+					(name "MPN") "C0805C104K5RACTU")
 			)
 			(pins
 				(pin
@@ -33352,6 +34178,108 @@
 					(name "Manufacturer") "KEMET")
 				(field
 					(name "MPN") "C1206C104J1RACTM")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Review")
+			(part "C167")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/C1206C104J1RACTM")
+			(fields
+				(field
+					(name "Reference") "C167")
+				(field
+					(name "Value") "100n 100V")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
+				(field
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/C1206C104J1RACTM")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "KEMET")
+				(field
+					(name "MPN") "C1206C104J1RACTM")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Review")
+			(part "C168")
+			(docs "https://datasheet.octopart.com/GRM1885C1H102JA01D-Murata-datasheet-14397102.pdf")
+			(fields
+				(field
+					(name "Reference") "C168")
+				(field
+					(name "Value") "1n")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://datasheet.octopart.com/GRM1885C1H102JA01D-Murata-datasheet-14397102.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "MPN") "GRM1885C1H102JA01D")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Review")
+			(part "C169")
+			(docs "https://psearch.en.murata.com/capacitor/product/GRM188R71C105KA12D.html")
+			(fields
+				(field
+					(name "Reference") "C169")
+				(field
+					(name "Value") "1u")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R71C105KA12D.html")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Murata")
+				(field
+					(name "MPN") "GRM188R71C105KA12D")
 			)
 			(pins
 				(pin
@@ -36327,7 +37255,7 @@
 		(libpart
 			(lib "Review")
 			(part "C96")
-			(docs "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+			(docs "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 			(fields
 				(field
 					(name "Reference") "C96")
@@ -36336,14 +37264,14 @@
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.mouser.com/catalog/specsheets/grm188r71h332ka01.pdf")
+					(name "Datasheet") "https://psearch.en.murata.com/capacitor/product/GRM188R72A332KA01%23.html")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Murata")
 				(field
-					(name "MPN") "GRM188R71H332KA01D")
+					(name "MPN") "GRM188R72A332KA01D")
 			)
 			(pins
 				(pin
@@ -37551,6 +38479,50 @@
 		)
 		(libpart
 			(lib "Review")
+			(part "J20")
+			(docs "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf")
+			(fields
+				(field
+					(name "Reference") "J20")
+				(field
+					(name "Value") "B4B-XH-A")
+				(field
+					(name "Footprint") "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical")
+				(field
+					(name "Datasheet") "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "JST")
+				(field
+					(name "MPN") "B4B-XH-A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "AIR_SEND")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "AIR_RETURN")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "TEMP_SEND")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "TEMP_RETURN")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Review")
 			(part "J3")
 			(docs "https://www.molex.com/en-us/products/part-detail/39281023")
 			(fields
@@ -37912,23 +38884,23 @@
 		(libpart
 			(lib "Review")
 			(part "L3")
-			(docs "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-153/")
+			(docs "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-103/")
 			(fields
 				(field
 					(name "Reference") "L3")
 				(field
-					(name "Value") "15uH")
+					(name "Value") "10uH")
 				(field
 					(name "Footprint") "Inductor_SMD:L_Coilcraft_XAL1010-XXX")
 				(field
-					(name "Datasheet") "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-153/")
+					(name "Datasheet") "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-103/")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Coilcraft")
 				(field
-					(name "MPN") "XAL1010-153MED")
+					(name "MPN") "XAL1010-103MED")
 			)
 			(pins
 				(pin
@@ -37980,23 +38952,23 @@
 		(libpart
 			(lib "Review")
 			(part "L5")
-			(docs "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-682/")
+			(docs "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-103/")
 			(fields
 				(field
 					(name "Reference") "L5")
 				(field
-					(name "Value") "6.8uH")
+					(name "Value") "10uH")
 				(field
 					(name "Footprint") "Inductor_SMD:L_Coilcraft_XAL1010-XXX")
 				(field
-					(name "Datasheet") "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-682/")
+					(name "Datasheet") "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal1010/xal1010-103/")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Coilcraft")
 				(field
-					(name "MPN") "XAL1010-682MED")
+					(name "MPN") "XAL1010-103MED")
 			)
 			(pins
 				(pin
@@ -38724,23 +39696,23 @@
 		(libpart
 			(lib "Review")
 			(part "R1")
-			(docs "https://www.bourns.com/docs/product-datasheets/csi2h-2512.pdf")
+			(docs "https://www.bourns.com/docs/product-datasheets/css2h-2512.pdf")
 			(fields
 				(field
 					(name "Reference") "R1")
 				(field
-					(name "Value") "2.30m  5W")
+					(name "Value") "2.00m  5W")
 				(field
 					(name "Footprint") "Review:CSI2H_2512K_Kelvin")
 				(field
-					(name "Datasheet") "https://www.bourns.com/docs/product-datasheets/csi2h-2512.pdf")
+					(name "Datasheet") "https://www.bourns.com/docs/product-datasheets/css2h-2512.pdf")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Bourns")
 				(field
-					(name "MPN") "CSI2H-2512K-2L30F")
+					(name "MPN") "CSS2H-2512K-2L00F")
 			)
 			(pins
 				(pin
@@ -38938,23 +39910,23 @@
 		(libpart
 			(lib "Review")
 			(part "R104")
-			(docs "https://www.vishay.com/docs/60124/patt.pdf")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 			(fields
 				(field
 					(name "Reference") "R104")
 				(field
-					(name "Value") "17.4")
+					(name "Value") "18")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/60124/patt.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "PATT0603E17R4BGTS")
+					(name "MPN") "RC0603FR-0718RL")
 			)
 			(pins
 				(pin
@@ -39992,7 +40964,7 @@
 		(libpart
 			(lib "Review")
 			(part "R132")
-			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 			(fields
 				(field
 					(name "Reference") "R132")
@@ -40001,14 +40973,14 @@
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD071ML")
+					(name "MPN") "RC0603FR-071ML")
 			)
 			(pins
 				(pin
@@ -40298,7 +41270,7 @@
 		(libpart
 			(lib "Review")
 			(part "R140")
-			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 			(fields
 				(field
 					(name "Reference") "R140")
@@ -40307,14 +41279,14 @@
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD071ML")
+					(name "MPN") "RC0603FR-071ML")
 			)
 			(pins
 				(pin
@@ -40570,7 +41542,7 @@
 		(libpart
 			(lib "Review")
 			(part "R148")
-			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 			(fields
 				(field
 					(name "Reference") "R148")
@@ -40579,14 +41551,14 @@
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD071ML")
+					(name "MPN") "RC0603FR-071ML")
 			)
 			(pins
 				(pin
@@ -40876,7 +41848,7 @@
 		(libpart
 			(lib "Review")
 			(part "R156")
-			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 			(fields
 				(field
 					(name "Reference") "R156")
@@ -40885,14 +41857,14 @@
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD071ML")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD071ML")
+					(name "MPN") "RC0603FR-071ML")
 			)
 			(pins
 				(pin
@@ -41386,23 +42358,23 @@
 		(libpart
 			(lib "Review")
 			(part "R17")
-			(docs "https://www.vishay.com/docs/30387/wfm.pdf")
+			(docs "https://www.vishay.com/docs/30100/wsl.pdf")
 			(fields
 				(field
 					(name "Reference") "R17")
 				(field
-					(name "Value") "13.0m")
+					(name "Value") "12.0m")
 				(field
 					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/30387/wfm.pdf")
+					(name "Datasheet") "https://www.vishay.com/docs/30100/wsl.pdf")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Vishay Dale")
 				(field
-					(name "MPN") "WFMA2512R0130FEA")
+					(name "MPN") "WSL2512R0120FEA")
 			)
 			(pins
 				(pin
@@ -41561,7 +42533,7 @@
 				(field
 					(name "Reference") "R174")
 				(field
-					(name "Value") "1.58k")
+					(name "Value") "1.74k")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
@@ -41572,7 +42544,177 @@
 				(field
 					(name "Manufacturer") "Vishay Dale")
 				(field
-					(name "MPN") "TNPW06031K58BEEA")
+					(name "MPN") "TNPW06031K74BEEA")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Review")
+			(part "R175")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0726K1L")
+			(fields
+				(field
+					(name "Reference") "R175")
+				(field
+					(name "Value") "26.1k")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0726K1L")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RT0603BRD0726K1L")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Review")
+			(part "R176")
+			(docs "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+			(fields
+				(field
+					(name "Reference") "R176")
+				(field
+					(name "Value") "200")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Vishay Dale")
+				(field
+					(name "MPN") "TNPW0603200RBEEA")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Review")
+			(part "R177")
+			(docs "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+			(fields
+				(field
+					(name "Reference") "R177")
+				(field
+					(name "Value") "200")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Vishay Dale")
+				(field
+					(name "MPN") "TNPW0603200RBEEA")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Review")
+			(part "R178")
+			(docs "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+			(fields
+				(field
+					(name "Reference") "R178")
+				(field
+					(name "Value") "1.87k")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Vishay Dale")
+				(field
+					(name "MPN") "TNPW06031K87BEEA")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Review")
+			(part "R179")
+			(docs "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+			(fields
+				(field
+					(name "Reference") "R179")
+				(field
+					(name "Value") "162k")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Vishay Dale")
+				(field
+					(name "MPN") "TNPW0603162KBEEA")
 			)
 			(pins
 				(pin
@@ -41623,6 +42765,108 @@
 		)
 		(libpart
 			(lib "Review")
+			(part "R180")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0720KL")
+			(fields
+				(field
+					(name "Reference") "R180")
+				(field
+					(name "Value") "20k")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0720KL")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RT0603BRD0720KL")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Review")
+			(part "R181")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD073K9L")
+			(fields
+				(field
+					(name "Reference") "R181")
+				(field
+					(name "Value") "3.9k")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD073K9L")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RT0603BRD073K9L")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Review")
+			(part "R182")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD073K9L")
+			(fields
+				(field
+					(name "Reference") "R182")
+				(field
+					(name "Value") "3.9k")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD073K9L")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "MPN") "RT0603BRD073K9L")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Review")
 			(part "R19")
 			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL")
 			(fields
@@ -41658,23 +42902,23 @@
 		(libpart
 			(lib "Review")
 			(part "R2")
-			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0753K6L")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0726K1L")
 			(fields
 				(field
 					(name "Reference") "R2")
 				(field
-					(name "Value") "53.6k")
+					(name "Value") "26.1k")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0753K6L")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0726K1L")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD0753K6L")
+					(name "MPN") "RT0603BRD0726K1L")
 			)
 			(pins
 				(pin
@@ -41896,23 +43140,23 @@
 		(libpart
 			(lib "Review")
 			(part "R26")
-			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/PA2512FKM7T0R007E")
+			(docs "https://www.vishay.com/docs/30122/wslp.pdf")
 			(fields
 				(field
 					(name "Reference") "R26")
 				(field
-					(name "Value") "7.0m")
+					(name "Value") "6.0m")
 				(field
 					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/PA2512FKM7T0R007E")
+					(name "Datasheet") "https://www.vishay.com/docs/30122/wslp.pdf")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "Manufacturer") "Vishay Dale")
 				(field
-					(name "MPN") "PA2512FKM7T0R007E")
+					(name "MPN") "WSLP25126L000FEA")
 			)
 			(pins
 				(pin
@@ -41930,7 +43174,7 @@
 		(libpart
 			(lib "Review")
 			(part "R27")
-			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/PA2512FKM7T0R007E")
+			(docs "https://www.vishay.com/docs/30122/wslp.pdf")
 			(fields
 				(field
 					(name "Reference") "R27")
@@ -41939,14 +43183,14 @@
 				(field
 					(name "Footprint") "Resistor_SMD:R_2512_6332Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/PA2512FKM7T0R007E")
+					(name "Datasheet") "https://www.vishay.com/docs/30122/wslp.pdf")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "Manufacturer") "Vishay Dale")
 				(field
-					(name "MPN") "PA2512FKM7T0R007E")
+					(name "MPN") "WSLP25127L000FEA")
 			)
 			(pins
 				(pin
@@ -42372,23 +43616,23 @@
 		(libpart
 			(lib "Review")
 			(part "R39")
-			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD079K76L")
 			(fields
 				(field
 					(name "Reference") "R39")
 				(field
-					(name "Value") "10k")
+					(name "Value") "9.76k")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD079K76L")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD0710KL")
+					(name "MPN") "RT0603BRD079K76L")
 			)
 			(pins
 				(pin
@@ -42610,23 +43854,23 @@
 		(libpart
 			(lib "Review")
 			(part "R45")
-			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0720KL")
 			(fields
 				(field
 					(name "Reference") "R45")
 				(field
-					(name "Value") "10k")
+					(name "Value") "20k")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0720KL")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD0710KL")
+					(name "MPN") "RT0603BRD0720KL")
 			)
 			(pins
 				(pin
@@ -42814,23 +44058,23 @@
 		(libpart
 			(lib "Review")
 			(part "R50")
-			(docs "https://www.vishay.com/docs/60124/patt.pdf")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 			(fields
 				(field
 					(name "Reference") "R50")
 				(field
-					(name "Value") "17.4")
+					(name "Value") "18")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/60124/patt.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "PATT0603E17R4BGTS")
+					(name "MPN") "RC0603FR-0718RL")
 			)
 			(pins
 				(pin
@@ -43018,7 +44262,7 @@
 		(libpart
 			(lib "Review")
 			(part "R56")
-			(docs "https://www.vishay.com/docs/60124/patt.pdf")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0714RL")
 			(fields
 				(field
 					(name "Reference") "R56")
@@ -43027,14 +44271,14 @@
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/60124/patt.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0714RL")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "PATT0603E14R0BGTS")
+					(name "MPN") "RT0603BRD0714RL")
 			)
 			(pins
 				(pin
@@ -43256,23 +44500,23 @@
 		(libpart
 			(lib "Review")
 			(part "R62")
-			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD079R09L")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710RL")
 			(fields
 				(field
 					(name "Reference") "R62")
 				(field
-					(name "Value") "9.09")
+					(name "Value") "10")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD079R09L")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710RL")
 				(field
 					(name "Description")
 				)
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "RT0603BRD079R09L")
+					(name "MPN") "RC0603FR-0710RL")
 			)
 			(pins
 				(pin
@@ -43460,23 +44704,23 @@
 		(libpart
 			(lib "Review")
 			(part "R68")
-			(docs "https://www.vishay.com/docs/60124/patt.pdf")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 			(fields
 				(field
 					(name "Reference") "R68")
 				(field
-					(name "Value") "17.4")
+					(name "Value") "18")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/60124/patt.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "PATT0603E17R4BGTS")
+					(name "MPN") "RC0603FR-0718RL")
 			)
 			(pins
 				(pin
@@ -43698,23 +44942,23 @@
 		(libpart
 			(lib "Review")
 			(part "R74")
-			(docs "https://www.vishay.com/docs/60124/patt.pdf")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 			(fields
 				(field
 					(name "Reference") "R74")
 				(field
-					(name "Value") "17.4")
+					(name "Value") "18")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/60124/patt.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "PATT0603E17R4BGTS")
+					(name "MPN") "RC0603FR-0718RL")
 			)
 			(pins
 				(pin
@@ -43902,23 +45146,23 @@
 		(libpart
 			(lib "Review")
 			(part "R8")
-			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD07127KL")
+			(docs "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
 			(fields
 				(field
 					(name "Reference") "R8")
 				(field
-					(name "Value") "127k")
+					(name "Value") "121k")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD07127KL")
+					(name "Datasheet") "https://www.vishay.com/docs/28758/tnpw_e3.pdf")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "Manufacturer") "Vishay Dale")
 				(field
-					(name "MPN") "RT0603BRD07127KL")
+					(name "MPN") "TNPW0603121KBEEA")
 			)
 			(pins
 				(pin
@@ -44582,23 +45826,23 @@
 		(libpart
 			(lib "Review")
 			(part "R98")
-			(docs "https://www.vishay.com/docs/60124/patt.pdf")
+			(docs "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 			(fields
 				(field
 					(name "Reference") "R98")
 				(field
-					(name "Value") "17.4")
+					(name "Value") "18")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/60124/patt.pdf")
+					(name "Datasheet") "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0718RL")
 				(field
 					(name "Description")
 				)
 				(field
-					(name "Manufacturer") "Vishay")
+					(name "Manufacturer") "Yageo")
 				(field
-					(name "MPN") "PATT0603E17R4BGTS")
+					(name "MPN") "RC0603FR-0718RL")
 			)
 			(pins
 				(pin
@@ -48991,7 +50235,7 @@
 				(field
 					(name "Reference") "U53")
 				(field
-					(name "Value") "LT6108HMS8-1#PBF")
+					(name "Value") "LT6108AHMS8-1#PBF")
 				(field
 					(name "Footprint") "Package_SO:MSOP-8_3x3mm_P0.65mm")
 				(field
@@ -49002,7 +50246,71 @@
 				(field
 					(name "Manufacturer") "Analog Devices")
 				(field
-					(name "MPN") "LT6108HMS8-1#PBF")
+					(name "MPN") "LT6108AHMS8-1#PBF")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "SENSELO")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "EN/RST")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "~{OUTC}")
+					(type "open_collector")
+				)
+				(pin
+					(num "4")
+					(name "V-")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "INC")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "OUTA")
+					(type "output")
+				)
+				(pin
+					(num "7")
+					(name "V+")
+					(type "power_in")
+				)
+				(pin
+					(num "8")
+					(name "SENSEHI")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "Review")
+			(part "U54")
+			(docs "https://www.analog.com/media/en/technical-documentation/data-sheets/610812fa.pdf")
+			(fields
+				(field
+					(name "Reference") "U54")
+				(field
+					(name "Value") "LT6108AHMS8-1#PBF")
+				(field
+					(name "Footprint") "Package_SO:MSOP-8_3x3mm_P0.65mm")
+				(field
+					(name "Datasheet") "https://www.analog.com/media/en/technical-documentation/data-sheets/610812fa.pdf")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "Manufacturer") "Analog Devices")
+				(field
+					(name "MPN") "LT6108AHMS8-1#PBF")
 			)
 			(pins
 				(pin
@@ -49545,56 +50853,6 @@
 		)
 		(net
 			(code "2")
-			(name "/01_Input_Protection/KELVIN_N")
-			(class "CONTROL")
-			(node
-				(ref "R1")
-				(pin "4")
-				(pinfunction "V-_4")
-				(pintype "passive")
-			)
-			(node
-				(ref "R173")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U2")
-				(pin "1")
-				(pinfunction "SENSE_1")
-				(pintype "input")
-			)
-		)
-		(net
-			(code "3")
-			(name "/01_Input_Protection/KELVIN_P")
-			(class "CONTROL")
-			(node
-				(ref "C2")
-				(pin "1")
-				(pinfunction "0_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R1")
-				(pin "3")
-				(pinfunction "V+_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "R172")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U2")
-				(pin "2")
-				(pinfunction "VIN_2")
-				(pintype "power_in")
-			)
-		)
-		(net
-			(code "4")
 			(name "/01_Input_Protection/OV_TRIP")
 			(class "CONTROL")
 			(node
@@ -49617,7 +50875,7 @@
 			)
 		)
 		(net
-			(code "5")
+			(code "3")
 			(name "/01_Input_Protection/PASS_D")
 			(class "BAT_20A,CONTROL")
 			(node
@@ -49634,7 +50892,7 @@
 			)
 		)
 		(net
-			(code "6")
+			(code "4")
 			(name "/01_Input_Protection/PUMP")
 			(class "CONTROL")
 			(node
@@ -49651,7 +50909,7 @@
 			)
 		)
 		(net
-			(code "7")
+			(code "5")
 			(name "/01_Input_Protection/PWR_SET")
 			(class "CONTROL")
 			(node
@@ -49668,7 +50926,7 @@
 			)
 		)
 		(net
-			(code "8")
+			(code "6")
 			(name "/01_Input_Protection/REV_GATE")
 			(class "CONTROL")
 			(node
@@ -49685,7 +50943,7 @@
 			)
 		)
 		(net
-			(code "9")
+			(code "7")
 			(name "/01_Input_Protection/TMR")
 			(class "CONTROL")
 			(node
@@ -49702,36 +50960,7 @@
 			)
 		)
 		(net
-			(code "10")
-			(name "/01_Input_Protection/UV")
-			(class "CONTROL")
-			(node
-				(ref "R2")
-				(pin "2")
-				(pinfunction "1_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R3")
-				(pin "1")
-				(pinfunction "0_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U2")
-				(pin "3")
-				(pinfunction "UVLO_3")
-				(pintype "input")
-			)
-			(node
-				(ref "U53")
-				(pin "3")
-				(pinfunction "~{OUTC}_3")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "11")
+			(code "8")
 			(name "/02_19V_Jetson/FB_TOP")
 			(class "CONTROL")
 			(node
@@ -49748,7 +50977,7 @@
 			)
 		)
 		(net
-			(code "12")
+			(code "9")
 			(name "/02_19V_Jetson/JET_BS1")
 			(class "CONTROL")
 			(node
@@ -49771,7 +51000,7 @@
 			)
 		)
 		(net
-			(code "13")
+			(code "10")
 			(name "/02_19V_Jetson/JET_BS2")
 			(class "CONTROL")
 			(node
@@ -49794,7 +51023,7 @@
 			)
 		)
 		(net
-			(code "14")
+			(code "11")
 			(name "/02_19V_Jetson/JET_COMP")
 			(class "CONTROL")
 			(node
@@ -49817,7 +51046,7 @@
 			)
 		)
 		(net
-			(code "15")
+			(code "12")
 			(name "/02_19V_Jetson/JET_CS")
 			(class "CONTROL")
 			(node
@@ -49870,7 +51099,7 @@
 			)
 		)
 		(net
-			(code "16")
+			(code "13")
 			(name "/02_19V_Jetson/JET_FB")
 			(class "CONTROL")
 			(node
@@ -49893,7 +51122,7 @@
 			)
 		)
 		(net
-			(code "17")
+			(code "14")
 			(name "/02_19V_Jetson/JET_GH1")
 			(class "CONTROL")
 			(node
@@ -49910,7 +51139,7 @@
 			)
 		)
 		(net
-			(code "18")
+			(code "15")
 			(name "/02_19V_Jetson/JET_GH2")
 			(class "CONTROL")
 			(node
@@ -49927,7 +51156,7 @@
 			)
 		)
 		(net
-			(code "19")
+			(code "16")
 			(name "/02_19V_Jetson/JET_GL1")
 			(class "CONTROL")
 			(node
@@ -49944,7 +51173,7 @@
 			)
 		)
 		(net
-			(code "20")
+			(code "17")
 			(name "/02_19V_Jetson/JET_GL2")
 			(class "CONTROL")
 			(node
@@ -49961,7 +51190,7 @@
 			)
 		)
 		(net
-			(code "21")
+			(code "18")
 			(name "/02_19V_Jetson/JET_MODE")
 			(class "CONTROL")
 			(node
@@ -49978,7 +51207,7 @@
 			)
 		)
 		(net
-			(code "22")
+			(code "19")
 			(name "/02_19V_Jetson/JET_RT")
 			(class "CONTROL")
 			(node
@@ -49995,7 +51224,7 @@
 			)
 		)
 		(net
-			(code "23")
+			(code "20")
 			(name "/02_19V_Jetson/JET_SLOPE")
 			(class "CONTROL")
 			(node
@@ -50012,7 +51241,7 @@
 			)
 		)
 		(net
-			(code "24")
+			(code "21")
 			(name "/02_19V_Jetson/JET_SS")
 			(class "CONTROL")
 			(node
@@ -50029,7 +51258,7 @@
 			)
 		)
 		(net
-			(code "25")
+			(code "22")
 			(name "/02_19V_Jetson/JET_SW1")
 			(class "CONTROL")
 			(node
@@ -50076,7 +51305,7 @@
 			)
 		)
 		(net
-			(code "26")
+			(code "23")
 			(name "/02_19V_Jetson/JET_SW2")
 			(class "CONTROL")
 			(node
@@ -50123,7 +51352,7 @@
 			)
 		)
 		(net
-			(code "27")
+			(code "24")
 			(name "/02_19V_Jetson/JET_ZERO")
 			(class "CONTROL")
 			(node
@@ -50140,7 +51369,7 @@
 			)
 		)
 		(net
-			(code "28")
+			(code "25")
 			(name "/03_18V_Motors/MOT_BS1")
 			(class "CONTROL")
 			(node
@@ -50163,7 +51392,7 @@
 			)
 		)
 		(net
-			(code "29")
+			(code "26")
 			(name "/03_18V_Motors/MOT_BS2")
 			(class "CONTROL")
 			(node
@@ -50186,7 +51415,7 @@
 			)
 		)
 		(net
-			(code "30")
+			(code "27")
 			(name "/03_18V_Motors/MOT_COMP")
 			(class "CONTROL")
 			(node
@@ -50209,7 +51438,7 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "28")
 			(name "/03_18V_Motors/MOT_CS")
 			(class "MOTOR_TRUNK_12A,CONTROL")
 			(node
@@ -50262,7 +51491,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "29")
 			(name "/03_18V_Motors/MOT_FB")
 			(class "CONTROL")
 			(node
@@ -50285,7 +51514,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "30")
 			(name "/03_18V_Motors/MOT_GH1")
 			(class "CONTROL")
 			(node
@@ -50302,7 +51531,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "31")
 			(name "/03_18V_Motors/MOT_GH2")
 			(class "CONTROL")
 			(node
@@ -50319,7 +51548,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "32")
 			(name "/03_18V_Motors/MOT_GL1")
 			(class "CONTROL")
 			(node
@@ -50336,7 +51565,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "33")
 			(name "/03_18V_Motors/MOT_GL2")
 			(class "CONTROL")
 			(node
@@ -50353,7 +51582,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "34")
 			(name "/03_18V_Motors/MOT_MODE")
 			(class "CONTROL")
 			(node
@@ -50370,7 +51599,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "35")
 			(name "/03_18V_Motors/MOT_RT")
 			(class "CONTROL")
 			(node
@@ -50387,7 +51616,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "36")
 			(name "/03_18V_Motors/MOT_SLOPE")
 			(class "CONTROL")
 			(node
@@ -50404,7 +51633,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "37")
 			(name "/03_18V_Motors/MOT_SS")
 			(class "CONTROL")
 			(node
@@ -50421,7 +51650,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "38")
 			(name "/03_18V_Motors/MOT_SW1")
 			(class "CONTROL")
 			(node
@@ -50468,7 +51697,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "39")
 			(name "/03_18V_Motors/MOT_SW2")
 			(class "CONTROL")
 			(node
@@ -50515,7 +51744,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "40")
 			(name "/03_18V_Motors/MOT_ZERO")
 			(class "CONTROL")
 			(node
@@ -50532,7 +51761,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "41")
 			(name "/04_9V_And_5V_Logic/L_BOOT")
 			(class "CONTROL")
 			(node
@@ -50549,7 +51778,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "42")
 			(name "/04_9V_And_5V_Logic/L_FB")
 			(class "CONTROL")
 			(node
@@ -50572,7 +51801,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "43")
 			(name "/04_9V_And_5V_Logic/L_SW")
 			(class "CONTROL")
 			(node
@@ -50619,7 +51848,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "44")
 			(name "/04_9V_And_5V_Logic/L_VCC")
 			(class "CONTROL")
 			(node
@@ -50636,7 +51865,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "45")
 			(name "/04_9V_And_5V_Logic/S_BOOT")
 			(class "CONTROL")
 			(node
@@ -50653,7 +51882,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "46")
 			(name "/04_9V_And_5V_Logic/S_FB")
 			(class "CONTROL")
 			(node
@@ -50676,7 +51905,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "47")
 			(name "/04_9V_And_5V_Logic/S_SW")
 			(class "CONTROL")
 			(node
@@ -50723,7 +51952,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "48")
 			(name "/04_9V_And_5V_Logic/S_VCC")
 			(class "CONTROL")
 			(node
@@ -50740,7 +51969,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "49")
 			(name "/05_5V_NeoPixel_And_Battery_Monitor/ADC_CLAMP")
 			(class "ADC_SIGNAL,CONTROL")
 			(node
@@ -50775,7 +52004,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "50")
 			(name "/05_5V_NeoPixel_And_Battery_Monitor/K1_LED")
 			(class "CONTROL")
 			(node
@@ -50792,7 +52021,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "51")
 			(name "/05_5V_NeoPixel_And_Battery_Monitor/MID")
 			(class "CONTROL")
 			(node
@@ -50809,7 +52038,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "52")
 			(name "/05_5V_NeoPixel_And_Battery_Monitor/N_BOOT")
 			(class "CONTROL")
 			(node
@@ -50826,7 +52055,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "53")
 			(name "/05_5V_NeoPixel_And_Battery_Monitor/N_FB")
 			(class "CONTROL")
 			(node
@@ -50849,7 +52078,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "54")
 			(name "/05_5V_NeoPixel_And_Battery_Monitor/N_SW")
 			(class "CONTROL")
 			(node
@@ -50896,7 +52125,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "55")
 			(name "/05_5V_NeoPixel_And_Battery_Monitor/N_VCC")
 			(class "CONTROL")
 			(node
@@ -50913,7 +52142,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "56")
 			(name "/06_Sensitive/JET_AUX")
 			(class "CONTROL")
 			(node
@@ -50930,7 +52159,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "57")
 			(name "/06_Sensitive/JET_EN")
 			(class "CONTROL")
 			(node
@@ -50953,7 +52182,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "58")
 			(name "/06_Sensitive/JET_FLT")
 			(class "CONTROL")
 			(node
@@ -50970,7 +52199,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "59")
 			(name "/06_Sensitive/JET_ILM")
 			(class "CONTROL")
 			(node
@@ -50987,7 +52216,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "60")
 			(name "/06_Sensitive/JET_OV")
 			(class "CONTROL")
 			(node
@@ -51010,7 +52239,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "61")
 			(name "/06_Sensitive/JET_SLEW")
 			(class "CONTROL")
 			(node
@@ -51027,7 +52256,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "62")
 			(name "/06_Sensitive/JET_TMR")
 			(class "CONTROL")
 			(node
@@ -51044,7 +52273,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "63")
 			(name "/06_Sensitive/JET_TRIM")
 			(class "CONTROL")
 			(node
@@ -51061,7 +52290,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "64")
 			(name "/06_Sensitive/LED_AUX")
 			(class "CONTROL")
 			(node
@@ -51078,7 +52307,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "65")
 			(name "/06_Sensitive/LED_EN")
 			(class "CONTROL")
 			(node
@@ -51107,7 +52336,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "66")
 			(name "/06_Sensitive/LED_FLT")
 			(class "CONTROL")
 			(node
@@ -51124,7 +52353,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "67")
 			(name "/06_Sensitive/LED_ILM")
 			(class "CONTROL")
 			(node
@@ -51141,7 +52370,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "68")
 			(name "/06_Sensitive/LED_OV")
 			(class "CONTROL")
 			(node
@@ -51164,7 +52393,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "69")
 			(name "/06_Sensitive/LED_SLEW")
 			(class "CONTROL")
 			(node
@@ -51181,7 +52410,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "70")
 			(name "/06_Sensitive/LED_TMR")
 			(class "CONTROL")
 			(node
@@ -51198,7 +52427,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "71")
 			(name "/06_Sensitive/LED_TRIM")
 			(class "CONTROL")
 			(node
@@ -51215,7 +52444,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "72")
 			(name "/06_Sensitive/MCU_AUX")
 			(class "CONTROL")
 			(node
@@ -51232,7 +52461,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "73")
 			(name "/06_Sensitive/MCU_EN")
 			(class "CONTROL")
 			(node
@@ -51261,7 +52490,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "74")
 			(name "/06_Sensitive/MCU_FLT")
 			(class "CONTROL")
 			(node
@@ -51278,7 +52507,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "75")
 			(name "/06_Sensitive/MCU_ILM")
 			(class "CONTROL")
 			(node
@@ -51295,7 +52524,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "76")
 			(name "/06_Sensitive/MCU_OV")
 			(class "CONTROL")
 			(node
@@ -51318,7 +52547,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "77")
 			(name "/06_Sensitive/MCU_SLEW")
 			(class "CONTROL")
 			(node
@@ -51335,7 +52564,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "78")
 			(name "/06_Sensitive/MCU_TMR")
 			(class "CONTROL")
 			(node
@@ -51352,7 +52581,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "79")
 			(name "/06_Sensitive/MCU_TRIM")
 			(class "CONTROL")
 			(node
@@ -51369,7 +52598,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "80")
 			(name "/07_Drives/M1_AUX")
 			(class "CONTROL")
 			(node
@@ -51386,7 +52615,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "81")
 			(name "/07_Drives/M1_EN")
 			(class "CONTROL")
 			(node
@@ -51409,7 +52638,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "82")
 			(name "/07_Drives/M1_FLT")
 			(class "CONTROL")
 			(node
@@ -51426,7 +52655,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "83")
 			(name "/07_Drives/M1_ILM")
 			(class "CONTROL")
 			(node
@@ -51443,7 +52672,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "84")
 			(name "/07_Drives/M1_OV")
 			(class "CONTROL")
 			(node
@@ -51466,7 +52695,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "85")
 			(name "/07_Drives/M1_SLEW")
 			(class "CONTROL")
 			(node
@@ -51483,7 +52712,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "86")
 			(name "/07_Drives/M1_TMR")
 			(class "CONTROL")
 			(node
@@ -51500,7 +52729,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "87")
 			(name "/07_Drives/M1_TRIM")
 			(class "CONTROL")
 			(node
@@ -51517,7 +52746,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "88")
 			(name "/07_Drives/M2_AUX")
 			(class "CONTROL")
 			(node
@@ -51534,7 +52763,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "89")
 			(name "/07_Drives/M2_EN")
 			(class "CONTROL")
 			(node
@@ -51557,7 +52786,7 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "90")
 			(name "/07_Drives/M2_FLT")
 			(class "CONTROL")
 			(node
@@ -51574,7 +52803,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "91")
 			(name "/07_Drives/M2_ILM")
 			(class "CONTROL")
 			(node
@@ -51591,7 +52820,7 @@
 			)
 		)
 		(net
-			(code "95")
+			(code "92")
 			(name "/07_Drives/M2_OV")
 			(class "CONTROL")
 			(node
@@ -51614,7 +52843,7 @@
 			)
 		)
 		(net
-			(code "96")
+			(code "93")
 			(name "/07_Drives/M2_SLEW")
 			(class "CONTROL")
 			(node
@@ -51631,7 +52860,7 @@
 			)
 		)
 		(net
-			(code "97")
+			(code "94")
 			(name "/07_Drives/M2_TMR")
 			(class "CONTROL")
 			(node
@@ -51648,7 +52877,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "95")
 			(name "/07_Drives/M2_TRIM")
 			(class "CONTROL")
 			(node
@@ -51665,7 +52894,7 @@
 			)
 		)
 		(net
-			(code "99")
+			(code "96")
 			(name "/08_Drives/M3_AUX")
 			(class "CONTROL")
 			(node
@@ -51682,7 +52911,7 @@
 			)
 		)
 		(net
-			(code "100")
+			(code "97")
 			(name "/08_Drives/M3_EN")
 			(class "CONTROL")
 			(node
@@ -51705,7 +52934,7 @@
 			)
 		)
 		(net
-			(code "101")
+			(code "98")
 			(name "/08_Drives/M3_FLT")
 			(class "CONTROL")
 			(node
@@ -51722,7 +52951,7 @@
 			)
 		)
 		(net
-			(code "102")
+			(code "99")
 			(name "/08_Drives/M3_ILM")
 			(class "CONTROL")
 			(node
@@ -51739,7 +52968,7 @@
 			)
 		)
 		(net
-			(code "103")
+			(code "100")
 			(name "/08_Drives/M3_OV")
 			(class "CONTROL")
 			(node
@@ -51762,7 +52991,7 @@
 			)
 		)
 		(net
-			(code "104")
+			(code "101")
 			(name "/08_Drives/M3_SLEW")
 			(class "CONTROL")
 			(node
@@ -51779,7 +53008,7 @@
 			)
 		)
 		(net
-			(code "105")
+			(code "102")
 			(name "/08_Drives/M3_TMR")
 			(class "CONTROL")
 			(node
@@ -51796,7 +53025,7 @@
 			)
 		)
 		(net
-			(code "106")
+			(code "103")
 			(name "/08_Drives/M3_TRIM")
 			(class "CONTROL")
 			(node
@@ -51813,7 +53042,7 @@
 			)
 		)
 		(net
-			(code "107")
+			(code "104")
 			(name "/08_Drives/M4_AUX")
 			(class "CONTROL")
 			(node
@@ -51830,7 +53059,7 @@
 			)
 		)
 		(net
-			(code "108")
+			(code "105")
 			(name "/08_Drives/M4_EN")
 			(class "CONTROL")
 			(node
@@ -51853,7 +53082,7 @@
 			)
 		)
 		(net
-			(code "109")
+			(code "106")
 			(name "/08_Drives/M4_FLT")
 			(class "CONTROL")
 			(node
@@ -51870,7 +53099,7 @@
 			)
 		)
 		(net
-			(code "110")
+			(code "107")
 			(name "/08_Drives/M4_ILM")
 			(class "CONTROL")
 			(node
@@ -51887,7 +53116,7 @@
 			)
 		)
 		(net
-			(code "111")
+			(code "108")
 			(name "/08_Drives/M4_OV")
 			(class "CONTROL")
 			(node
@@ -51910,7 +53139,7 @@
 			)
 		)
 		(net
-			(code "112")
+			(code "109")
 			(name "/08_Drives/M4_SLEW")
 			(class "CONTROL")
 			(node
@@ -51927,7 +53156,7 @@
 			)
 		)
 		(net
-			(code "113")
+			(code "110")
 			(name "/08_Drives/M4_TMR")
 			(class "CONTROL")
 			(node
@@ -51944,7 +53173,7 @@
 			)
 		)
 		(net
-			(code "114")
+			(code "111")
 			(name "/08_Drives/M4_TRIM")
 			(class "CONTROL")
 			(node
@@ -51961,7 +53190,7 @@
 			)
 		)
 		(net
-			(code "115")
+			(code "112")
 			(name "/09_Logic/L1_AUX")
 			(class "CONTROL")
 			(node
@@ -51978,7 +53207,7 @@
 			)
 		)
 		(net
-			(code "116")
+			(code "113")
 			(name "/09_Logic/L1_EN")
 			(class "CONTROL")
 			(node
@@ -52007,7 +53236,7 @@
 			)
 		)
 		(net
-			(code "117")
+			(code "114")
 			(name "/09_Logic/L1_FLT")
 			(class "CONTROL")
 			(node
@@ -52024,7 +53253,7 @@
 			)
 		)
 		(net
-			(code "118")
+			(code "115")
 			(name "/09_Logic/L1_ILM")
 			(class "CONTROL")
 			(node
@@ -52041,7 +53270,7 @@
 			)
 		)
 		(net
-			(code "119")
+			(code "116")
 			(name "/09_Logic/L1_OV")
 			(class "CONTROL")
 			(node
@@ -52064,7 +53293,7 @@
 			)
 		)
 		(net
-			(code "120")
+			(code "117")
 			(name "/09_Logic/L1_SLEW")
 			(class "CONTROL")
 			(node
@@ -52081,7 +53310,7 @@
 			)
 		)
 		(net
-			(code "121")
+			(code "118")
 			(name "/09_Logic/L1_TMR")
 			(class "CONTROL")
 			(node
@@ -52098,7 +53327,7 @@
 			)
 		)
 		(net
-			(code "122")
+			(code "119")
 			(name "/09_Logic/L1_TRIM")
 			(class "CONTROL")
 			(node
@@ -52115,7 +53344,7 @@
 			)
 		)
 		(net
-			(code "123")
+			(code "120")
 			(name "/09_Logic/L2_AUX")
 			(class "CONTROL")
 			(node
@@ -52132,7 +53361,7 @@
 			)
 		)
 		(net
-			(code "124")
+			(code "121")
 			(name "/09_Logic/L2_EN")
 			(class "CONTROL")
 			(node
@@ -52161,7 +53390,7 @@
 			)
 		)
 		(net
-			(code "125")
+			(code "122")
 			(name "/09_Logic/L2_FLT")
 			(class "CONTROL")
 			(node
@@ -52178,7 +53407,7 @@
 			)
 		)
 		(net
-			(code "126")
+			(code "123")
 			(name "/09_Logic/L2_ILM")
 			(class "CONTROL")
 			(node
@@ -52195,7 +53424,7 @@
 			)
 		)
 		(net
-			(code "127")
+			(code "124")
 			(name "/09_Logic/L2_OV")
 			(class "CONTROL")
 			(node
@@ -52218,7 +53447,7 @@
 			)
 		)
 		(net
-			(code "128")
+			(code "125")
 			(name "/09_Logic/L2_SLEW")
 			(class "CONTROL")
 			(node
@@ -52235,7 +53464,7 @@
 			)
 		)
 		(net
-			(code "129")
+			(code "126")
 			(name "/09_Logic/L2_TMR")
 			(class "CONTROL")
 			(node
@@ -52252,7 +53481,7 @@
 			)
 		)
 		(net
-			(code "130")
+			(code "127")
 			(name "/09_Logic/L2_TRIM")
 			(class "CONTROL")
 			(node
@@ -52269,7 +53498,7 @@
 			)
 		)
 		(net
-			(code "131")
+			(code "128")
 			(name "/09_Logic/L3_AUX")
 			(class "CONTROL")
 			(node
@@ -52286,7 +53515,7 @@
 			)
 		)
 		(net
-			(code "132")
+			(code "129")
 			(name "/09_Logic/L3_EN")
 			(class "CONTROL")
 			(node
@@ -52315,7 +53544,7 @@
 			)
 		)
 		(net
-			(code "133")
+			(code "130")
 			(name "/09_Logic/L3_FLT")
 			(class "CONTROL")
 			(node
@@ -52332,7 +53561,7 @@
 			)
 		)
 		(net
-			(code "134")
+			(code "131")
 			(name "/09_Logic/L3_ILM")
 			(class "CONTROL")
 			(node
@@ -52349,7 +53578,7 @@
 			)
 		)
 		(net
-			(code "135")
+			(code "132")
 			(name "/09_Logic/L3_OV")
 			(class "CONTROL")
 			(node
@@ -52372,7 +53601,7 @@
 			)
 		)
 		(net
-			(code "136")
+			(code "133")
 			(name "/09_Logic/L3_SLEW")
 			(class "CONTROL")
 			(node
@@ -52389,7 +53618,7 @@
 			)
 		)
 		(net
-			(code "137")
+			(code "134")
 			(name "/09_Logic/L3_TMR")
 			(class "CONTROL")
 			(node
@@ -52406,7 +53635,7 @@
 			)
 		)
 		(net
-			(code "138")
+			(code "135")
 			(name "/09_Logic/L3_TRIM")
 			(class "CONTROL")
 			(node
@@ -52423,7 +53652,7 @@
 			)
 		)
 		(net
-			(code "139")
+			(code "136")
 			(name "/10_Logic/L4_AUX")
 			(class "CONTROL")
 			(node
@@ -52440,7 +53669,7 @@
 			)
 		)
 		(net
-			(code "140")
+			(code "137")
 			(name "/10_Logic/L4_EN")
 			(class "CONTROL")
 			(node
@@ -52469,7 +53698,7 @@
 			)
 		)
 		(net
-			(code "141")
+			(code "138")
 			(name "/10_Logic/L4_FLT")
 			(class "CONTROL")
 			(node
@@ -52486,7 +53715,7 @@
 			)
 		)
 		(net
-			(code "142")
+			(code "139")
 			(name "/10_Logic/L4_ILM")
 			(class "CONTROL")
 			(node
@@ -52503,7 +53732,7 @@
 			)
 		)
 		(net
-			(code "143")
+			(code "140")
 			(name "/10_Logic/L4_OV")
 			(class "CONTROL")
 			(node
@@ -52526,7 +53755,7 @@
 			)
 		)
 		(net
-			(code "144")
+			(code "141")
 			(name "/10_Logic/L4_SLEW")
 			(class "CONTROL")
 			(node
@@ -52543,7 +53772,7 @@
 			)
 		)
 		(net
-			(code "145")
+			(code "142")
 			(name "/10_Logic/L4_TMR")
 			(class "CONTROL")
 			(node
@@ -52560,7 +53789,7 @@
 			)
 		)
 		(net
-			(code "146")
+			(code "143")
 			(name "/10_Logic/L4_TRIM")
 			(class "CONTROL")
 			(node
@@ -52577,7 +53806,7 @@
 			)
 		)
 		(net
-			(code "147")
+			(code "144")
 			(name "/10_Logic/L5_AUX")
 			(class "CONTROL")
 			(node
@@ -52594,7 +53823,7 @@
 			)
 		)
 		(net
-			(code "148")
+			(code "145")
 			(name "/10_Logic/L5_EN")
 			(class "CONTROL")
 			(node
@@ -52623,7 +53852,7 @@
 			)
 		)
 		(net
-			(code "149")
+			(code "146")
 			(name "/10_Logic/L5_FLT")
 			(class "CONTROL")
 			(node
@@ -52640,7 +53869,7 @@
 			)
 		)
 		(net
-			(code "150")
+			(code "147")
 			(name "/10_Logic/L5_ILM")
 			(class "CONTROL")
 			(node
@@ -52657,7 +53886,7 @@
 			)
 		)
 		(net
-			(code "151")
+			(code "148")
 			(name "/10_Logic/L5_OV")
 			(class "CONTROL")
 			(node
@@ -52680,7 +53909,7 @@
 			)
 		)
 		(net
-			(code "152")
+			(code "149")
 			(name "/10_Logic/L5_SLEW")
 			(class "CONTROL")
 			(node
@@ -52697,7 +53926,7 @@
 			)
 		)
 		(net
-			(code "153")
+			(code "150")
 			(name "/10_Logic/L5_TMR")
 			(class "CONTROL")
 			(node
@@ -52714,7 +53943,7 @@
 			)
 		)
 		(net
-			(code "154")
+			(code "151")
 			(name "/10_Logic/L5_TRIM")
 			(class "CONTROL")
 			(node
@@ -52731,7 +53960,7 @@
 			)
 		)
 		(net
-			(code "155")
+			(code "152")
 			(name "/10_Logic/US_AUX")
 			(class "CONTROL")
 			(node
@@ -52748,7 +53977,7 @@
 			)
 		)
 		(net
-			(code "156")
+			(code "153")
 			(name "/10_Logic/US_EN")
 			(class "CONTROL")
 			(node
@@ -52777,7 +54006,7 @@
 			)
 		)
 		(net
-			(code "157")
+			(code "154")
 			(name "/10_Logic/US_FLT")
 			(class "CONTROL")
 			(node
@@ -52794,7 +54023,7 @@
 			)
 		)
 		(net
-			(code "158")
+			(code "155")
 			(name "/10_Logic/US_ILM")
 			(class "CONTROL")
 			(node
@@ -52811,7 +54040,7 @@
 			)
 		)
 		(net
-			(code "159")
+			(code "156")
 			(name "/10_Logic/US_OV")
 			(class "CONTROL")
 			(node
@@ -52834,7 +54063,7 @@
 			)
 		)
 		(net
-			(code "160")
+			(code "157")
 			(name "/10_Logic/US_SLEW")
 			(class "CONTROL")
 			(node
@@ -52851,7 +54080,7 @@
 			)
 		)
 		(net
-			(code "161")
+			(code "158")
 			(name "/10_Logic/US_TMR")
 			(class "CONTROL")
 			(node
@@ -52868,7 +54097,7 @@
 			)
 		)
 		(net
-			(code "162")
+			(code "159")
 			(name "/10_Logic/US_TRIM")
 			(class "CONTROL")
 			(node
@@ -52885,7 +54114,7 @@
 			)
 		)
 		(net
-			(code "163")
+			(code "160")
 			(name "/11_Sequencing/ADC_VALID")
 			(class "ADC_SIGNAL,CONTROL")
 			(node
@@ -52908,7 +54137,7 @@
 			)
 		)
 		(net
-			(code "164")
+			(code "161")
 			(name "/11_Sequencing/M_HOLD")
 			(class "CONTROL")
 			(node
@@ -52925,7 +54154,7 @@
 			)
 		)
 		(net
-			(code "165")
+			(code "162")
 			(name "/11_Sequencing/SPARE_BIAS")
 			(class "CONTROL")
 			(node
@@ -52972,7 +54201,7 @@
 			)
 		)
 		(net
-			(code "166")
+			(code "163")
 			(name "/12_Braking/BR1_DRIVE")
 			(class "CONTROL")
 			(node
@@ -52995,7 +54224,7 @@
 			)
 		)
 		(net
-			(code "167")
+			(code "164")
 			(name "/12_Braking/BR1_G")
 			(class "CONTROL")
 			(node
@@ -53018,7 +54247,7 @@
 			)
 		)
 		(net
-			(code "168")
+			(code "165")
 			(name "/12_Braking/BR1_REF")
 			(class "CONTROL")
 			(node
@@ -53041,7 +54270,7 @@
 			)
 		)
 		(net
-			(code "169")
+			(code "166")
 			(name "/12_Braking/BR1_SENSE")
 			(class "CONTROL")
 			(node
@@ -53070,7 +54299,7 @@
 			)
 		)
 		(net
-			(code "170")
+			(code "167")
 			(name "/12_Braking/BR1_SW")
 			(class "MOTOR_BRANCH_3A,CONTROL")
 			(node
@@ -53093,7 +54322,7 @@
 			)
 		)
 		(net
-			(code "171")
+			(code "168")
 			(name "/12_Braking/BR2_DRIVE")
 			(class "CONTROL")
 			(node
@@ -53116,7 +54345,7 @@
 			)
 		)
 		(net
-			(code "172")
+			(code "169")
 			(name "/12_Braking/BR2_G")
 			(class "CONTROL")
 			(node
@@ -53139,7 +54368,7 @@
 			)
 		)
 		(net
-			(code "173")
+			(code "170")
 			(name "/12_Braking/BR2_REF")
 			(class "CONTROL")
 			(node
@@ -53162,7 +54391,7 @@
 			)
 		)
 		(net
-			(code "174")
+			(code "171")
 			(name "/12_Braking/BR2_SENSE")
 			(class "CONTROL")
 			(node
@@ -53191,7 +54420,7 @@
 			)
 		)
 		(net
-			(code "175")
+			(code "172")
 			(name "/12_Braking/BR2_SW")
 			(class "MOTOR_BRANCH_3A,CONTROL")
 			(node
@@ -53214,7 +54443,7 @@
 			)
 		)
 		(net
-			(code "176")
+			(code "173")
 			(name "/13_Braking/BR3_DRIVE")
 			(class "CONTROL")
 			(node
@@ -53237,7 +54466,7 @@
 			)
 		)
 		(net
-			(code "177")
+			(code "174")
 			(name "/13_Braking/BR3_G")
 			(class "CONTROL")
 			(node
@@ -53260,7 +54489,7 @@
 			)
 		)
 		(net
-			(code "178")
+			(code "175")
 			(name "/13_Braking/BR3_REF")
 			(class "CONTROL")
 			(node
@@ -53283,7 +54512,7 @@
 			)
 		)
 		(net
-			(code "179")
+			(code "176")
 			(name "/13_Braking/BR3_SENSE")
 			(class "CONTROL")
 			(node
@@ -53312,7 +54541,7 @@
 			)
 		)
 		(net
-			(code "180")
+			(code "177")
 			(name "/13_Braking/BR3_SW")
 			(class "MOTOR_BRANCH_3A,CONTROL")
 			(node
@@ -53335,7 +54564,7 @@
 			)
 		)
 		(net
-			(code "181")
+			(code "178")
 			(name "/13_Braking/BR4_DRIVE")
 			(class "CONTROL")
 			(node
@@ -53358,7 +54587,7 @@
 			)
 		)
 		(net
-			(code "182")
+			(code "179")
 			(name "/13_Braking/BR4_G")
 			(class "CONTROL")
 			(node
@@ -53381,7 +54610,7 @@
 			)
 		)
 		(net
-			(code "183")
+			(code "180")
 			(name "/13_Braking/BR4_REF")
 			(class "CONTROL")
 			(node
@@ -53404,7 +54633,7 @@
 			)
 		)
 		(net
-			(code "184")
+			(code "181")
 			(name "/13_Braking/BR4_SENSE")
 			(class "CONTROL")
 			(node
@@ -53433,7 +54662,7 @@
 			)
 		)
 		(net
-			(code "185")
+			(code "182")
 			(name "/13_Braking/BR4_SW")
 			(class "MOTOR_BRANCH_3A,CONTROL")
 			(node
@@ -53456,7 +54685,24 @@
 			)
 		)
 		(net
-			(code "186")
+			(code "183")
+			(name "/14_Safety/PERMIT_LINK")
+			(class "CONTROL")
+			(node
+				(ref "J20")
+				(pin "2")
+				(pinfunction "AIR_RETURN_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J20")
+				(pin "3")
+				(pinfunction "TEMP_SEND_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "184")
 			(name "ADC_IN")
 			(class "ADC_SIGNAL,CONTROL")
 			(node
@@ -53473,7 +54719,7 @@
 			)
 		)
 		(net
-			(code "187")
+			(code "185")
 			(name "ADC_SW")
 			(class "ADC_SIGNAL,CONTROL")
 			(node
@@ -53490,7 +54736,7 @@
 			)
 		)
 		(net
-			(code "188")
+			(code "186")
 			(name "BAT_ADC")
 			(class "ADC_SIGNAL,CONTROL")
 			(node
@@ -53506,6 +54752,11 @@
 				(pintype "bidirectional")
 			)
 			(node
+				(ref "R180")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "R45")
 				(pin "1")
 				(pinfunction "0_1")
@@ -53519,7 +54770,7 @@
 			)
 		)
 		(net
-			(code "189")
+			(code "187")
 			(name "BAT_FUSED")
 			(class "BAT_20A,CONTROL")
 			(node
@@ -53566,7 +54817,7 @@
 			)
 		)
 		(net
-			(code "190")
+			(code "188")
 			(name "BAT_IN")
 			(class "BAT_20A,CONTROL")
 			(node
@@ -53601,11 +54852,16 @@
 			)
 		)
 		(net
-			(code "191")
+			(code "189")
 			(name "BAT_REV")
 			(class "BAT_20A,CONTROL")
 			(node
 				(ref "C166")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C167")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -53669,9 +54925,21 @@
 				(pinfunction "V+_7")
 				(pintype "power_in")
 			)
+			(node
+				(ref "U54")
+				(pin "2")
+				(pinfunction "EN/RST_2")
+				(pintype "input")
+			)
+			(node
+				(ref "U54")
+				(pin "7")
+				(pinfunction "V+_7")
+				(pintype "power_in")
+			)
 		)
 		(net
-			(code "192")
+			(code "190")
 			(name "BR1_12V")
 			(class "CONTROL")
 			(node
@@ -53712,7 +54980,7 @@
 			)
 		)
 		(net
-			(code "193")
+			(code "191")
 			(name "BR2_12V")
 			(class "CONTROL")
 			(node
@@ -53753,7 +55021,7 @@
 			)
 		)
 		(net
-			(code "194")
+			(code "192")
 			(name "BR3_12V")
 			(class "CONTROL")
 			(node
@@ -53794,7 +55062,7 @@
 			)
 		)
 		(net
-			(code "195")
+			(code "193")
 			(name "BR4_12V")
 			(class "CONTROL")
 			(node
@@ -53835,7 +55103,7 @@
 			)
 		)
 		(net
-			(code "196")
+			(code "194")
 			(name "BTS_LOGIC_1")
 			(class "LOGIC_0P5A,CONTROL")
 			(node
@@ -53864,7 +55132,7 @@
 			)
 		)
 		(net
-			(code "197")
+			(code "195")
 			(name "BTS_LOGIC_2")
 			(class "LOGIC_0P5A,CONTROL")
 			(node
@@ -53893,7 +55161,7 @@
 			)
 		)
 		(net
-			(code "198")
+			(code "196")
 			(name "BTS_LOGIC_3")
 			(class "LOGIC_0P5A,CONTROL")
 			(node
@@ -53922,7 +55190,7 @@
 			)
 		)
 		(net
-			(code "199")
+			(code "197")
 			(name "BTS_LOGIC_4")
 			(class "LOGIC_0P5A,CONTROL")
 			(node
@@ -53951,7 +55219,7 @@
 			)
 		)
 		(net
-			(code "200")
+			(code "198")
 			(name "BTS_LOGIC_5")
 			(class "LOGIC_0P5A,CONTROL")
 			(node
@@ -53980,7 +55248,24 @@
 			)
 		)
 		(net
-			(code "201")
+			(code "199")
+			(name "FLOW_SRC")
+			(class "CONTROL")
+			(node
+				(ref "J20")
+				(pin "1")
+				(pinfunction "AIR_SEND_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pinfunction "1_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "200")
 			(name "GND")
 			(class "GND,CONTROL")
 			(node
@@ -54213,6 +55498,21 @@
 			)
 			(node
 				(ref "C166")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C167")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C168")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C169")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -54780,6 +56080,21 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "R178")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R179")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R180")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "R29")
 				(pin "2")
 				(pinfunction "1_2")
@@ -55242,6 +56557,12 @@
 				(pintype "power_in")
 			)
 			(node
+				(ref "U54")
+				(pin "4")
+				(pinfunction "V-_4")
+				(pintype "power_in")
+			)
+			(node
 				(ref "U6")
 				(pin "13")
 				(pinfunction "AGND_13")
@@ -55351,7 +56672,7 @@
 			)
 		)
 		(net
-			(code "202")
+			(code "201")
 			(name "HS_GOOD")
 			(class "CONTROL")
 			(node
@@ -55404,7 +56725,7 @@
 			)
 		)
 		(net
-			(code "203")
+			(code "202")
 			(name "JETSON")
 			(class "JETSON_3A,CONTROL")
 			(node
@@ -55433,7 +56754,7 @@
 			)
 		)
 		(net
-			(code "204")
+			(code "203")
 			(name "JET_19V")
 			(class "JETSON_3A,CONTROL")
 			(node
@@ -55534,7 +56855,7 @@
 			)
 		)
 		(net
-			(code "205")
+			(code "204")
 			(name "JET_ISNS_P")
 			(class "CONTROL")
 			(node
@@ -55557,7 +56878,7 @@
 			)
 		)
 		(net
-			(code "206")
+			(code "205")
 			(name "JET_RUN")
 			(class "CONTROL")
 			(node
@@ -55586,7 +56907,7 @@
 			)
 		)
 		(net
-			(code "207")
+			(code "206")
 			(name "J_VCC")
 			(class "CONTROL")
 			(node
@@ -55621,7 +56942,67 @@
 			)
 		)
 		(net
+			(code "207")
+			(name "KELVIN_N")
+			(class "CONTROL")
+			(node
+				(ref "R1")
+				(pin "4")
+				(pinfunction "V-_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R173")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R177")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "SENSE_1")
+				(pintype "input")
+			)
+		)
+		(net
 			(code "208")
+			(name "KELVIN_P")
+			(class "CONTROL")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pinfunction "0_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "3")
+				(pinfunction "V+_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R172")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R176")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "VIN_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "209")
 			(name "LED_5V")
 			(class "NEOPIXEL_4A,CONTROL")
 			(node
@@ -55740,7 +57121,23 @@
 			)
 		)
 		(net
-			(code "209")
+			(code "210")
+			(name "LED_RT")
+			(class "CONTROL")
+			(node
+				(ref "R179")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U7")
+				(pin "10")
+				(pinfunction "RT_10")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "211")
 			(name "LOGIC_5V")
 			(class "LOGIC_0P5A,CONTROL")
 			(node
@@ -55967,7 +57364,7 @@
 			)
 		)
 		(net
-			(code "210")
+			(code "212")
 			(name "L_EN")
 			(class "CONTROL")
 			(node
@@ -55996,7 +57393,7 @@
 			)
 		)
 		(net
-			(code "211")
+			(code "213")
 			(name "MCU_9V")
 			(class "STM32_1A,CONTROL")
 			(node
@@ -56085,7 +57482,7 @@
 			)
 		)
 		(net
-			(code "212")
+			(code "214")
 			(name "MGND")
 			(class "MGND,CONTROL")
 			(node
@@ -56882,7 +58279,7 @@
 			)
 		)
 		(net
-			(code "213")
+			(code "215")
 			(name "MOTOR_1")
 			(class "MOTOR_BRANCH_3A,CONTROL")
 			(node
@@ -56959,7 +58356,7 @@
 			)
 		)
 		(net
-			(code "214")
+			(code "216")
 			(name "MOTOR_2")
 			(class "MOTOR_BRANCH_3A,CONTROL")
 			(node
@@ -57036,7 +58433,7 @@
 			)
 		)
 		(net
-			(code "215")
+			(code "217")
 			(name "MOTOR_3")
 			(class "MOTOR_BRANCH_3A,CONTROL")
 			(node
@@ -57113,7 +58510,7 @@
 			)
 		)
 		(net
-			(code "216")
+			(code "218")
 			(name "MOTOR_4")
 			(class "MOTOR_BRANCH_3A,CONTROL")
 			(node
@@ -57190,7 +58587,7 @@
 			)
 		)
 		(net
-			(code "217")
+			(code "219")
 			(name "MOT_18V")
 			(class "MOTOR_TRUNK_12A,CONTROL")
 			(node
@@ -57399,7 +58796,7 @@
 			)
 		)
 		(net
-			(code "218")
+			(code "220")
 			(name "MOT_ISNS_P")
 			(class "CONTROL")
 			(node
@@ -57428,7 +58825,7 @@
 			)
 		)
 		(net
-			(code "219")
+			(code "221")
 			(name "MOT_RUN")
 			(class "CONTROL")
 			(node
@@ -57450,6 +58847,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "R181")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "R19")
 				(pin "1")
 				(pinfunction "0_1")
@@ -57463,7 +58865,7 @@
 			)
 		)
 		(net
-			(code "220")
+			(code "222")
 			(name "M_VCC")
 			(class "CONTROL")
 			(node
@@ -57498,7 +58900,7 @@
 			)
 		)
 		(net
-			(code "221")
+			(code "223")
 			(name "NEOPIXEL")
 			(class "NEOPIXEL_4A,CONTROL")
 			(node
@@ -57527,7 +58929,7 @@
 			)
 		)
 		(net
-			(code "222")
+			(code "224")
 			(name "N_EN")
 			(class "CONTROL")
 			(node
@@ -57556,7 +58958,23 @@
 			)
 		)
 		(net
-			(code "223")
+			(code "225")
+			(name "Net-(J20-TEMP_RETURN)")
+			(class "CONTROL")
+			(node
+				(ref "J20")
+				(pin "4")
+				(pinfunction "TEMP_RETURN_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R175")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "226")
 			(name "Net-(R102-1)")
 			(class "CONTROL")
 			(node
@@ -57579,7 +58997,7 @@
 			)
 		)
 		(net
-			(code "224")
+			(code "227")
 			(name "Net-(R108-1)")
 			(class "CONTROL")
 			(node
@@ -57602,7 +59020,7 @@
 			)
 		)
 		(net
-			(code "225")
+			(code "228")
 			(name "Net-(R114-1)")
 			(class "CONTROL")
 			(node
@@ -57625,7 +59043,7 @@
 			)
 		)
 		(net
-			(code "226")
+			(code "229")
 			(name "Net-(R120-1)")
 			(class "CONTROL")
 			(node
@@ -57648,7 +59066,7 @@
 			)
 		)
 		(net
-			(code "227")
+			(code "230")
 			(name "Net-(R159-0)")
 			(class "CONTROL")
 			(node
@@ -57671,7 +59089,7 @@
 			)
 		)
 		(net
-			(code "228")
+			(code "231")
 			(name "Net-(R160-0)")
 			(class "CONTROL")
 			(node
@@ -57694,7 +59112,7 @@
 			)
 		)
 		(net
-			(code "229")
+			(code "232")
 			(name "Net-(R161-0)")
 			(class "CONTROL")
 			(node
@@ -57717,7 +59135,7 @@
 			)
 		)
 		(net
-			(code "230")
+			(code "233")
 			(name "Net-(R162-0)")
 			(class "CONTROL")
 			(node
@@ -57740,7 +59158,7 @@
 			)
 		)
 		(net
-			(code "231")
+			(code "234")
 			(name "Net-(R163-0)")
 			(class "CONTROL")
 			(node
@@ -57763,7 +59181,7 @@
 			)
 		)
 		(net
-			(code "232")
+			(code "235")
 			(name "Net-(R164-0)")
 			(class "CONTROL")
 			(node
@@ -57786,7 +59204,7 @@
 			)
 		)
 		(net
-			(code "233")
+			(code "236")
 			(name "Net-(R165-0)")
 			(class "CONTROL")
 			(node
@@ -57809,7 +59227,7 @@
 			)
 		)
 		(net
-			(code "234")
+			(code "237")
 			(name "Net-(R166-0)")
 			(class "CONTROL")
 			(node
@@ -57832,7 +59250,7 @@
 			)
 		)
 		(net
-			(code "235")
+			(code "238")
 			(name "Net-(R167-0)")
 			(class "CONTROL")
 			(node
@@ -57855,29 +59273,7 @@
 			)
 		)
 		(net
-			(code "236")
-			(name "Net-(U53-INC)")
-			(class "CONTROL")
-			(node
-				(ref "R174")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U53")
-				(pin "5")
-				(pinfunction "INC_5")
-				(pintype "input")
-			)
-			(node
-				(ref "U53")
-				(pin "6")
-				(pinfunction "OUTA_6")
-				(pintype "output")
-			)
-		)
-		(net
-			(code "237")
+			(code "239")
 			(name "Net-(U53-SENSEHI)")
 			(class "CONTROL")
 			(node
@@ -57893,7 +59289,7 @@
 			)
 		)
 		(net
-			(code "238")
+			(code "240")
 			(name "Net-(U53-SENSELO)")
 			(class "CONTROL")
 			(node
@@ -57909,7 +59305,119 @@
 			)
 		)
 		(net
-			(code "239")
+			(code "241")
+			(name "Net-(U54-INC)")
+			(class "CONTROL")
+			(node
+				(ref "R178")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U54")
+				(pin "5")
+				(pinfunction "INC_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U54")
+				(pin "6")
+				(pinfunction "OUTA_6")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "242")
+			(name "Net-(U54-SENSEHI)")
+			(class "CONTROL")
+			(node
+				(ref "R176")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U54")
+				(pin "8")
+				(pinfunction "SENSEHI_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "243")
+			(name "Net-(U54-SENSELO)")
+			(class "CONTROL")
+			(node
+				(ref "R177")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U54")
+				(pin "1")
+				(pinfunction "SENSELO_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "244")
+			(name "Net-(U54-~{OUTC})")
+			(class "CONTROL")
+			(node
+				(ref "R181")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U54")
+				(pin "3")
+				(pinfunction "~{OUTC}_3")
+				(pintype "open_collector")
+			)
+		)
+		(net
+			(code "245")
+			(name "PACK_FILT")
+			(class "CONTROL")
+			(node
+				(ref "C169")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R182")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U53")
+				(pin "5")
+				(pinfunction "INC_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "246")
+			(name "PACK_SENSE")
+			(class "CONTROL")
+			(node
+				(ref "R174")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R182")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U53")
+				(pin "6")
+				(pinfunction "OUTA_6")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "247")
 			(name "REF3V3")
 			(class "ADC_SIGNAL,CONTROL")
 			(node
@@ -57956,7 +59464,7 @@
 			)
 		)
 		(net
-			(code "240")
+			(code "248")
 			(name "STM32")
 			(class "STM32_1A,CONTROL")
 			(node
@@ -57985,7 +59493,7 @@
 			)
 		)
 		(net
-			(code "241")
+			(code "249")
 			(name "S_EN")
 			(class "CONTROL")
 			(node
@@ -58014,7 +59522,7 @@
 			)
 		)
 		(net
-			(code "242")
+			(code "250")
 			(name "ULTRASONIC")
 			(class "LOGIC_0P5A,CONTROL")
 			(node
@@ -58043,7 +59551,40 @@
 			)
 		)
 		(net
-			(code "243")
+			(code "251")
+			(name "UV")
+			(class "CONTROL")
+			(node
+				(ref "C168")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R175")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pinfunction "0_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "UVLO_3")
+				(pintype "input")
+			)
+			(node
+				(ref "U53")
+				(pin "3")
+				(pinfunction "~{OUTC}_3")
+				(pintype "open_collector")
+			)
+		)
+		(net
+			(code "252")
 			(name "VBUS_PROT")
 			(class "BUS_20A,CONTROL")
 			(node
@@ -58342,7 +59883,7 @@
 			)
 		)
 		(net
-			(code "244")
+			(code "253")
 			(name "unconnected-(U3-PGOOD-Pad17)")
 			(class "CONTROL")
 			(node
@@ -58353,7 +59894,7 @@
 			)
 		)
 		(net
-			(code "245")
+			(code "254")
 			(name "unconnected-(U4-PGOOD-Pad17)")
 			(class "CONTROL")
 			(node
@@ -58364,7 +59905,7 @@
 			)
 		)
 		(net
-			(code "246")
+			(code "255")
 			(name "unconnected-(U5-NC-Pad7)")
 			(class "CONTROL")
 			(node
@@ -58375,7 +59916,7 @@
 			)
 		)
 		(net
-			(code "247")
+			(code "256")
 			(name "unconnected-(U5-NC-Pad19)")
 			(class "CONTROL")
 			(node
@@ -58386,7 +59927,7 @@
 			)
 		)
 		(net
-			(code "248")
+			(code "257")
 			(name "unconnected-(U5-NC-Pad23)")
 			(class "CONTROL")
 			(node
@@ -58397,7 +59938,7 @@
 			)
 		)
 		(net
-			(code "249")
+			(code "258")
 			(name "unconnected-(U5-NC-Pad27)")
 			(class "CONTROL")
 			(node
@@ -58408,7 +59949,7 @@
 			)
 		)
 		(net
-			(code "250")
+			(code "259")
 			(name "unconnected-(U5-NC-Pad28)")
 			(class "CONTROL")
 			(node
@@ -58419,7 +59960,7 @@
 			)
 		)
 		(net
-			(code "251")
+			(code "260")
 			(name "unconnected-(U5-NC-Pad29)")
 			(class "CONTROL")
 			(node
@@ -58430,7 +59971,7 @@
 			)
 		)
 		(net
-			(code "252")
+			(code "261")
 			(name "unconnected-(U5-NC-Pad30)")
 			(class "CONTROL")
 			(node
@@ -58441,7 +59982,7 @@
 			)
 		)
 		(net
-			(code "253")
+			(code "262")
 			(name "unconnected-(U5-PGOOD-Pad16)")
 			(class "CONTROL")
 			(node
@@ -58452,7 +59993,7 @@
 			)
 		)
 		(net
-			(code "254")
+			(code "263")
 			(name "unconnected-(U5-RT-Pad10)")
 			(class "CONTROL")
 			(node
@@ -58463,7 +60004,7 @@
 			)
 		)
 		(net
-			(code "255")
+			(code "264")
 			(name "unconnected-(U5-SS-Pad11)")
 			(class "CONTROL")
 			(node
@@ -58474,7 +60015,7 @@
 			)
 		)
 		(net
-			(code "256")
+			(code "265")
 			(name "unconnected-(U6-NC-Pad7)")
 			(class "CONTROL")
 			(node
@@ -58485,7 +60026,7 @@
 			)
 		)
 		(net
-			(code "257")
+			(code "266")
 			(name "unconnected-(U6-NC-Pad19)")
 			(class "CONTROL")
 			(node
@@ -58496,7 +60037,7 @@
 			)
 		)
 		(net
-			(code "258")
+			(code "267")
 			(name "unconnected-(U6-NC-Pad23)")
 			(class "CONTROL")
 			(node
@@ -58507,7 +60048,7 @@
 			)
 		)
 		(net
-			(code "259")
+			(code "268")
 			(name "unconnected-(U6-NC-Pad27)")
 			(class "CONTROL")
 			(node
@@ -58518,7 +60059,7 @@
 			)
 		)
 		(net
-			(code "260")
+			(code "269")
 			(name "unconnected-(U6-NC-Pad28)")
 			(class "CONTROL")
 			(node
@@ -58529,7 +60070,7 @@
 			)
 		)
 		(net
-			(code "261")
+			(code "270")
 			(name "unconnected-(U6-NC-Pad29)")
 			(class "CONTROL")
 			(node
@@ -58540,7 +60081,7 @@
 			)
 		)
 		(net
-			(code "262")
+			(code "271")
 			(name "unconnected-(U6-NC-Pad30)")
 			(class "CONTROL")
 			(node
@@ -58551,7 +60092,7 @@
 			)
 		)
 		(net
-			(code "263")
+			(code "272")
 			(name "unconnected-(U6-PGOOD-Pad16)")
 			(class "CONTROL")
 			(node
@@ -58562,7 +60103,7 @@
 			)
 		)
 		(net
-			(code "264")
+			(code "273")
 			(name "unconnected-(U6-RT-Pad10)")
 			(class "CONTROL")
 			(node
@@ -58573,7 +60114,7 @@
 			)
 		)
 		(net
-			(code "265")
+			(code "274")
 			(name "unconnected-(U6-SS-Pad11)")
 			(class "CONTROL")
 			(node
@@ -58584,7 +60125,7 @@
 			)
 		)
 		(net
-			(code "266")
+			(code "275")
 			(name "unconnected-(U7-NC-Pad7)")
 			(class "CONTROL")
 			(node
@@ -58595,7 +60136,7 @@
 			)
 		)
 		(net
-			(code "267")
+			(code "276")
 			(name "unconnected-(U7-NC-Pad19)")
 			(class "CONTROL")
 			(node
@@ -58606,7 +60147,7 @@
 			)
 		)
 		(net
-			(code "268")
+			(code "277")
 			(name "unconnected-(U7-NC-Pad23)")
 			(class "CONTROL")
 			(node
@@ -58617,7 +60158,7 @@
 			)
 		)
 		(net
-			(code "269")
+			(code "278")
 			(name "unconnected-(U7-NC-Pad27)")
 			(class "CONTROL")
 			(node
@@ -58628,7 +60169,7 @@
 			)
 		)
 		(net
-			(code "270")
+			(code "279")
 			(name "unconnected-(U7-NC-Pad28)")
 			(class "CONTROL")
 			(node
@@ -58639,7 +60180,7 @@
 			)
 		)
 		(net
-			(code "271")
+			(code "280")
 			(name "unconnected-(U7-NC-Pad29)")
 			(class "CONTROL")
 			(node
@@ -58650,7 +60191,7 @@
 			)
 		)
 		(net
-			(code "272")
+			(code "281")
 			(name "unconnected-(U7-NC-Pad30)")
 			(class "CONTROL")
 			(node
@@ -58661,7 +60202,7 @@
 			)
 		)
 		(net
-			(code "273")
+			(code "282")
 			(name "unconnected-(U7-PGOOD-Pad16)")
 			(class "CONTROL")
 			(node
@@ -58672,18 +60213,7 @@
 			)
 		)
 		(net
-			(code "274")
-			(name "unconnected-(U7-RT-Pad10)")
-			(class "CONTROL")
-			(node
-				(ref "U7")
-				(pin "10")
-				(pinfunction "RT_10")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "275")
+			(code "283")
 			(name "unconnected-(U7-SS-Pad11)")
 			(class "CONTROL")
 			(node
@@ -58694,7 +60224,7 @@
 			)
 		)
 		(net
-			(code "276")
+			(code "284")
 			(name "unconnected-(U8-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58705,7 +60235,7 @@
 			)
 		)
 		(net
-			(code "277")
+			(code "285")
 			(name "unconnected-(U24-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58716,7 +60246,7 @@
 			)
 		)
 		(net
-			(code "278")
+			(code "286")
 			(name "unconnected-(U26-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58727,7 +60257,7 @@
 			)
 		)
 		(net
-			(code "279")
+			(code "287")
 			(name "unconnected-(U28-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58738,7 +60268,7 @@
 			)
 		)
 		(net
-			(code "280")
+			(code "288")
 			(name "unconnected-(U30-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58749,7 +60279,7 @@
 			)
 		)
 		(net
-			(code "281")
+			(code "289")
 			(name "unconnected-(U32-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58760,7 +60290,7 @@
 			)
 		)
 		(net
-			(code "282")
+			(code "290")
 			(name "unconnected-(U33-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58771,7 +60301,7 @@
 			)
 		)
 		(net
-			(code "283")
+			(code "291")
 			(name "unconnected-(U34-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58782,7 +60312,7 @@
 			)
 		)
 		(net
-			(code "284")
+			(code "292")
 			(name "unconnected-(U35-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58793,7 +60323,7 @@
 			)
 		)
 		(net
-			(code "285")
+			(code "293")
 			(name "unconnected-(U36-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58804,7 +60334,7 @@
 			)
 		)
 		(net
-			(code "286")
+			(code "294")
 			(name "unconnected-(U37-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58815,7 +60345,7 @@
 			)
 		)
 		(net
-			(code "287")
+			(code "295")
 			(name "unconnected-(U38-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58826,7 +60356,7 @@
 			)
 		)
 		(net
-			(code "288")
+			(code "296")
 			(name "unconnected-(U39-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58837,7 +60367,7 @@
 			)
 		)
 		(net
-			(code "289")
+			(code "297")
 			(name "unconnected-(U40-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58848,7 +60378,7 @@
 			)
 		)
 		(net
-			(code "290")
+			(code "298")
 			(name "unconnected-(U41-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58859,7 +60389,7 @@
 			)
 		)
 		(net
-			(code "291")
+			(code "299")
 			(name "unconnected-(U42-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58870,7 +60400,7 @@
 			)
 		)
 		(net
-			(code "292")
+			(code "300")
 			(name "unconnected-(U43-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58881,7 +60411,7 @@
 			)
 		)
 		(net
-			(code "293")
+			(code "301")
 			(name "unconnected-(U44-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58892,7 +60422,7 @@
 			)
 		)
 		(net
-			(code "294")
+			(code "302")
 			(name "unconnected-(U45-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58903,7 +60433,7 @@
 			)
 		)
 		(net
-			(code "295")
+			(code "303")
 			(name "unconnected-(U46-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58914,7 +60444,7 @@
 			)
 		)
 		(net
-			(code "296")
+			(code "304")
 			(name "unconnected-(U47-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58925,7 +60455,7 @@
 			)
 		)
 		(net
-			(code "297")
+			(code "305")
 			(name "unconnected-(U48-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58936,7 +60466,7 @@
 			)
 		)
 		(net
-			(code "298")
+			(code "306")
 			(name "unconnected-(U49-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58947,7 +60477,7 @@
 			)
 		)
 		(net
-			(code "299")
+			(code "307")
 			(name "unconnected-(U50-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58958,7 +60488,7 @@
 			)
 		)
 		(net
-			(code "300")
+			(code "308")
 			(name "unconnected-(U51-NC-Pad3)")
 			(class "CONTROL")
 			(node
@@ -58969,7 +60499,7 @@
 			)
 		)
 		(net
-			(code "301")
+			(code "309")
 			(name "unconnected-(U52-NC-Pad3)")
 			(class "CONTROL")
 			(node

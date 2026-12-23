@@ -1,0 +1,420 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-23T17:06:57",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2",
+            "violations": [
+                {
+                    "description": "Four items connected at 2146300, 901700",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG5 Pin 1 [PWR, Power output, Line]",
+                            "pos": {
+                                "x": 214.63,
+                                "y": 90.17
+                            },
+                            "uuid": "3ed8a364-7a1e-45b2-afbf-066fb91287d4"
+                        },
+                        {
+                            "description": "Vertical Wire, length 17.78 mm",
+                            "pos": {
+                                "x": 214.63,
+                                "y": 72.39
+                            },
+                            "uuid": "88cb8c32-651b-4d08-bb6c-da5830acf255"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Four items connected at 914400, 2565400",
+                    "items": [
+                        {
+                            "description": "Symbol TP6 Pin 1 [TP, Passive, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 256.54
+                            },
+                            "uuid": "4b58051b-ca17-4b39-8c7b-5e4b4c755704"
+                        },
+                        {
+                            "description": "Symbol C21 Pin 1 [0, Passive, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 256.54
+                            },
+                            "uuid": "aed7f563-ced5-4086-bdca-d331a45a3962"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Four items connected at 914400, 2565400",
+                    "items": [
+                        {
+                            "description": "Symbol C41 Pin 1 [0, Passive, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 256.54
+                            },
+                            "uuid": "87381a57-642a-4300-a0bb-326e93754f06"
+                        },
+                        {
+                            "description": "Symbol TP7 Pin 1 [TP, Passive, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 256.54
+                            },
+                            "uuid": "bc5e4b2a-8864-4126-98cd-083dcd027906"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Four items connected at 1219200, 952500",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 11.43 mm",
+                            "pos": {
+                                "x": 110.49,
+                                "y": 95.25
+                            },
+                            "uuid": "f53686d3-5a00-47b7-87bd-d9136631ba99"
+                        },
+                        {
+                            "description": "Vertical Wire, length 8.89 mm",
+                            "pos": {
+                                "x": 121.92,
+                                "y": 86.36
+                            },
+                            "uuid": "f636f55a-559b-481e-afda-1168ea58022d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Four items connected at 1219200, 2260600",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 8.89 mm",
+                            "pos": {
+                                "x": 121.92,
+                                "y": 217.17
+                            },
+                            "uuid": "a3d22c04-855f-4d10-8299-3fb54ab7322a"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 11.43 mm",
+                            "pos": {
+                                "x": 110.49,
+                                "y": 226.06
+                            },
+                            "uuid": "d9a53f9c-c5cf-4f14-b5fc-18cfd3e3b630"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Four items connected at 1219200, 952500",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 11.43 mm",
+                            "pos": {
+                                "x": 110.49,
+                                "y": 95.25
+                            },
+                            "uuid": "1278f19a-7ca1-4806-9650-ea0e2d9f1c69"
+                        },
+                        {
+                            "description": "Vertical Wire, length 8.89 mm",
+                            "pos": {
+                                "x": 121.92,
+                                "y": 86.36
+                            },
+                            "uuid": "f0a1c4c7-3353-415a-b48f-f1920c9569f5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Four items connected at 1219200, 2260600",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 8.89 mm",
+                            "pos": {
+                                "x": 121.92,
+                                "y": 217.17
+                            },
+                            "uuid": "50d7ee6b-caa7-416e-9101-32081fecf468"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 11.43 mm",
+                            "pos": {
+                                "x": 110.49,
+                                "y": 226.06
+                            },
+                            "uuid": "5055b796-120d-4369-bbb5-4f67686724cd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                }
+            ]
+        },
+        {
+            "path": "/01_Input_Protection/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2/fd15575e-1382-4330-aa71-24076d1c30f0",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'BAT_IN'",
+                            "pos": {
+                                "x": 41.91,
+                                "y": 82.55
+                            },
+                            "uuid": "a97b6f2e-e067-4ea0-b78e-9d6f0dfa1aed"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'BAT_FUSED'",
+                            "pos": {
+                                "x": 105.41,
+                                "y": 115.57
+                            },
+                            "uuid": "cc968453-14ff-4ddc-8adf-e44abe504c13"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/02_19V_Jetson/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2/28633235-33b7-4f59-a058-354d49eaecd9",
+            "violations": []
+        },
+        {
+            "path": "/03_18V_Motors/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2/a8f1b4f0-ea2f-493b-8041-9e201ce917f6",
+            "violations": []
+        },
+        {
+            "path": "/04_9V_And_5V_Logic/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2/c55962e0-62d9-4ce3-9515-b57786382068",
+            "violations": []
+        },
+        {
+            "path": "/05_5V_NeoPixel_And_Battery_Monitor/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2/bd6d93d8-85c8-414f-b085-1619c6aaaa7c",
+            "violations": []
+        },
+        {
+            "path": "/06_Sensitive/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2/bcf464a3-f7e0-445d-910b-c0d6bdacf360",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'JETSON'",
+                            "pos": {
+                                "x": 358.14,
+                                "y": 82.55
+                            },
+                            "uuid": "b8d8a5b7-82b1-4933-8e43-cd1b72b3ae75"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'STM32'",
+                            "pos": {
+                                "x": 358.14,
+                                "y": 167.64
+                            },
+                            "uuid": "5e841d9e-a023-4976-978e-91e8445b5a66"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'NEOPIXEL'",
+                            "pos": {
+                                "x": 358.14,
+                                "y": 252.73
+                            },
+                            "uuid": "0a51758e-5aca-4e34-b25d-95c8b8bf8dce"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/07_Drives/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2/b0cc653f-343e-4c03-a311-93cc4ed309a8",
+            "violations": []
+        },
+        {
+            "path": "/08_Drives/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2/1e8dce5e-3ffe-4f53-b440-46b379a77bde",
+            "violations": []
+        },
+        {
+            "path": "/09_Logic/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2/8516528b-3c52-4245-8afb-b9ff50037f61",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'BTS_LOGIC_1'",
+                            "pos": {
+                                "x": 358.14,
+                                "y": 82.55
+                            },
+                            "uuid": "a6c5047b-067d-4ee3-b1e1-335f646c39d6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'BTS_LOGIC_2'",
+                            "pos": {
+                                "x": 358.14,
+                                "y": 167.64
+                            },
+                            "uuid": "c79f28b9-6d0a-4b01-9ebd-2f21ee68cdb6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'BTS_LOGIC_3'",
+                            "pos": {
+                                "x": 358.14,
+                                "y": 252.73
+                            },
+                            "uuid": "fe220e7c-6df3-4365-bccc-c7855c8ea767"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/10_Logic/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2/a4625cca-50dc-4ce7-a114-353af3dae162",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'BTS_LOGIC_4'",
+                            "pos": {
+                                "x": 358.14,
+                                "y": 82.55
+                            },
+                            "uuid": "611dfcfe-bd44-45e8-899c-ecb34c314e22"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'BTS_LOGIC_5'",
+                            "pos": {
+                                "x": 358.14,
+                                "y": 167.64
+                            },
+                            "uuid": "3e1ce082-677f-4055-853e-c4acfe734ea5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'ULTRASONIC'",
+                            "pos": {
+                                "x": 358.14,
+                                "y": 252.73
+                            },
+                            "uuid": "6face8b0-8755-4fbb-bf3f-1911252945d5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/11_Sequencing/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2/45bba878-54cc-4d47-a45d-d02e6dd71bb0",
+            "violations": []
+        },
+        {
+            "path": "/12_Braking/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2/5fbc4827-377d-4824-9b68-228391e05b4f",
+            "violations": []
+        },
+        {
+            "path": "/13_Braking/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2/188097f5-ce18-40e3-9f23-4fdae6add8f3",
+            "violations": []
+        },
+        {
+            "path": "/14_Safety/",
+            "uuid_path": "/8714e5ff-686a-4ea5-ba55-2aab63e03eb2/d265e502-ab80-47b4-bc4f-bf984acead9e",
+            "violations": []
+        }
+    ],
+    "source": "Power_Conversion_PCB.kicad_sch"
+}

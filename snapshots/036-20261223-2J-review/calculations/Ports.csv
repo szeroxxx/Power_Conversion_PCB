@@ -1,0 +1,14 @@
+﻿Port,Net,Current_A,ILIMmin_A,SenseMinimum_V,Drop_V,LoadedLow_V,IdleHigh_V,GoalLow_V,GoalHigh_V,LowMargin_V,PathsInMesh,Basis
+J3,JETSON,3.0,3.189023,18.589949,0.157628,18.432321,19.414765,18.05,19.95,0.382321,2,Weighted returns. No lead/contact or dynamic allowance.
+J4,STM32,1.0,1.101338,8.886728,0.063153,8.823575,9.271601,8.55,9.45,0.273575,2,Weighted returns. No lead/contact or dynamic allowance.
+J5,NEOPIXEL,4.0,4.175722,5.023949,0.205695,4.818254,5.235298,4.75,5.25,0.068254,2,Weighted returns. No lead/contact or dynamic allowance.
+J6,MOTOR_1,3.0,3.189023,17.61182,0.153428,17.458392,18.392635,17.1,18.9,0.358392,2,Weighted returns. No lead/contact or dynamic allowance.
+J7,MOTOR_2,3.0,3.189023,17.61182,0.153428,17.458392,18.392635,17.1,18.9,0.358392,2,Weighted returns. No lead/contact or dynamic allowance.
+J8,BTS_LOGIC_1,0.5,0.55066,4.927063,0.044501,4.882562,5.134059,4.75,5.25,0.132562,1,Weighted returns. No lead/contact or dynamic allowance.
+J9,BTS_LOGIC_2,0.5,0.55066,4.927063,0.044501,4.882562,5.134059,4.75,5.25,0.132562,1,Weighted returns. No lead/contact or dynamic allowance.
+J10,BTS_LOGIC_3,0.5,0.55066,4.927063,0.044501,4.882562,5.134059,4.75,5.25,0.132562,1,Weighted returns. No lead/contact or dynamic allowance.
+J11,MOTOR_3,3.0,3.189023,17.61182,0.153795,17.458025,18.392635,17.1,18.9,0.358025,2,Weighted returns. No lead/contact or dynamic allowance.
+J12,MOTOR_4,3.0,3.189023,17.61182,0.153795,17.458025,18.392635,17.1,18.9,0.358025,2,Weighted returns. No lead/contact or dynamic allowance.
+J13,BTS_LOGIC_4,0.5,0.55066,4.927063,0.044501,4.882562,5.134059,4.75,5.25,0.132562,1,Weighted returns. No lead/contact or dynamic allowance.
+J14,BTS_LOGIC_5,0.5,0.55066,4.927063,0.044501,4.882562,5.134059,4.75,5.25,0.132562,1,Weighted returns. No lead/contact or dynamic allowance.
+J15,ULTRASONIC,0.5,0.55066,4.927063,0.044501,4.882562,5.134059,4.75,5.25,0.132562,1,Weighted returns. No lead/contact or dynamic allowance.

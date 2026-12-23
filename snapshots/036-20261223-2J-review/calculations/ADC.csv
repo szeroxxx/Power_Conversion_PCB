@@ -1,0 +1,33 @@
+﻿BAT_REV,Fault,PassiveMax_V,ScreenMax_V,MinAvailable_uA,Upper_mW,Bound
+18,none,1.256342,1.256342,-736.128807,6.908935,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+18,R40 short,2.329131,2.329131,33.676873,23.954089,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+18,R41 short,2.329131,2.329131,33.676873,23.954089,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+18,R42 open,5.778228,2.25845,543.349366,5.988522,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+18,R43 short,1.393589,1.393589,-765.568128,6.929662,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+18,R45 open,1.425316,1.425316,-629.811289,6.827728,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+18,R180 open,1.425316,1.425316,-629.811289,6.827728,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+18,U8 open,1.256342,1.256342,-736.128807,6.908935,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+22.2,none,1.549488,1.549488,-526.861244,10.509258,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+22.2,R40 short,2.872595,2.25845,452.212,38.747868,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+22.2,R41 short,2.872595,2.25845,452.212,38.747868,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+22.2,R42 open,7.126481,2.25845,752.61693,9.686967,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+22.2,R43 short,1.718759,1.718759,-556.300565,10.540786,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+22.2,R45 open,1.75789,1.75789,-420.543726,10.385732,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+22.2,R180 open,1.75789,1.75789,-420.543726,10.385732,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+22.2,U8 open,1.549488,1.549488,-526.861244,10.509258,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+25.2,none,1.758878,1.758878,-377.384413,13.541513,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+25.2,R40 short,3.260784,2.25845,751.165662,51.482439,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+25.2,R41 short,3.260784,2.25845,751.165662,51.482439,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+25.2,R42 open,8.089519,2.25845,902.093761,12.87061,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+25.2,R43 short,1.951024,1.951024,-406.823734,13.582138,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+25.2,R45 open,1.995442,1.995442,-271.066895,13.382346,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+25.2,R180 open,1.995442,1.995442,-271.066895,13.382346,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+25.2,U8 open,1.758878,1.758878,-377.384413,13.541513,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+45.4,none,3.168773,2.25845,629.092917,46.064288,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+45.4,R40 short,5.874587,2.25845,2764.120321,184.25715,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+45.4,R41 short,5.874587,2.25845,2764.120321,184.25715,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+45.4,R42 open,14.573974,2.25845,1908.57109,46.064288,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+45.4,R43 short,3.51494,2.55,599.653596,46.064288,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+45.4,R45 open,3.594964,2.395386,735.410435,46.064288,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+45.4,R180 open,3.594964,2.395386,735.410435,46.064288,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.
+45.4,U8 open,3.168773,3.168773,629.092917,46.064288,Assumed 2.55 V clamp above 100 uA. Open REF or dynamic response not covered.

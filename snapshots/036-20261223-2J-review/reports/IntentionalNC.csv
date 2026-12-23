@@ -1,0 +1,58 @@
+﻿Ref,Pin,Function,Net,Side,X,Y,Width,Height,DrillX,DrillY,Ring_mm,Matches,Reason
+U5,7,NC_7,unconnected-(U5-NC-Pad7),TOP,109.1375,63.5,1.025,0.25,0.0,0.0,,True,No connection specified
+U5,10,RT_10,unconnected-(U5-RT-Pad10),TOP,109.1375,65.0,1.025,0.25,0.0,0.0,,True,Open selects internal frequency
+U5,11,SS_11,unconnected-(U5-SS-Pad11),TOP,109.1375,65.5,1.025,0.25,0.0,0.0,,True,Open selects internal ramp
+U5,16,PGOOD_16,unconnected-(U5-PGOOD-Pad16),TOP,112.8625,65.5,1.025,0.25,0.0,0.0,,True,Unused open drain telemetry
+U5,19,NC_19,unconnected-(U5-NC-Pad19),TOP,112.8625,64.0,1.025,0.25,0.0,0.0,,True,No connection specified
+U5,23,NC_23,unconnected-(U5-NC-Pad23),TOP,112.8625,62.0,1.025,0.25,0.0,0.0,,True,No connection specified
+U5,27,NC_27,unconnected-(U5-NC-Pad27),TOP,111.75,60.0125,0.25,0.775,0.0,0.0,,True,No connection specified
+U5,28,NC_28,unconnected-(U5-NC-Pad28),TOP,111.25,60.0125,0.25,0.775,0.0,0.0,,True,No connection specified
+U5,29,NC_29,unconnected-(U5-NC-Pad29),TOP,110.75,60.0125,0.25,0.775,0.0,0.0,,True,No connection specified
+U5,30,NC_30,unconnected-(U5-NC-Pad30),TOP,110.25,60.0125,0.25,0.775,0.0,0.0,,True,No connection specified
+U6,7,NC_7,unconnected-(U6-NC-Pad7),TOP,117.1375,126.5,1.025,0.25,0.0,0.0,,True,No connection specified
+U6,10,RT_10,unconnected-(U6-RT-Pad10),TOP,117.1375,128.0,1.025,0.25,0.0,0.0,,True,Open selects internal frequency
+U6,11,SS_11,unconnected-(U6-SS-Pad11),TOP,117.1375,128.5,1.025,0.25,0.0,0.0,,True,Open selects internal ramp
+U6,16,PGOOD_16,unconnected-(U6-PGOOD-Pad16),TOP,120.8625,128.5,1.025,0.25,0.0,0.0,,True,Unused open drain telemetry
+U6,19,NC_19,unconnected-(U6-NC-Pad19),TOP,120.8625,127.0,1.025,0.25,0.0,0.0,,True,No connection specified
+U6,23,NC_23,unconnected-(U6-NC-Pad23),TOP,120.8625,125.0,1.025,0.25,0.0,0.0,,True,No connection specified
+U6,27,NC_27,unconnected-(U6-NC-Pad27),TOP,119.75,123.0125,0.25,0.775,0.0,0.0,,True,No connection specified
+U6,28,NC_28,unconnected-(U6-NC-Pad28),TOP,119.25,123.0125,0.25,0.775,0.0,0.0,,True,No connection specified
+U6,29,NC_29,unconnected-(U6-NC-Pad29),TOP,118.75,123.0125,0.25,0.775,0.0,0.0,,True,No connection specified
+U6,30,NC_30,unconnected-(U6-NC-Pad30),TOP,118.25,123.0125,0.25,0.775,0.0,0.0,,True,No connection specified
+U4,17,PGOOD_17,unconnected-(U4-PGOOD-Pad17),TOP,186.925,106.15,0.4,1.1,0.0,0.0,,True,Unused open drain telemetry
+U3,17,PGOOD_17,unconnected-(U3-PGOOD-Pad17),TOP,62.075,62.85,0.4,1.1,0.0,0.0,,True,Unused open drain telemetry
+U7,7,NC_7,unconnected-(U7-NC-Pad7),TOP,73.1375,126.5,1.025,0.25,0.0,0.0,,True,No connection specified
+U7,11,SS_11,unconnected-(U7-SS-Pad11),TOP,73.1375,128.5,1.025,0.25,0.0,0.0,,True,Open selects internal ramp
+U7,16,PGOOD_16,unconnected-(U7-PGOOD-Pad16),TOP,76.8625,128.5,1.025,0.25,0.0,0.0,,True,Unused open drain telemetry
+U7,19,NC_19,unconnected-(U7-NC-Pad19),TOP,76.8625,127.0,1.025,0.25,0.0,0.0,,True,No connection specified
+U7,23,NC_23,unconnected-(U7-NC-Pad23),TOP,76.8625,125.0,1.025,0.25,0.0,0.0,,True,No connection specified
+U7,27,NC_27,unconnected-(U7-NC-Pad27),TOP,75.75,123.0125,0.25,0.775,0.0,0.0,,True,No connection specified
+U7,28,NC_28,unconnected-(U7-NC-Pad28),TOP,75.25,123.0125,0.25,0.775,0.0,0.0,,True,No connection specified
+U7,29,NC_29,unconnected-(U7-NC-Pad29),TOP,74.75,123.0125,0.25,0.775,0.0,0.0,,True,No connection specified
+U7,30,NC_30,unconnected-(U7-NC-Pad30),TOP,74.25,123.0125,0.25,0.775,0.0,0.0,,True,No connection specified
+U42,3,NC_3,unconnected-(U42-NC-Pad3),BOTTOM,70.6125,158.6,1.475,0.6,0.0,0.0,,True,No connection specified
+U24,3,NC_3,unconnected-(U24-NC-Pad3),BOTTOM,172.0625,42.0,1.475,0.6,0.0,0.0,,True,No connection specified
+U34,3,NC_3,unconnected-(U34-NC-Pad3),BOTTOM,18.4,116.6125,0.6,1.475,0.0,0.0,,True,No connection specified
+U49,3,NC_3,unconnected-(U49-NC-Pad3),BOTTOM,161.3875,20.4,1.475,0.6,0.0,0.0,,True,No connection specified
+U35,3,NC_3,unconnected-(U35-NC-Pad3),BOTTOM,27.9,116.5125,0.6,1.475,0.0,0.0,,True,No connection specified
+U30,3,NC_3,unconnected-(U30-NC-Pad3),BOTTOM,203.9375,138.0,1.475,0.6,0.0,0.0,,True,No connection specified
+U39,3,NC_3,unconnected-(U39-NC-Pad3),BOTTOM,28.5125,149.1,1.475,0.6,0.0,0.0,,True,No connection specified
+U41,3,NC_3,unconnected-(U41-NC-Pad3),BOTTOM,49.5125,149.1,1.475,0.6,0.0,0.0,,True,No connection specified
+U44,3,NC_3,unconnected-(U44-NC-Pad3),BOTTOM,91.6125,158.6,1.475,0.6,0.0,0.0,,True,No connection specified
+U47,3,NC_3,unconnected-(U47-NC-Pad3),BOTTOM,112.5125,149.1,1.475,0.6,0.0,0.0,,True,No connection specified
+U26,3,NC_3,unconnected-(U26-NC-Pad3),BOTTOM,220.0625,42.0,1.475,0.6,0.0,0.0,,True,No connection specified
+U40,3,NC_3,unconnected-(U40-NC-Pad3),BOTTOM,49.6125,158.6,1.475,0.6,0.0,0.0,,True,No connection specified
+U37,3,NC_3,unconnected-(U37-NC-Pad3),BOTTOM,7.5125,149.1,1.475,0.6,0.0,0.0,,True,No connection specified
+U43,3,NC_3,unconnected-(U43-NC-Pad3),BOTTOM,70.5125,149.1,1.475,0.6,0.0,0.0,,True,No connection specified
+U51,3,NC_3,unconnected-(U51-NC-Pad3),BOTTOM,169.6125,159.6,1.475,0.6,0.0,0.0,,True,No connection specified
+U46,3,NC_3,unconnected-(U46-NC-Pad3),BOTTOM,112.6125,158.6,1.475,0.6,0.0,0.0,,True,No connection specified
+U38,3,NC_3,unconnected-(U38-NC-Pad3),BOTTOM,28.6125,158.6,1.475,0.6,0.0,0.0,,True,No connection specified
+U8,3,NC_3,unconnected-(U8-NC-Pad3),BOTTOM,38.9375,50.0,1.475,0.6,0.0,0.0,,True,No connection specified
+U33,3,NC_3,unconnected-(U33-NC-Pad3),BOTTOM,135.9875,55.9,1.475,0.6,0.0,0.0,,True,No connection specified
+U36,3,NC_3,unconnected-(U36-NC-Pad3),BOTTOM,7.6125,158.6,1.475,0.6,0.0,0.0,,True,No connection specified
+U48,3,NC_3,unconnected-(U48-NC-Pad3),BOTTOM,18.4,76.6125,0.6,1.475,0.0,0.0,,True,No connection specified
+U45,3,NC_3,unconnected-(U45-NC-Pad3),BOTTOM,91.5125,149.1,1.475,0.6,0.0,0.0,,True,No connection specified
+U32,3,NC_3,unconnected-(U32-NC-Pad3),BOTTOM,135.8875,46.4,1.475,0.6,0.0,0.0,,True,No connection specified
+U50,3,NC_3,unconnected-(U50-NC-Pad3),BOTTOM,209.3875,20.4,1.475,0.6,0.0,0.0,,True,No connection specified
+U28,3,NC_3,unconnected-(U28-NC-Pad3),BOTTOM,158.9375,138.0,1.475,0.6,0.0,0.0,,True,No connection specified
+U52,3,NC_3,unconnected-(U52-NC-Pad3),BOTTOM,214.6125,159.6,1.475,0.6,0.0,0.0,,True,No connection specified

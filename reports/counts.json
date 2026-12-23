@@ -1,9 +1,9 @@
 {
-  "count": 515,
-  "schem": 503,
-  "pads": 1434,
-  "nc": 58,
-  "back": 175,
+  "count": 528,
+  "schem": 516,
+  "pads": 1468,
+  "nc": 57,
+  "back": 187,
   "mechanical": [
     "FD1",
     "FD2",
@@ -101,22 +101,23 @@
     ]
   ],
   "tracks": {
-    "F.Cu": 1852,
-    "B.Cu": 761
+    "F.Cu": 1862,
+    "B.Cu": 858
   },
-  "vias": 1272,
+  "vias": 1285,
   "dnp": [],
   "viaNets": {
     "/03_18V_Motors/MOT_CS": 41,
     "MGND": 240,
     "BAT_REV": 2,
-    "/01_Input_Protection/UV": 2,
+    "FLOW_SRC": 2,
     "MOTOR_3": 3,
     "LED_5V": 21,
-    "GND": 316,
+    "GND": 323,
     "LOGIC_5V": 37,
     "/03_18V_Motors/MOT_SS": 2,
     "VBUS_PROT": 199,
+    "UV": 2,
     "MOTOR_4": 3,
     "/13_Braking/BR4_SW": 2,
     "BR4_12V": 2,
@@ -208,7 +209,7 @@
     "/09_Logic/L1_OV": 1,
     "/09_Logic/L1_SLEW": 1,
     "/09_Logic/L1_TMR": 1,
-    "/01_Input_Protection/KELVIN_P": 1,
+    "KELVIN_P": 1,
     "/07_Drives/M1_EN": 1,
     "/07_Drives/M1_OV": 1,
     "/07_Drives/M1_SLEW": 1,
@@ -219,15 +220,18 @@
     "/09_Logic/L3_OV": 1,
     "/09_Logic/L3_SLEW": 1,
     "/09_Logic/L3_TMR": 1,
+    "LED_RT": 1,
     "N_EN": 1,
     "/12_Braking/BR2_SW": 2,
-    "/01_Input_Protection/KELVIN_N": 2,
+    "KELVIN_N": 2,
+    "Net-(J20-TEMP_RETURN)": 1,
     "/07_Drives/M2_EN": 1,
     "/07_Drives/M2_OV": 1,
     "/07_Drives/M2_SLEW": 1,
     "/07_Drives/M2_TMR": 1,
     "/11_Sequencing/ADC_VALID": 2,
+    "Net-(U54-~{OUTC})": 2,
     "ADC_IN": 2
   },
-  "codes": 301
+  "codes": 309
 }

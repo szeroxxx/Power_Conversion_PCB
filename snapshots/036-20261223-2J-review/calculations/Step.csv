@@ -1,0 +1,13 @@
+﻿From_A,To_A,ENinitial_V,ENlow_V,ENdelay_us,PackRCmin_us,Reserve_us,Limit
+0,24,1.918212,0.758078,360.204816,6847.132127,6486.92731,"RC only. No propagation, inductor tail or cycle limit"
+0,25,1.918212,0.758078,360.204816,5866.972123,5506.767307,"RC only. No propagation, inductor tail or cycle limit"
+0,30,1.918212,0.758078,360.204816,3679.741106,3319.53629,"RC only. No propagation, inductor tail or cycle limit"
+0,40,1.918212,0.758078,360.204816,2228.495863,1868.291047,"RC only. No propagation, inductor tail or cycle limit"
+0,60,1.918212,0.758078,360.204816,1276.23831,916.033494,"RC only. No propagation, inductor tail or cycle limit"
+0,100,1.918212,0.758078,360.204816,694.643999,334.439183,"RC only. No propagation, inductor tail or cycle limit"
+20,24,1.918212,0.758078,360.204816,1812.055089,1451.850273,"RC only. No propagation, inductor tail or cycle limit"
+20,25,1.918212,0.758078,360.204816,1344.242362,984.037546,"RC only. No propagation, inductor tail or cycle limit"
+20,30,1.918212,0.758078,360.204816,592.497755,232.292939,"RC only. No propagation, inductor tail or cycle limit"
+20,40,1.918212,0.758078,360.204816,280.662176,-79.54264,"RC only. No propagation, inductor tail or cycle limit"
+20,60,1.918212,0.758078,360.204816,136.828646,-223.37617,"RC only. No propagation, inductor tail or cycle limit"
+20,100,1.918212,0.758078,360.204816,67.581611,-292.623205,"RC only. No propagation, inductor tail or cycle limit"

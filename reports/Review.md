@@ -1,6 +1,5 @@
-# Power Conversion PCB • 2I engineering hold
+# Revision 2J • Engineering hold
 
-[Read the independent review](Independent_Review_2I.md) and [matrix](Requirement_Traceability_Matrix_2I.csv) first. [Schematic](Power_Conversion_2I.pdf) · [Board atlas](Review_2I.pdf) · [BOM](../sourcing/BOM.csv) · [Connectors](../sourcing/Connectors.csv) · [Qualification procedure](Prototype.md).
+[Independent review](Independent_Review_2J.md) · [Open gates](Carryover_2J.csv) · [Tests](Prototype.md)
 
-Use 2I files listed in snapshot 035. Earlier revision reports, calculations, exported views and build utilities are historical. Do not run earlier generators against the corrected project.
-
+Do not build, energize, bypass J20 or connect a load. The stress case fails the input limit and external cooling, surge, priority, motor and receiver protection remain unqualified.

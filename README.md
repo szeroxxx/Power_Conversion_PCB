@@ -1,14 +1,14 @@
-# Power Conversion PCB • Revision 2I
+# Power Conversion PCB • Revision 2J
 
-**Engineering hold. No fabrication or power-up release.**
+**Engineering hold. Do not fabricate or energize.** The low-input stress case requires 20.211 A against the 20 A limit. The board requires an independent cooling system with isolated permits on J20. No bypass.
 
-Start with the [independent review](reports/Independent_Review_2I.md) and [requirement matrix](reports/Requirement_Traceability_Matrix_2I.csv). Seven design gates fail and 34 checks lack complete evidence. KiCad 10.0.9 checks alone cannot qualify this hardware.
+[Independent review](reports/Independent_Review_2J.md) · [82 requirements](reports/Requirement_Traceability_Matrix_2J.csv) · [41 prior open items](reports/Carryover_2J.csv) · [Changes](docs/ChangeLog.md)
 
-|Review material|Supporting records|
+|Review|Supporting evidence|
 |---|---|
-|[Schematic](reports/Power_Conversion_2I.pdf) · [Board review](reports/Review_2I.pdf)|[Changes](docs/ChangeLog.md) · [Layout](reports/Layout_Review.md)|
-|[Power](calculations/Power.md) · [SOA and thermal](calculations/HotSOA.md)|[Qualification plan](reports/Prototype.md)|
-|[BOM](sourcing/BOM.csv) · [Connectors](sourcing/Connectors.csv)|[Order groups](sourcing/Purchase.csv) · [Footprints](reports/FootprintVerification.csv)|
-|[ERC](reports/ERC.rpt) · [DRC](reports/DRC.rpt)|[Strict warning review](reports/ERC_review.csv) · [Pin map](reports/PinSweep.csv)|
+|[15-page schematic](reports/Power_Conversion_2J.pdf) · [Board views](reports/Review_2J.pdf)|[Layout](reports/Layout_Review.md) · [Pin sweep](reports/PinSweep.csv)|
+|[Power](calculations/Power.md) · [Thermal and SOA](calculations/HotSOA.md)|[Ports](calculations/Ports.csv) · [Validation plan](reports/Prototype.md)|
+|[BOM](sourcing/BOM.csv) · [Connectors](sourcing/Connectors.csv)|[Sourcing](sourcing/Purchase.csv) · [Partial prices](sourcing/CostScreen.csv)|
+|[ERC](reports/ERC.rpt) · [DRC](reports/DRC.rpt)|[Strict warning review](reports/ERC_review.csv) · [Footprints](reports/FootprintVerification.csv)|
 
-Open Power_Conversion_PCB.kicad_pro with KiCad 10 and its standard libraries. The current design uses project-local Review symbols, footprints and model substitutes. Working scripts and historical exports in earlier phase directories are historical, including prior readiness claims. Only the 2I snapshot manifest defines this review. No fabrication outputs are included in the review package.
+Open Power_Conversion_PCB.kicad_pro with KiCad 10 and standard libraries. The 036 snapshot manifest identifies the current review. Earlier scripts and unlisted reports belong to previous revisions. No manufacturing release.
