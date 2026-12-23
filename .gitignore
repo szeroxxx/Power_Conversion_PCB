@@ -12,3 +12,6 @@ __pycache__/
 *.exe
 /phase2h/tmp/
 /phase2h/reports/views/temp*.png
+
+# Local independent review scratch, outputs published separately
+/phase2i/

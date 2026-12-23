@@ -1,0 +1,148 @@
+Continue Phase 2 in the same KiCad project:
+
+C:\Users\Sagar\Documents\KiCad\Power_Conversion_PCB
+
+Important clarification: I do not need to ask any client for the missing values. This is my power-supply board. Use the locked design basis and exact main part numbers below. Do not stop to ask the previous Phase 1 questions again. Proceed with calculations and complete the schematic.
+
+LOCKED DESIGN BASIS
+
+- Battery input: 6S Li-ion, 18.0–25.2 V operating design range, 22.2 V nominal, 28 Ah
+- BMS reference: 30 A
+- Board input current limit: 22 A
+- Main fuse: 25 A
+- 19 V Jetson Orin Nano Super output: 3 A continuous
+- 18 V motor outputs: 4 separate protected branches, 3 A continuous each
+- Shared 18 V converter rating: 12 A total
+- 9 V STM32G474RE output: 1 A
+- 5 V BTS7960 logic outputs: 5 separate protected branches, 0.5 A current limit each
+- 5 V ultrasonic output: 0.5 A current limit
+- Shared 5 V logic converter rating: 3 A total
+- 5 V NeoPixel output: 5 A
+- Battery monitor: 100 kΩ / 10 kΩ divider, 0–2.29 V ADC output for 0–25.2 V battery input
+- PCB construction planned for layout phase: 4 layers, 2 oz outer copper, 1 oz inner copper
+- Grounding: motor return region separated from Jetson/STM32/sensor/ADC return region, joined only at one star point near the input bulk capacitors
+
+LOCKED ARCHITECTURE AND EXACT MAIN PART NUMBERS
+
+Input:
+- J1 battery connector: Amass XT90PW-M30.G.Y
+- F1 main fuse: Littelfuse 0ATO025.V, 25 A
+- Fuse holder: Littelfuse 178.6165.0001
+- Input TVS: Littelfuse SMCJ30A
+- Input bulk capacitors: 2 × Panasonic EEU-FR1V471, 470 µF / 35 V
+- Input ceramic capacitors: Murata GRM32ER71H106KA12L, 10 µF / 50 V
+- Reverse-polarity controller: TI LM74700QDBVTQ1
+- Reverse-polarity MOSFET: Infineon BSC016N06NS
+- Hot-swap / inrush / input-current-limit controller: TI TPS2491DGSR
+- Hot-swap MOSFET: Infineon BSC016N06NS
+- Set input current limit to 22 A
+
+19 V Jetson rail:
+- Controller: TI LM5175PWP, four-switch buck-boost
+- MOSFETs: 4 × Infineon BSC028N06NS
+- Inductor: Coilcraft XAL1010-682MED, 6.8 µH
+- Output: 19 V / 3 A
+- Branch eFuse: TI TPS259470LRPWR, set to 3.2 A, OVLO approximately 20 V
+- Connector: Same Sky PJ-102BH, 5.5 × 2.5 mm, centre-positive
+
+18 V motor rail:
+- Controller: TI LM5175PWP, four-switch buck-boost
+- MOSFETs: 4 × Infineon BSC016N06NS
+- Inductor: Coilcraft XAL1510-472MED, 4.7 µH
+- Shared converter output: 18 V / 12 A total
+- Four branch eFuses: TI TPS259470LRPWR, set to 3.5 A each, OVLO approximately 19 V
+- Four connectors: Amass XT30PW-M
+- Each output is labelled 18 V / 3 A for one motor / BTS7960 motor-power input
+
+9 V STM32 rail:
+- Regulator: TI LM76005RNPR
+- Inductor: Coilcraft XAL1010-153MED, 15 µH
+- Output: 9 V / 1 A
+- Branch eFuse: TI TPS259470LRPWR, set to 1.2 A, OVLO approximately 9.8 V
+- Connector: JST B2B-XH-A
+
+5 V logic rail:
+- Regulator: TI LM76005RNPR
+- Inductor: Coilcraft XAL1010-103MED, 10 µH
+- Shared output: 5 V / 3 A
+- Six branch eFuses: TI TPS259470LRPWR, set to 0.5 A each, OVLO approximately 5.6 V
+- Five outputs for BTS7960 logic/VCC
+- One output for ultrasonic sensor
+- Connectors: JST B2B-XH-A
+
+5 V NeoPixel rail:
+- Regulator: TI LM76005RNPR
+- Inductor: Coilcraft XAL1010-682MED, 6.8 µH
+- Output: 5 V / 5 A
+- Branch eFuse: TI TPS259470LRPWR, set to 5 A, OVLO approximately 5.6 V
+- Connector: Amass XT30PW-M
+
+Battery monitor:
+- Top resistor: Vishay CRCW1206100KFKTA, 100 kΩ
+- Bottom resistor: Vishay CRCW120610K0FKTA, 10 kΩ
+- Filter capacitor: Murata GRM188R71H104KA93D, 100 nF / 50 V
+- Clamp: Diodes Incorporated BAT54S
+- Series resistor: Vishay CRCW06031K00FKTA, 1 kΩ
+- Connector: JST B3B-XH-A
+- Pin 1: BAT_ADC
+- Pin 2: GND
+- Pin 3: 3V3_REF
+
+Mating connector parts:
+- JST XHP-2 for 2-pin cable housings
+- JST XHP-3 for the 3-pin cable housing
+- JST SXH-001T-P0.6 crimp contacts
+
+WORK TO COMPLETE NOW
+
+1. Verify the KiCad MCP/IPC connection again with check_kicad_ui and get_backend_state.
+2. Open the existing Power_Conversion_PCB project. Do not create another project and do not overwrite the Phase 1 baseline snapshot.
+3. Create a new snapshot before schematic work, for example snapshots/001-before-schematic.
+4. Update docs/Architecture.md and docs/Matrix.md with the locked design basis above. Remove the client-question design-freeze status.
+5. Verify every locked part number against its manufacturer datasheet: pinout, package, voltage/current rating, thermal limits and recommended application circuit. Do not silently substitute any locked main part. If a locked part is unsafe or unsuitable, stop only for that specific part and show the datasheet calculation and one exact replacement recommendation.
+6. Calculate and document:
+   - Power budget at battery voltages 18.0 V, 22.2 V and 25.2 V
+   - Input current at full simultaneous output load
+   - Converter efficiency assumptions and losses
+   - LM5175 switching frequency, inductor ripple, peak inductor current, current-sense resistor, average current limit, slope compensation, compensation network, soft-start, UVLO, feedback resistors and output tolerance for both 19 V and 18 V rails
+   - LM5175 MOSFET conduction/switching losses and thermal rise
+   - LM76005 switching frequency, feedback resistors, soft-start, UVLO, inductor ripple/saturation, input/output capacitors and thermal rise for 9 V, 5 V logic and 5 V NeoPixel rails
+   - TPS2491 sense resistor, 22 A current limit, power limit, fault timer, UVLO and hot-swap MOSFET safe operating area during capacitor inrush
+   - LM74700QDBVTQ1 MOSFET orientation and gate-drive requirements
+   - TPS259470LRPWR ILIM resistor, OVLO divider, dV/dt capacitor, ITIMER capacitor, fault/PG connections and thermal rise for every branch setting
+   - Fuse and TVS coordination
+   - Input/output capacitor voltage, ripple-current and DC-bias derating
+   - Battery-monitor ADC voltage, source impedance, filtering and clamp behaviour, including what happens if 3V3_REF is absent
+   - Test points for battery input, protected bus and every output rail
+7. Use standard E96 resistor values and standard capacitor values. Give exact manufacturer part numbers for critical resistors, capacitors, diodes and sense resistors in the BOM.
+8. Create the complete KiCad schematic. Use clear hierarchical sheets, for example:
+   - 01_Input_Protection
+   - 02_19V_Jetson
+   - 03_18V_Motors
+   - 04_9V_And_5V_Logic
+   - 05_5V_NeoPixel_And_Battery_Monitor
+9. Add exact manufacturer, manufacturer part number, value, footprint and datasheet fields to every component.
+10. Create custom KiCad symbols where required. Verify every symbol pin against the manufacturer datasheet.
+11. Assign and verify every footprint against the manufacturer package drawing, including pin 1, polarity, pad size, hole size and connector orientation.
+12. Clearly label every connector with voltage, current, polarity, ground and function. Label the four 18 V outputs MOTOR_1 to MOTOR_4, the five BTS7960 logic outputs BTS_LOGIC_1 to BTS_LOGIC_5, and keep motor-power and logic-power nets clearly separate.
+13. Run ERC. Fix all ERC errors. Explain any remaining warning individually; do not hide warnings.
+14. Generate and save:
+    - Schematic PDF
+    - ERC report
+    - BOM with exact manufacturer part numbers
+    - Connector schedule with pinout, voltage, current, mating part and polarity
+    - Power-budget and thermal-calculation document
+    - Updated requirement-compliance matrix
+15. Save the project and create a post-schematic snapshot, for example snapshots/002-schematic-erc-pass.
+16. Stop before PCB layout and show me:
+    - Exact project path
+    - KiCad connection status
+    - Power budget summary
+    - Main calculated component values
+    - ERC result
+    - Schematic PDF path
+    - BOM path
+    - Any datasheet conflict or thermal risk
+    - Confirmation that PCB layout has not started yet
+
+Do not ask me the previous missing-specification questions. Use the locked values above and proceed.

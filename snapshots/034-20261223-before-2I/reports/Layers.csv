@@ -1,0 +1,5 @@
+﻿Layer,Tracks,Length_mm,ThroughVias,FilledZones,Pour_mm2,PourPct
+F.Cu,1852,2812.5,1213,78,39258.1,90.88
+In1.Cu,0,0,1213,2,41435.2,95.91
+In2.Cu,0,0,1213,10,40637.2,94.07
+B.Cu,737,1291.1,1213,15,39268.6,90.9

@@ -1,0 +1,41 @@
+﻿Ref,MPN,Function,Pin,Signal,V,A,Mate,Status,Pitch_mm,Contact,Role,Rating_A,ExportedNet,SignalMatch,Orientation,HardwarePolarity
+J1,XT90PW-M30.G.Y,BAT_IN,1,GND,0,24,XT90-F,XML checked. Verify mating side and fit before layout.,10.90,Integral,Return,30 family,GND,MATCH,BLOCK horizontal,Pending verification
+J1,XT90PW-M30.G.Y,BAT_IN,2,BAT_IN,18-25.2,24,XT90-F,XML checked. Verify mating side and fit before layout.,10.90,Integral,Positive,30 family,BAT_IN,MATCH,BLOCK horizontal,Pending verification
+J2,B3B-XH-A,BAT_ADC,1,BAT_ADC,0-2.264 typical,signal,XHP-3,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Signal or supply,3 with AWG22,BAT_ADC,MATCH,Vertical library part,Pending verification
+J2,B3B-XH-A,BAT_ADC,2,GND,0,signal,XHP-3,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Return,3 with AWG22,GND,MATCH,Vertical library part,Pending verification
+J2,B3B-XH-A,BAT_ADC,3,REF3V3,3.3,signal,XHP-3,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Signal or supply,3 with AWG22,REF3V3,MATCH,Vertical library part,Pending verification
+J3,PJ-102BH,JETSON,1,JETSON,19,3,5.5x2.5 centre +,XML checked. Verify mating side and fit before layout.,See drawing,Integral,Centre positive,5,JETSON,MATCH,BLOCK horizontal,Pending verification
+J3,PJ-102BH,JETSON,2,GND,0,3,5.5x2.5 centre +,XML checked. Verify mating side and fit before layout.,See drawing,Integral,Return,5,GND,MATCH,BLOCK horizontal,Pending verification
+J3,PJ-102BH,JETSON,3,NC,NC,3,5.5x2.5 centre +,XML checked. Verify mating side and fit before layout.,See drawing,Integral,Unused switch,5,unconnected-(J3-NC-Pad3),MATCH,BLOCK horizontal,Pending verification
+J4,B2B-XH-A,STM32,1,STM32,9,1,XHP-2,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Positive,3 with AWG22,STM32,MATCH,Vertical library part,Pending verification
+J4,B2B-XH-A,STM32,2,GND,0,1,XHP-2,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Return,3 with AWG22,GND,MATCH,Vertical library part,Pending verification
+J5,XT30PW-M,NEOPIXEL,1,GND,0,4,XT30-F,XML checked. Verify mating side and fit before layout.,5.00,Integral,Return,15 family,GND,MATCH,BLOCK horizontal,Pending verification
+J5,XT30PW-M,NEOPIXEL,2,NEOPIXEL,5,4,XT30-F,XML checked. Verify mating side and fit before layout.,5.00,Integral,Positive,15 family,NEOPIXEL,MATCH,BLOCK horizontal,Pending verification
+J6,XT30PW-M,MOTOR_1,1,MGND,0,3,XT30-F,XML checked. Verify mating side and fit before layout.,5.00,Integral,Return,15 family,MGND,MATCH,BLOCK horizontal,Pending verification
+J6,XT30PW-M,MOTOR_1,2,MOTOR_1,18,3,XT30-F,XML checked. Verify mating side and fit before layout.,5.00,Integral,Positive,15 family,MOTOR_1,MATCH,BLOCK horizontal,Pending verification
+J7,XT30PW-M,MOTOR_2,1,MGND,0,3,XT30-F,XML checked. Verify mating side and fit before layout.,5.00,Integral,Return,15 family,MGND,MATCH,BLOCK horizontal,Pending verification
+J7,XT30PW-M,MOTOR_2,2,MOTOR_2,18,3,XT30-F,XML checked. Verify mating side and fit before layout.,5.00,Integral,Positive,15 family,MOTOR_2,MATCH,BLOCK horizontal,Pending verification
+J8,B2B-XH-A,BTS_LOGIC_1,1,BTS_LOGIC_1,5,0.5,XHP-2,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Positive,3 with AWG22,BTS_LOGIC_1,MATCH,Vertical library part,Pending verification
+J8,B2B-XH-A,BTS_LOGIC_1,2,GND,0,0.5,XHP-2,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Return,3 with AWG22,GND,MATCH,Vertical library part,Pending verification
+J9,B2B-XH-A,BTS_LOGIC_2,1,BTS_LOGIC_2,5,0.5,XHP-2,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Positive,3 with AWG22,BTS_LOGIC_2,MATCH,Vertical library part,Pending verification
+J9,B2B-XH-A,BTS_LOGIC_2,2,GND,0,0.5,XHP-2,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Return,3 with AWG22,GND,MATCH,Vertical library part,Pending verification
+J10,B2B-XH-A,BTS_LOGIC_3,1,BTS_LOGIC_3,5,0.5,XHP-2,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Positive,3 with AWG22,BTS_LOGIC_3,MATCH,Vertical library part,Pending verification
+J10,B2B-XH-A,BTS_LOGIC_3,2,GND,0,0.5,XHP-2,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Return,3 with AWG22,GND,MATCH,Vertical library part,Pending verification
+J11,XT30PW-M,MOTOR_3,1,MGND,0,3,XT30-F,XML checked. Verify mating side and fit before layout.,5.00,Integral,Return,15 family,MGND,MATCH,BLOCK horizontal,Pending verification
+J11,XT30PW-M,MOTOR_3,2,MOTOR_3,18,3,XT30-F,XML checked. Verify mating side and fit before layout.,5.00,Integral,Positive,15 family,MOTOR_3,MATCH,BLOCK horizontal,Pending verification
+J12,XT30PW-M,MOTOR_4,1,MGND,0,3,XT30-F,XML checked. Verify mating side and fit before layout.,5.00,Integral,Return,15 family,MGND,MATCH,BLOCK horizontal,Pending verification
+J12,XT30PW-M,MOTOR_4,2,MOTOR_4,18,3,XT30-F,XML checked. Verify mating side and fit before layout.,5.00,Integral,Positive,15 family,MOTOR_4,MATCH,BLOCK horizontal,Pending verification
+J13,B2B-XH-A,BTS_LOGIC_4,1,BTS_LOGIC_4,5,0.5,XHP-2,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Positive,3 with AWG22,BTS_LOGIC_4,MATCH,Vertical library part,Pending verification
+J13,B2B-XH-A,BTS_LOGIC_4,2,GND,0,0.5,XHP-2,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Return,3 with AWG22,GND,MATCH,Vertical library part,Pending verification
+J14,B2B-XH-A,BTS_LOGIC_5,1,BTS_LOGIC_5,5,0.5,XHP-2,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Positive,3 with AWG22,BTS_LOGIC_5,MATCH,Vertical library part,Pending verification
+J14,B2B-XH-A,BTS_LOGIC_5,2,GND,0,0.5,XHP-2,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Return,3 with AWG22,GND,MATCH,Vertical library part,Pending verification
+J15,B2B-XH-A,ULTRASONIC,1,ULTRASONIC,5,0.5,XHP-2,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Positive,3 with AWG22,ULTRASONIC,MATCH,Vertical library part,Pending verification
+J15,B2B-XH-A,ULTRASONIC,2,GND,0,0.5,XHP-2,XML checked. Verify mating side and fit before layout.,2.50,SXH-001T-P0.6,Return,3 with AWG22,GND,MATCH,Vertical library part,Pending verification
+J16,B2P-VH,Brake 1,1,MOTOR_1,18 nominal,4.71 pulse screen,VHR-2N,To HSC2004R7J only. Do not ground.,3.96,SVH-41T-P1.1,Live,10 with AWG16,MOTOR_1,MATCH,Vertical library part,Pending verification
+J16,B2P-VH,Brake 1,2,BR1_SW,0 to branch + diode,4.71 pulse screen,VHR-2N,To HSC2004R7J only. Do not ground.,3.96,SVH-41T-P1.1,Switched drain,10 with AWG16,/12_Braking/BR1_SW,MATCH,Vertical library part,Pending verification
+J17,B2P-VH,Brake 2,1,MOTOR_2,18 nominal,4.71 pulse screen,VHR-2N,To HSC2004R7J only. Do not ground.,3.96,SVH-41T-P1.1,Live,10 with AWG16,MOTOR_2,MATCH,Vertical library part,Pending verification
+J17,B2P-VH,Brake 2,2,BR2_SW,0 to branch + diode,4.71 pulse screen,VHR-2N,To HSC2004R7J only. Do not ground.,3.96,SVH-41T-P1.1,Switched drain,10 with AWG16,/12_Braking/BR2_SW,MATCH,Vertical library part,Pending verification
+J18,B2P-VH,Brake 3,1,MOTOR_3,18 nominal,4.71 pulse screen,VHR-2N,To HSC2004R7J only. Do not ground.,3.96,SVH-41T-P1.1,Live,10 with AWG16,MOTOR_3,MATCH,Vertical library part,Pending verification
+J18,B2P-VH,Brake 3,2,BR3_SW,0 to branch + diode,4.71 pulse screen,VHR-2N,To HSC2004R7J only. Do not ground.,3.96,SVH-41T-P1.1,Switched drain,10 with AWG16,/13_Braking/BR3_SW,MATCH,Vertical library part,Pending verification
+J19,B2P-VH,Brake 4,1,MOTOR_4,18 nominal,4.71 pulse screen,VHR-2N,To HSC2004R7J only. Do not ground.,3.96,SVH-41T-P1.1,Live,10 with AWG16,MOTOR_4,MATCH,Vertical library part,Pending verification
+J19,B2P-VH,Brake 4,2,BR4_SW,0 to branch + diode,4.71 pulse screen,VHR-2N,To HSC2004R7J only. Do not ground.,3.96,SVH-41T-P1.1,Switched drain,10 with AWG16,/13_Braking/BR4_SW,MATCH,Vertical library part,Pending verification
