@@ -1,0 +1,18 @@
+Analog /13_Braking/BR3_SENSE 34.11 1.494
+Gate / bootstrap /03_18V_Motors/MOT_GH1 33.42 1.464
+Local bias, control or DC M_VCC 51.66 2.263
+Open drain distribution HS_GOOD 252.03 11.039
+Power / return GND 716.01 31.361
+Switch copper /02_19V_Jetson/JET_SW2 59.0 2.584
+['/01_Input_Protection/KELVIN_N', 'Analog', 14.59, 9.0, 2, 26.79, 1.173, 5, 21.63, 0.0]
+['/01_Input_Protection/KELVIN_P', 'Analog', 23.53, 0, 0, 23.53, 1.031, 5, 23.53, 0.0]
+['/02_19V_Jetson/JET_COMP', 'Analog', 8.84, 5.1, 2, 17.14, 0.751, 5, 11.97, 0.0]
+['/02_19V_Jetson/JET_FB', 'Analog', 11.07, 0, 0, 11.07, 0.485, 5, 11.07, 0.0]
+['/03_18V_Motors/MOT_COMP', 'Analog', 8.99, 5.5, 2, 17.69, 0.775, 5, 12.53, 0.0]
+['/03_18V_Motors/MOT_FB', 'Analog', 11.07, 0, 0, 11.07, 0.485, 5, 11.07, 0.0]
+['/04_9V_And_5V_Logic/L_FB', 'Analog', 5.81, 0, 0, 5.81, 0.255, 5, 5.81, 0.0]
+['/04_9V_And_5V_Logic/S_FB', 'Analog', 5.81, 0, 0, 5.81, 0.255, 5, 5.81, 0.0]
+['/05_5V_NeoPixel_And_Battery_Monitor/N_FB', 'Analog', 5.81, 0, 0, 5.81, 0.255, 5, 5.81, 0.0]
+['ADC_SW', 'Analog', 0, 18.85, 0, 18.85, 0.825, 5, 18.85, 18.85]
+['BAT_ADC', 'Analog', 10.47, 10.24, 1, 22.31, 0.977, 5, 18.36, 18.36]
+['HS_GOOD', 'Open drain distribution', 89.51, 159.31, 2, 252.03, 11.039, 20, 245.9, 0.0]
